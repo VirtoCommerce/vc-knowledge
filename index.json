@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-28T20:58:50.334Z",
-  "count": 2409,
+  "generated": "2026-11-28T21:16:42.410Z",
+  "count": 2411,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -7966,6 +7966,33 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-253C50A0",
+      "path": "entries/KB-253C50A0.md",
+      "subject": "On the hashed-API-key build, every 400/404 of the user API key endpoints is an RFC 9457 problem+json body with detail and a \"message\" extension; DELETE answers 200 with no body, and no response carries apiKeyHash",
+      "question": "What do the user API key endpoints (POST/PUT/DELETE users/apikeys, regenerate) return on errors and on delete?",
+      "questions": [
+        "Are API key validation errors problem details or plain strings?",
+        "What content-type does a refused API key save return?",
+        "What does regenerate return for an unknown key id?",
+        "Does DELETE /api/platform/security/users/apikeys return a body?",
+        "Is apiKeyHash returned in any API key response?"
+      ],
+      "anchors": [
+        "POST /api/platform/security/users/apikeys",
+        "PUT /api/platform/security/users/apikeys",
+        "DELETE /api/platform/security/users/apikeys",
+        "POST /api/platform/security/users/apikeys/{id}/regenerate"
+      ],
+      "scope": [
+        "module=platform-security",
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -47295,6 +47322,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-DD801B91",
+      "path": "entries/KB-DD801B91.md",
+      "subject": "Saving a key that was deleted in the meantime (its id and hint, from a stale UI) returns 400 \"looks masked\", not 404, and creates nothing",
+      "question": "What happens when the admin UI saves or toggles an API key that another session already deleted?",
+      "questions": [
+        "Stale API key blade save after delete",
+        "PUT users/apikeys with an id that no longer exists"
+      ],
+      "anchors": [
+        "PUT /api/platform/security/users/apikeys",
+        "POST /api/platform/security/users/apikeys",
+        "/apps/admin-shell#/security/apikeys/{userId}"
+      ],
+      "scope": [
+        "module=platform-security",
+        "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-DD874028",
       "path": "entries/KB-DD874028.md",
       "subject": "Site Builder: SEO Page title and Meta keywords live on a database page's details blade (Search engine listing), not in the designer's Page settings; the only request-backed searchable picker in the coffee storefront's schema catalog is the Category section's category field",
@@ -49470,7 +49520,7 @@
       "status": "active",
       "trust": 1,
       "disputed": 0,
-      "contested": 1
+      "contested": 2
     },
     {
       "id": "KB-E812983C",
