@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-28T22:04:04.514Z",
-  "count": 2413,
+  "generated": "2026-11-28T22:09:58.403Z",
+  "count": 2414,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -45031,6 +45031,26 @@
       "scope": [
         "store=b2b-store",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D2459AC5",
+      "path": "entries/KB-D2459AC5.md",
+      "subject": "A client_credentials token from POST /connect/token carries role __administrator and calls admin APIs; an unknown or deleted client gets 401 invalid_client, a client without the grant 400 unauthorized_client",
+      "question": "POST /connect/token grant_type=client_credentials — what role claims does the token get, and what does an unknown client or one without the grant receive?",
+      "questions": [
+        "Does a client_credentials token act as administrator on the platform?",
+        "What error does /connect/token return for a deleted OAuth client?"
+      ],
+      "anchors": [
+        "POST /connect/token"
+      ],
+      "scope": [
+        "surface=platform-api"
       ],
       "plane": "experiential",
       "status": "active",
