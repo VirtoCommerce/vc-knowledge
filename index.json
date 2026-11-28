@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-28T21:49:17.461Z",
-  "count": 2412,
+  "generated": "2026-11-28T22:04:04.514Z",
+  "count": 2413,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -7687,6 +7687,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 4,
+      "disputed": 0
+    },
+    {
+      "id": "KB-2361B3FF",
+      "path": "entries/KB-2361B3FF.md",
+      "subject": "POST /api/platform/oauthapps lets only an Administrator-role caller save an app whose submitted or stored permissions include gt:client_credentials; a new app also needs oauth_applications:create",
+      "question": "POST /api/platform/oauthapps — which permissions does saving a new vs existing OAuth application require, and what does a non-administrator get for a client_credentials app?",
+      "questions": [
+        "Can a user with oauth_applications:update create a client_credentials OAuth application?",
+        "Who may add or remove the client_credentials grant on an OAuth application?",
+        "Does a non-admin holding every platform permission pass the administrator-only check on OAuth apps?",
+        "Does an IsAdministrator user without roles count as administrator for OAuth applications?"
+      ],
+      "anchors": [
+        "POST /api/platform/oauthapps"
+      ],
+      "scope": [
+        "surface=platform-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
