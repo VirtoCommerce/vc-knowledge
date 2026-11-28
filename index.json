@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-28T21:16:42.410Z",
-  "count": 2411,
+  "generated": "2026-11-28T21:49:17.461Z",
+  "count": 2412,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -47738,6 +47738,27 @@
       "plane": "experiential",
       "status": "active",
       "trust": 4,
+      "disputed": 0
+    },
+    {
+      "id": "KB-DF92675E",
+      "path": "entries/KB-DF92675E.md",
+      "subject": "The platform exposes no dynamic client registration endpoint: the OpenID discovery document has no registration_endpoint and /connect/register returns 404",
+      "question": "GET /.well-known/openid-configuration — does the platform advertise a registration_endpoint, and does POST /connect/register accept dynamic client registration?",
+      "questions": [
+        "Can a client register itself via OAuth dynamic client registration on the platform?",
+        "Is POST /connect/register available on Platform 3.1106.0?"
+      ],
+      "anchors": [
+        "GET /.well-known/openid-configuration",
+        "POST /connect/register"
+      ],
+      "scope": [
+        "surface=platform-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
