@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-28T20:20:28.820Z",
-  "count": 2407,
+  "generated": "2026-11-28T20:58:50.334Z",
+  "count": 2409,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -576,6 +576,32 @@
       "scope": [
         "module=mcp",
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-026766CF",
+      "path": "entries/KB-026766CF.md",
+      "subject": "User API key endpoints refuse with RFC 9457 problem details (400/404, detail + message), except unparsable bodies map to \"The request has no API key.\", missing/non-JSON content-type gives a bare 415, and a client-chosen key id over 128 chars gives a 500 with the raw SQL Server truncation message",
+      "question": "What error responses do POST/PUT /api/platform/security/users/apikeys and POST users/apikeys/{keyId}/regenerate return for malformed bodies, wrong content types and unknown or odd ids?",
+      "questions": [
+        "Does the API key save endpoint return problem+json for invalid JSON?",
+        "What happens when PUT users/apikeys gets an id that does not exist?",
+        "What does regenerate return for an unknown API key id?",
+        "Can a client choose the id of a user API key?"
+      ],
+      "anchors": [
+        "POST /api/platform/security/users/apikeys",
+        "PUT /api/platform/security/users/apikeys",
+        "POST /api/platform/security/users/apikeys/{id}/regenerate",
+        "DELETE /api/platform/security/users/apikeys"
+      ],
+      "scope": [
+        "area=platform-security-apikeys",
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",
@@ -11548,6 +11574,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-36930E93",
+      "path": "entries/KB-36930E93.md",
+      "subject": "Two concurrent regenerate calls on one user API key both answer 200 with different keys, but only the last write authenticates — the other caller holds a key that never works",
+      "question": "What happens when POST users/apikeys/{keyId}/regenerate is called twice at the same time for one key?",
+      "questions": [
+        "Is API key regenerate safe against double-click?",
+        "Does sequential regenerate invalidate the previous regenerated key?",
+        "Can an inactive key be regenerated?"
+      ],
+      "anchors": [
+        "POST /api/platform/security/users/apikeys/{id}/regenerate",
+        "GET /api/platform/security/currentuser"
+      ],
+      "scope": [
+        "area=platform-security-apikeys",
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -49420,7 +49469,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-E812983C",
