@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T14:41:44.806Z",
-  "count": 2428,
+  "generated": "2026-11-30T14:42:52.591Z",
+  "count": 2429,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -4055,6 +4055,24 @@
       "scope": [
         "store=b2b-store",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-127EF5B9",
+      "path": "entries/KB-127EF5B9.md",
+      "subject": "With global MFA off, a store in AdminManaged mode plus a user set to Required makes that user's storefront password sign-in raise a MfaSignInEmailNotification, while back-office sign-ins keep working without a code",
+      "question": "How do I require an MFA code for one storefront user without affecting back-office sign-ins (MultiFactorAuthentication.StoreMode AdminManaged, PUT /api/mfa/modes/users/{userId})?",
+      "anchors": [
+        "PUT /api/mfa/modes/users/{id}",
+        "GET /api/mfa/modes/users/{id}/status",
+        "PUT /api/stores"
+      ],
+      "scope": [
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
