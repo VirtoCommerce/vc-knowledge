@@ -24,5 +24,14 @@ evidence:
     at: 2026-11-17T12:33:30.428Z
     by: session:521b9a19
     who: Lenajava1
+  - method: observation
+    deployment: vcst_qa
+    build: 56f07d69d90abb81
+    conditions: theme=3.4.0-pr-28-a2bc-a2bcadb3; platform=3.1101.0; store=B2B-store; role=guest
+    at: 2026-11-30T16:36:13.963Z
+    by: session:64adc908
+    bodyHash: cd2a784b3184
+    who: Lenajava1
+    note: "Also breaks descending order: /alcoholic-drinks?sort=price-descending, SearchProducts sort price-descending returned a variation product first (own price.actual 3450, minVariationPrice 1095), so its card shows 'From $1,095.00' ahead of $2,550 and $1,234."
 ---
 Guest on /cables-docks-adapters, theme 3.3.0, store B2B-store. After 'Price ↑' (URL ?sort=price-ascending) the first 12 cards display 8.35 From, 12.53 From, 29.99, 29.99, 24.99 From, 34.99, 40.99, 37.99 From, 40.99 From, 59.99, 48.99 From, 69.99. The SearchProducts response (sort price-ascending) lists the same products with price.actual 9.99, 14.99, 29.99, 29.99, 29.99, 34.99, 40.99, 44.99, 48.99, 59.99, 58.99, 69.99: the sort follows the product's own price, but a variation card shows minVariationPrice as 'From', so the visible order is broken (3 inversions in 12). One inversion also exists in price.actual itself (59.99 before 58.99). 'Price ↓' (?sort=price-descending) showed a non-increasing first 12 (624.99 ... 69.99).

@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T16:36:13.374Z",
-  "count": 2438,
+  "generated": "2026-11-30T16:40:11.144Z",
+  "count": 2442,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -12612,6 +12612,28 @@
       "disputed": 0
     },
     {
+      "id": "KB-3AEB5EE7",
+      "path": "entries/KB-3AEB5EE7.md",
+      "subject": "On vc-frontend-next 3.4.0-pr-28 /compare with one product reads '1 of 5 added in <category>', and Add to Compare on a product page flips to a pressed 'Remove from Compare' and sets the header to 'Compare: 1'",
+      "question": "What does /compare show after a guest adds one product with Add to Compare on the product page?",
+      "questions": [
+        "What is the /compare counter text with one product?",
+        "What happens to the Add to Compare button on the product page after clicking it?",
+        "How is the compare list cleared on /compare?"
+      ],
+      "anchors": [
+        "/compare"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-3B0D8460",
       "path": "entries/KB-3B0D8460.md",
       "subject": "Push Messages builder: a comma in a text value silently removes the wildcard operators",
@@ -14342,7 +14364,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -28345,7 +28367,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -32172,6 +32194,33 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-93FA56EE",
+      "path": "entries/KB-93FA56EE.md",
+      "subject": "On vc-frontend-next 3.4.0-pr-28 the header 'Account menu' dialog has groups Purchasing, Corporate and User plus a Logout button, and each link opens its account or company route",
+      "question": "What does the vc-frontend-next header Account menu contain for a single-organization buyer, and where do its links go?",
+      "questions": [
+        "Which groups and links are in the Next storefront account menu?",
+        "Does the Account menu Company members link open /company/members?",
+        "Where is Logout in the vc-frontend-next header?"
+      ],
+      "anchors": [
+        "/account/orders",
+        "/account/lists",
+        "/company/info",
+        "/company/members",
+        "/account/profile"
+      ],
+      "scope": [
+        "role=buyer",
+        "surface=storefront-ui",
+        "theme=vc-frontend-next"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -39139,6 +39188,32 @@
         "layer=platform-grid-style",
         "surface=admin-spa",
         "wcag=1.4.11-1.1.1"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-B3FFE88B",
+      "path": "entries/KB-B3FFE88B.md",
+      "subject": "On vc-frontend-next 3.4.0-pr-28 the Builder.io-composed category /alcoholic-drinks shows a 'Sort by' dropdown with 7 sorts and facet dropdowns instead of the theme's Sort radiogroup and filter switches",
+      "question": "Does every vc-frontend-next category page show the same listing toolbar (Sort radiogroup, Purchased before / In stock / Available at branches switches)?",
+      "questions": [
+        "Why does /alcoholic-drinks have a different sort control than /accessories on vc-frontend-next?",
+        "Which sort options does a Builder.io category page offer on the Next theme?",
+        "Is the 4-sort radiogroup present on every category page of vc-frontend-next 3.4.0?"
+      ],
+      "concepts": [
+        "catalog"
+      ],
+      "anchors": [
+        "/alcoholic-drinks",
+        "Query.products"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next"
       ],
       "plane": "experiential",
       "status": "active",
@@ -49435,6 +49510,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-E516385B",
+      "path": "entries/KB-E516385B.md",
+      "subject": "On vcst_qa store B2B-store a new customer order number reads CO<yyMMdd>-<5-digit counter> (e.g. CO261130-00002), with a hyphen",
+      "question": "What format does a new storefront order number have on vcst_qa B2B-store?",
+      "questions": [
+        "Does the order number on /checkout/completed contain a hyphen on vcst_qa?",
+        "Does a regex /^CO\\d+$/ match vcst_qa order numbers?",
+        "Is the customer order number format the same on every stand?"
+      ],
+      "anchors": [
+        "/checkout/completed",
+        "/account/orders",
+        "Mutation.createOrderFromCart"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-E547B0A6",
       "path": "entries/KB-E547B0A6.md",
       "subject": "On a vc-frontend-next build the storefront mounts only after the preset stylesheet chunk settles: a slow preset chunk keeps the page blank for its whole delay (no timeout), a failed one boots normally",
@@ -52152,7 +52251,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
