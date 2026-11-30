@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T15:32:52.856Z",
-  "count": 2432,
+  "generated": "2026-11-30T15:34:30.369Z",
+  "count": 2434,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -18589,6 +18589,27 @@
       "disputed": 0
     },
     {
+      "id": "KB-53018DE9",
+      "path": "entries/KB-53018DE9.md",
+      "subject": "On vc-frontend-next 3.4.0-pr-28 the category toolbar's Layout and Sort are radiogroups: grid/list and four sort radios, the picked one checked",
+      "question": "What roles and accessible names do the Layout and Sort controls of a category page have on vc-frontend-next 3.4.0 (release 63 merged)?",
+      "concepts": [
+        "catalog"
+      ],
+      "anchors": [
+        "/accessories",
+        "Query.products"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-53083E6B",
       "path": "entries/KB-53083E6B.md",
       "subject": "Query.orders hides a buyer's own order whose organizationId is null when the buyer has a current organization",
@@ -29495,6 +29516,24 @@
       "scope": [
         "surface=admin-spa",
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-89397131",
+      "path": "entries/KB-89397131.md",
+      "subject": "On vc-frontend-next 3.4.0-pr-28 a product card already in the cart shows a compact chip titled \"in Cart\" whose visible text is only the quantity",
+      "question": "How does a listing card show that its product is already in the cart on the vc-frontend-next storefront, and what text does it carry?",
+      "anchors": [
+        "/accessories/aliexpress",
+        "Mutation.changeShortCartItemQuantity"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next"
       ],
       "plane": "experiential",
       "status": "active",
@@ -41392,7 +41431,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
