@@ -126,5 +126,14 @@ evidence:
     bodyHash: 2a0a4bb07188
     who: Lenajava1
     note: "REG-2026-11-30-1743-R2 NXR-045: after switching organization, dashboard Orders placed YTD 5 / $4,992.34 equals the member's own 5 non-cancelled 2026 orders in that org."
+  - method: observation
+    deployment: vcst_qa
+    build: 56f07d69d90abb81
+    conditions: theme=3.4.0-pr-28-a2bc-a2bcadb3; store=B2B-store; role=Organization member (multi-org); browser=chromium
+    at: 2026-11-30T17:10:00.376Z
+    by: session:64adc908
+    bodyHash: 2a0a4bb07188
+    who: Lenajava1
+    note: "REG-2026-11-30-1804-R3 NXR-045: after switching to the second organization, Orders placed YTD 5 / $4,992.34 equals the member's own 5 non-cancelled 2026 orders under My orders (one cancelled order excluded); GraphQL 165 POSTs, no errors[]."
 ---
 Signed in as a B2B org maintainer on the VCST-6078 PR build, /account/dashboard renders four stat cards — "Orders placed · WEEK", "Orders placed · MTD", "Orders placed · YTD" (order count as the big number, total amount as the sub-line, a signed "% vs last …" change when the previous period has orders; none when it is empty) and "Avg order value" ("Average per order (YTD)", no change line) — plus a "My recent orders" widget (5 rows, status chips with counts, "All orders" link) and an "Edit layout" button (edit mode with Reset / Cancel / Save layout). The previous widgets Latest orders, Monthly spend report and Orders status do not render. On load the page calls GraphQL GetLayout (scope accountDashboard; returns layout null for a user who never saved), GetOrderStatistics and GetOrders (first 5 with a status facet), all 200 with no errors[]. A user in an organization with no orders sees all cards at 0 / $0.00 and the empty state "There are no orders yet" with "Continue browsing". The status chip counts include cancelled orders while the cards exclude them (chips Completed 17 + Cancelled 13 + New 13 + Processing 6 = 49; YTD card 36). This is an unmerged PR build (vc-frontend#2552 with vc-module-x-frontend#12), not a release.
