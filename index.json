@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T14:43:16.624Z",
-  "count": 2430,
+  "generated": "2026-11-30T14:43:26.764Z",
+  "count": 2431,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -31821,6 +31821,23 @@
       "scope": [
         "module=virtocommerce.adminshell",
         "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-92C8AC3C",
+      "path": "entries/KB-92C8AC3C.md",
+      "subject": "Turning on the global MultiFactorAuthentication.Enabled locks out a back-office admin whose account has lockout disabled: connect/token answers 400 lockout_disabled and the Admin asks for a code it cannot send",
+      "question": "What happens to back-office sign-in when MultiFactorAuthentication.Enabled is set to true globally and the admin account has lockout disabled (POST /connect/token)?",
+      "anchors": [
+        "POST /connect/token",
+        "POST /api/platform/settings"
+      ],
+      "scope": [
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
