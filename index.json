@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T11:06:18.246Z",
-  "count": 2419,
+  "generated": "2026-11-30T11:11:02.859Z",
+  "count": 2420,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -20892,6 +20892,29 @@
       "trust": 5,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-5F2B246A",
+      "path": "entries/KB-5F2B246A.md",
+      "subject": "For a personal (no-organization) account, /cart loads GetCurrentUserAddresses with sort lastName:asc, so on a build with the VCST-6606 defect the first Address-header click flips to desc",
+      "question": "What initial sort does the cart's personal Select-address popup request at page load?",
+      "questions": [
+        "Which GraphQL operation feeds the cart address popup for a user without an organization?",
+        "Why does the first Address header click in the personal cart address popup give descending on pre-fix VcTable builds?"
+      ],
+      "anchors": [
+        "/cart",
+        "Query.currentCustomerAddresses"
+      ],
+      "scope": [
+        "component=select-address-modal",
+        "role=personal account",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-5F68A1D3",
