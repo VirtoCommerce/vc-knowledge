@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T13:16:04.502Z",
-  "count": 2424,
+  "generated": "2026-11-30T14:39:04.983Z",
+  "count": 2425,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -45627,6 +45627,28 @@
       ],
       "scope": [
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D4960727",
+      "path": "entries/KB-D4960727.md",
+      "subject": "Parallel saveProductsToCompareList calls on one guest compare list sometimes answer HTTP 200 with errors[].extensions.code DB_UPDATE_CONCURRENCY; the list still ends at the per-category limit of 5",
+      "question": "What happens when several saveProductsToCompareList mutations hit the same compare list at the same time?",
+      "questions": [
+        "Does the compare list limit hold under parallel adds?",
+        "Why does saveProductsToCompareList return DB_UPDATE_CONCURRENCY?"
+      ],
+      "anchors": [
+        "Mutation.saveProductsToCompareList",
+        "/compare"
+      ],
+      "scope": [
+        "surface=xapi",
+        "user-type=guest"
       ],
       "plane": "experiential",
       "status": "active",
