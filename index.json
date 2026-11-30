@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T12:17:02.847Z",
-  "count": 2422,
+  "generated": "2026-11-30T13:13:36.467Z",
+  "count": 2424,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -47908,6 +47908,23 @@
       "disputed": 0
     },
     {
+      "id": "KB-DF5327F0",
+      "path": "entries/KB-DF5327F0.md",
+      "subject": "NotificationMessageChangedEvent webhook payloads carry the redaction marker in Body and __Previous.Body on the content-isolation build",
+      "question": "What Body does a NotificationMessageChanged webhook payload carry on the content-isolation Notifications build?",
+      "anchors": [
+        "POST /api/webhooks",
+        "POST /api/webhooks/feed/search"
+      ],
+      "scope": [
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-DF847E2F",
       "path": "entries/KB-DF847E2F.md",
       "subject": "POST /api/platform/security/users/apikeys does not generate a key: the caller must supply apiKey in the body, otherwise a key row with apiKey=null is stored and never authenticates",
@@ -54020,6 +54037,22 @@
       ],
       "scope": [
         "module=virtocommerce.orders",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-F8E5F779",
+      "path": "entries/KB-F8E5F779.md",
+      "subject": "A scheduleresend batch holding one expired message id is refused whole with 409 naming only that id, and no row is created for the in-window ids",
+      "question": "What does POST /api/notifications/scheduleresend do with a batch where one message id's content has expired?",
+      "anchors": [
+        "POST /api/notifications/scheduleresend"
+      ],
+      "scope": [
         "surface=rest"
       ],
       "plane": "experiential",
