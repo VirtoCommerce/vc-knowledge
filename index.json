@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-29T13:39:06.558Z",
-  "count": 2414,
+  "generated": "2026-11-30T08:29:43.951Z",
+  "count": 2415,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -41112,6 +41112,28 @@
         "module=xcatalog",
         "subsystem=search-index",
         "surface=graphql"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-BF1FE47F",
+      "path": "entries/KB-BF1FE47F.md",
+      "subject": "POST users/apikeys/{keyId}/regenerate does not validate the id length: a blank or 129+ character keyId answers 404 \"not found\", not the 400 id-length error that POST/PUT return",
+      "question": "What does the API key regenerate endpoint return for a blank or over-128-character key id?",
+      "questions": [
+        "Does regenerate validate the API key id length like POST and PUT do?",
+        "regenerate API key with a 129 character id status code"
+      ],
+      "anchors": [
+        "POST /api/platform/security/users/apikeys/{id}/regenerate",
+        "PUT /api/platform/security/users/apikeys"
+      ],
+      "scope": [
+        "module=platform-security",
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",
