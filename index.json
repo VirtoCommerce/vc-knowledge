@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T11:24:18.887Z",
-  "count": 2420,
+  "generated": "2026-11-30T11:47:35.875Z",
+  "count": 2421,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -41760,6 +41760,22 @@
         "surface=storefront-ui",
         "surface=xapi",
         "user=customer-with-contact-group"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-C1DF2A6A",
+      "path": "entries/KB-C1DF2A6A.md",
+      "subject": "The old admin's Notification list shows raw notificationTypes.<Type>.displayName / .description keys for notification types whose owning module ships no locale entry",
+      "question": "Why does the back-office Notifications > Notification list show raw notificationTypes.<Type>.displayName keys for some notification types?",
+      "anchors": [
+        "GET /api/notifications"
+      ],
+      "scope": [
+        "surface=admin-ui"
       ],
       "plane": "experiential",
       "status": "active",
