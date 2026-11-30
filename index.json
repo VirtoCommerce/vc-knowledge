@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T11:01:49.880Z",
-  "count": 2418,
+  "generated": "2026-11-30T11:06:18.246Z",
+  "count": 2419,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -35294,6 +35294,30 @@
       "plane": "experiential",
       "status": "active",
       "trust": 5,
+      "disputed": 0
+    },
+    {
+      "id": "KB-A445B2EF",
+      "path": "entries/KB-A445B2EF.md",
+      "subject": "For an organization member, the /cart Select-address popup loads organization addresses sorted isFavorite:desc, so the first Address-header click sends name:asc on both pre-fix and fixed VcTable builds",
+      "question": "Why does the first click on the Address header of the cart Select-address popup give ascending for an organization member even on a build with the VCST-6606 inverted-sort defect?",
+      "questions": [
+        "Which GraphQL operation and initial sort does the cart address popup use for an organization member?",
+        "Is the organization-member cart address popup a valid path to reproduce VCST-6606?",
+        "What is the default sort of GetCurrentOrganizationAddresses in the cart Select address dialog?"
+      ],
+      "anchors": [
+        "/cart",
+        "Query.currentOrganizationAddresses"
+      ],
+      "scope": [
+        "component=select-address-modal",
+        "role=organization member",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
