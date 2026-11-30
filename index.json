@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T15:42:47.175Z",
-  "count": 2435,
+  "generated": "2026-11-30T15:53:26.148Z",
+  "count": 2436,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -14534,6 +14534,30 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-42A9F1B0",
+      "path": "entries/KB-42A9F1B0.md",
+      "subject": "A webhook on UserRequestPasswordResetEvent receives ApplicationUser fields only; the reset CallbackUrl is never in the payload",
+      "question": "Does a webhook subscribed to UserRequestPasswordResetEvent receive the password-reset link (CallbackUrl)?",
+      "questions": [
+        "Can an integration read password reset links through webhooks?",
+        "What payload does the UserRequestPasswordResetEvent webhook send?",
+        "Which payload properties does GET /api/webhooks/properties offer for UserRequestPasswordResetEvent?"
+      ],
+      "anchors": [
+        "POST /api/webhooks",
+        "GET /api/webhooks/properties",
+        "POST /api/webhooks/feed/search",
+        "POST /api/platform/security/users/{id}/requestpasswordreset"
+      ],
+      "scope": [
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
