@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T10:47:01.887Z",
-  "count": 2416,
+  "generated": "2026-11-30T10:54:02.003Z",
+  "count": 2417,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -4451,6 +4451,29 @@
       "scope": [
         "surface=storefront-ui",
         "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-1414B5EB",
+      "path": "entries/KB-1414B5EB.md",
+      "subject": "On Notifications 3.1022.0-pr-212 a new journal row's body is a \"[REDACTED] content-ref:<message id>\" marker with isContentRedacted true, not the rendered email",
+      "question": "What does GET /api/notifications/journal/{id} return as body on the content-isolation build of Notifications?",
+      "questions": [
+        "Can I read the rendered email body from the notification journal on Notifications 3.1022.0-pr-212?",
+        "Why does the Admin notification activity feed show no email body for new messages?",
+        "What is isContentRedacted on an EmailNotificationMessage?"
+      ],
+      "anchors": [
+        "GET /api/notifications/journal/{id}",
+        "POST /api/notifications/journal"
+      ],
+      "scope": [
+        "surface=admin-ui",
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
@@ -35374,7 +35397,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 7,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-A4C7D7A2",
@@ -39356,7 +39380,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
