@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T15:34:30.369Z",
-  "count": 2434,
+  "generated": "2026-11-30T15:42:47.175Z",
+  "count": 2435,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -45910,6 +45910,27 @@
       "scope": [
         "store-content-flow=blob",
         "surface=admin-spa"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D5065D45",
+      "path": "entries/KB-D5065D45.md",
+      "subject": "On vc-frontend-next 3.4.0-pr-28 /alcoholic-drinks renders breadcrumbs inside a Builder.io container outside the category head, while /accessories keeps them inside .category__head-plate",
+      "question": "Are the breadcrumbs of every vc-frontend-next category page inside the category head block (AC-26)?",
+      "concepts": [
+        "catalog"
+      ],
+      "anchors": [
+        "/accessories",
+        "/alcoholic-drinks"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next"
       ],
       "plane": "experiential",
       "status": "active",
