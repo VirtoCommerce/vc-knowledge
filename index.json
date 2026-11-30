@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T16:18:54.540Z",
-  "count": 2436,
+  "generated": "2026-11-30T16:24:16.334Z",
+  "count": 2438,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -4331,6 +4331,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-137F012F",
+      "path": "entries/KB-137F012F.md",
+      "subject": "On vc-frontend-next 3.4.0-pr-28 /account/orders shows the same four columns under All orders and My orders: no Buyer name and no Purchase order column",
+      "question": "Which columns does the /account/orders table show under All orders and My orders on vc-frontend-next?",
+      "questions": [
+        "Does the Next orders list show a Buyer name column for an org maintainer?",
+        "Is the Purchase order column shown on the vc-frontend-next orders list?"
+      ],
+      "anchors": [
+        "/account/orders",
+        "Query.organizationOrders"
+      ],
+      "scope": [
+        "role=org-maintainer",
+        "surface=storefront-ui",
+        "theme=vc-frontend-next"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -36118,6 +36141,29 @@
       "scope": [
         "feature=sales-rep-hub-plugin",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-A6E2895D",
+      "path": "entries/KB-A6E2895D.md",
+      "subject": "On vc-frontend-next 3.4.0-pr-28 Escape closes the header Organizations list from anywhere, but returns focus to the trigger only when focus was inside the list",
+      "question": "Where does keyboard focus go when Escape closes the header Organizations list on vc-frontend-next?",
+      "questions": [
+        "Does Escape on the org switcher return focus to the Organizations button?",
+        "Does Escape close the Organizations dialog when focus is outside it?"
+      ],
+      "anchors": [
+        "Query.me.contact.organizations"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next",
+        "user=multi-organization-member",
+        "viewport=desktop"
       ],
       "plane": "experiential",
       "status": "active",
