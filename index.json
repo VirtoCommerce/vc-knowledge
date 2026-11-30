@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T14:43:26.764Z",
-  "count": 2431,
+  "generated": "2026-11-30T14:47:38.320Z",
+  "count": 2432,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -20691,7 +20691,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -46182,6 +46182,26 @@
         "store=b2b-store",
         "surface=storefront-ui",
         "viewport=375"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D67BD27D",
+      "path": "entries/KB-D67BD27D.md",
+      "subject": "Guest home page footer shift happens at load, not on scroll; a layout-shift observer read in the call that installs it returns 0 because buffered entries arrive asynchronously",
+      "question": "Does scrolling the storefront home page to the bottom strip shift the footer, and why can a CLS read right after installing the observer show 0?",
+      "anchors": [
+        "/demo-home.vue",
+        "/matcher.vue"
+      ],
+      "scope": [
+        "auth=guest",
+        "page=home",
+        "surface=storefront-ui",
+        "viewport=1920x1080,1280x900"
       ],
       "plane": "experiential",
       "status": "active",

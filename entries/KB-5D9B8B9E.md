@@ -28,5 +28,14 @@ evidence:
     at: 2026-11-05T07:26:01.443Z
     by: session:35ec50d2
     who: Aleksandra-Mitricheva
+  - method: observation
+    deployment: vcst_qa
+    build: 56f07d69d90abb81
+    conditions: theme=3.4.0-pr-28-a2bc-a2bcadb3 (vc-frontend-next fork, upstream 2.63.0 merged); store=B2B-store; browser=edge; auth=guest
+    at: 2026-11-30T14:46:30.636Z
+    by: session:e9acf2e6
+    bodyHash: df858d95253f
+    who: Lenajava1
+    note: "Same mechanism on the fork's demo-home at 1920x1080 and 1280x900: load-time footer shift CLS 0.32-0.335 (footer top 754/646 px -> off-viewport, scrollY 0), 6 of 8 guest loads; no scroll needed."
 ---
 Fresh guest load of the storefront home page (site root) at 1280x900, Fast-3G, layout-shift observer installed pre-paint (deterministic layout runner, 6 runs): CLS 0.1731-0.1733, 96% from footer#footer (impact 0.166, moved 718px). Visually: the first paint shows header, an empty main with a centred VcLoaderOverlay (main has min-h 60vh, ~540px) and the footer at y~718, with no scrollbar. Then the home body (sign-in hero, features, subscribe; ~1470px) mounts and pushes the footer below the fold. In vc-frontend 2.59.0 the root is served by the catch-all Matcher route: it shows the loader while its previewers settle, then the internal previewer mounts the lazily imported pages/home.vue, and no skeleton or height is reserved. No image element is among the contributors. All network 2xx, console clean.
