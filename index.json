@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T14:42:52.591Z",
-  "count": 2429,
+  "generated": "2026-11-30T14:43:16.624Z",
+  "count": 2430,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -4515,6 +4515,25 @@
       "scope": [
         "surface=admin-ui",
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-1414E0C7",
+      "path": "entries/KB-1414E0C7.md",
+      "subject": "Storefront footer link grid jumps from 3 columns (<1024px) to 5 columns with 76px column gap at >=1024px, squeezing columns to ~94px at 1024 and clipping footer links with an ellipsis and no title",
+      "question": "Why are footer columns narrow and footer links truncated at 1024-1390px viewport width on the vc-frontend-next storefront?",
+      "anchors": [
+        "/demo-landing",
+        "/catalog"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next",
+        "viewport=1024-1390px"
       ],
       "plane": "experiential",
       "status": "active",
