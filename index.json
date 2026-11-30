@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T10:54:02.003Z",
-  "count": 2417,
+  "generated": "2026-11-30T11:01:49.880Z",
+  "count": 2418,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -43577,6 +43577,27 @@
       "scope": [
         "module=productsubscription",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-CBD27946",
+      "path": "entries/KB-CBD27946.md",
+      "subject": "POST /api/members/customers/invite reports every refusal inside HTTP 200 as succeeded:false with typed errors[] (per email where applicable)",
+      "question": "What does POST /api/members/customers/invite return for invalid, empty, duplicate or disallowed-role invites?",
+      "questions": [
+        "Does the admin invite customers endpoint return 400 for an empty body?",
+        "What error code does the invite API give for an already registered email?",
+        "Why does Send invitations in Admin show 'Invite error' with RoleNotAllowed?"
+      ],
+      "anchors": [
+        "POST /api/members/customers/invite"
+      ],
+      "scope": [
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",
