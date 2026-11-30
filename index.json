@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T16:43:37.748Z",
-  "count": 2442,
+  "generated": "2026-11-30T17:03:58.741Z",
+  "count": 2444,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -748,6 +748,24 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-036ED3B4",
+      "path": "entries/KB-036ED3B4.md",
+      "subject": "A multi-organization buyer has one default cart per organization on vc-frontend-next: switching organization shows that organization's cart, and switching back restores the line",
+      "question": "What happens to the cart when a buyer with several organizations switches organization on /cart?",
+      "anchors": [
+        "/cart",
+        "Query.cart"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -2313,7 +2331,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0,
       "contested": 1
     },
@@ -46842,6 +46860,25 @@
       "scope": [
         "grant=otp_email",
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D932D848",
+      "path": "entries/KB-D932D848.md",
+      "subject": "On /account/orders the My orders button sends orders(userId) and All orders sends organizationOrders(organizationId) on vc-frontend-next 3.4.0",
+      "question": "Which GraphQL operation backs the My orders and All orders toggle on /account/orders?",
+      "anchors": [
+        "/account/orders",
+        "Query.orders",
+        "Query.organizationOrders"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next"
       ],
       "plane": "experiential",
       "status": "active",
