@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T14:39:04.983Z",
-  "count": 2425,
+  "generated": "2026-11-30T14:39:16.047Z",
+  "count": 2427,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -4169,6 +4169,29 @@
       "trust": 3,
       "disputed": 0,
       "resolved": 2
+    },
+    {
+      "id": "KB-1312CCE7",
+      "path": "entries/KB-1312CCE7.md",
+      "subject": "On vcst_qa every currency's exchangeRate is 1, so switching the storefront header currency relabels the dashboard statistics (same numbers, new symbol) and cannot show whether they are converted",
+      "question": "Do the account dashboard statistics convert amounts when the buyer switches currency, or only change the symbol?",
+      "questions": [
+        "Why does the dashboard show the same totals in EUR as in USD?",
+        "What exchange rates does vcst_qa hold for EUR and GBP?"
+      ],
+      "anchors": [
+        "/account/dashboard",
+        "Query.orderStatistics",
+        "GET /api/currencies"
+      ],
+      "scope": [
+        "deployment=vcst_qa",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-1328216A",
@@ -44850,6 +44873,29 @@
       "scope": [
         "auth=api_key",
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D0E8A4D5",
+      "path": "entries/KB-D0E8A4D5.md",
+      "subject": "On the vc-frontend-next storefront the footer columns squeeze to about 67 px between 1024 and 1279 px wide: headings break mid-word and footer links are clipped with an ellipsis and no title",
+      "question": "How does the storefront footer lay out at 1024–1279 px viewport widths?",
+      "questions": [
+        "Are footer links clipped at 1024px on the storefront?",
+        "Why do footer headings break mid-word at laptop widths?"
+      ],
+      "anchors": [
+        "/demo-landing",
+        "/catalog"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next",
+        "viewport=1024-1279"
       ],
       "plane": "experiential",
       "status": "active",
