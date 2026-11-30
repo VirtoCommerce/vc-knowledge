@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T11:47:35.875Z",
-  "count": 2421,
+  "generated": "2026-11-30T12:17:02.847Z",
+  "count": 2422,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -32858,6 +32858,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-9772B388",
+      "path": "entries/KB-9772B388.md",
+      "subject": "OtpSignInEmailNotification gets the ordinary (24 h) content retention, not the 60 min sensitive one, so scheduleresend re-mails an OTP code older than 60 min while a same-minute password reset is refused with 409",
+      "question": "Which notification types does POST /api/notifications/scheduleresend treat as sensitive (60 min content window) — is the OTP sign-in email one of them?",
+      "questions": [
+        "Can an OTP sign-in code be resent from the notification journal after 60 minutes?",
+        "Does Notifications.Content.SensitiveTypes read the setting value or its allowed values?",
+        "Why does resend of an old OTP email return 200 but an old reset-password email returns 409?",
+        "Is OtpSignInEmailNotification marked [SensitiveNotification]?"
+      ],
+      "anchors": [
+        "POST /api/notifications/scheduleresend",
+        "POST /api/otp/request"
+      ],
+      "scope": [
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
