@@ -108,5 +108,14 @@ evidence:
     bodyHash: 2a0a4bb07188
     who: kutasinaelena
     note: "Regression REG-2026-11-26-0357-W2: four cards + My recent orders (5 rows, status tabs without counts, All orders -> /account/orders); a new order counted on the next load (12->13), a flag-cancelled order left all three cards immediately but stays in the list with status Cancelled; old Latest orders / Monthly spend report / Orders status absent in view and edit mode."
+  - method: observation
+    deployment: vcst_qa
+    build: 56f07d69d90abb81
+    conditions: theme=3.4.0-pr-28-a2bc-a2bcadb3; role=Organization maintainer
+    at: 2026-11-30T16:18:44.215Z
+    by: session:64adc908
+    bodyHash: 2a0a4bb07188
+    who: Lenajava1
+    note: "Next 3.4.0, multi-org maintainer in an org with many orders by other members: 'Orders placed · YTD' = 5 / $4,992.34, which equals the member's own My orders (5 non-cancelled), not the organization's All orders (>= 50 this year)."
 ---
 Signed in as a B2B org maintainer on the VCST-6078 PR build, /account/dashboard renders four stat cards — "Orders placed · WEEK", "Orders placed · MTD", "Orders placed · YTD" (order count as the big number, total amount as the sub-line, a signed "% vs last …" change when the previous period has orders; none when it is empty) and "Avg order value" ("Average per order (YTD)", no change line) — plus a "My recent orders" widget (5 rows, status chips with counts, "All orders" link) and an "Edit layout" button (edit mode with Reset / Cancel / Save layout). The previous widgets Latest orders, Monthly spend report and Orders status do not render. On load the page calls GraphQL GetLayout (scope accountDashboard; returns layout null for a user who never saved), GetOrderStatistics and GetOrders (first 5 with a status facet), all 200 with no errors[]. A user in an organization with no orders sees all cards at 0 / $0.00 and the empty state "There are no orders yet" with "Continue browsing". The status chip counts include cancelled orders while the cards exclude them (chips Completed 17 + Cancelled 13 + New 13 + Processing 6 = 49; YTD card 36). This is an unmerged PR build (vc-frontend#2552 with vc-module-x-frontend#12), not a release.
