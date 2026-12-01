@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T20:27:25.776Z",
-  "count": 2472,
+  "generated": "2026-12-01T20:34:25.820Z",
+  "count": 2474,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -47448,6 +47448,29 @@
       "resolved": 1
     },
     {
+      "id": "KB-D90E870A",
+      "path": "entries/KB-D90E870A.md",
+      "subject": "Before the VCST-7086 fix, api/payment returned methods and gateway settings to a Manager with no permissions, but a Customer-type user already got 403",
+      "question": "On Payment before the VCST-7086 fix, which users could read payment methods through api/payment?",
+      "questions": [
+        "Does a storefront Customer user get 403 from POST /api/payment/search?",
+        "Which persona reproduces the VCST-7086 payment permission bug?"
+      ],
+      "anchors": [
+        "POST /api/payment/search",
+        "GET /api/payment/{id}",
+        "GET /api/payment"
+      ],
+      "scope": [
+        "area=payment",
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-D92ABCA8",
       "path": "entries/KB-D92ABCA8.md",
       "subject": "A refused otp_email grant because the store's OTP sign-in is off is written to the sign-in log as signInType OTP, succeeded false, failureReason OtpDisabled, but asynchronously: a search issued about 1 s after the 400 returned no row, the same search seconds later returned it",
@@ -54433,6 +54456,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-F581A916",
+      "path": "entries/KB-F581A916.md",
+      "subject": "PUT /api/platform/security/roles drops permission assignedScopes when it creates a role; scopes save only on a second PUT that carries the role id",
+      "question": "Does PUT /api/platform/security/roles save permission assignedScopes when it creates a new role?",
+      "questions": [
+        "How do I create a store-scoped role through the REST API?",
+        "Why does my scoped role behave like a global one?",
+        "Why is assignedScopes empty after creating a role?"
+      ],
+      "anchors": [
+        "PUT /api/platform/security/roles",
+        "GET /api/platform/security/roles/{id}"
+      ],
+      "scope": [
+        "area=platform-security",
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
