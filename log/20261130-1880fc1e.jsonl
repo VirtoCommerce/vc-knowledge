@@ -1,0 +1,3 @@
+{"at":"2026-11-30T17:09:54.142Z","kind":"show","id":"KB-EF8D387B","state":"answer","verify":true,"via":"cli","who":"Lenajava1","call":"toolu_01KKArPXvXznb91hy7VNGkoG","agent":"main"}
+{"at":"2026-11-30T17:10:00.201Z","kind":"restart","why":"state-absent","who":"Lenajava1"}
+{"at":"2026-12-01T00:01:11.353Z","kind":"session","session":"1880fc1e","tools":112,"turns":2,"touchAt":[25,26,27,28,29,30,31,32,33,52,53,54,55,56,57,58,59,103,104,105],"agents":4,"agentTools":231,"agentTouches":25,"firstAt":"2026-11-30T15:19:46.010Z","lastAt":"2026-11-30T17:10:32.885Z","who":"Lenajava1"}
