@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T11:15:40.481Z",
-  "count": 2451,
+  "generated": "2026-12-01T11:27:41.525Z",
+  "count": 2454,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -7040,6 +7040,28 @@
       "disputed": 0
     },
     {
+      "id": "KB-1FA27547",
+      "path": "entries/KB-1FA27547.md",
+      "subject": "POST /api/catalog/listentrylinks returns 403 for a category list entry when the caller lacks catalog:categories:link, and 200 for a product entry when catalog:products:link is held",
+      "question": "Does POST /api/catalog/listentrylinks enforce catalog:categories:link separately from catalog:products:link?",
+      "questions": [
+        "What does linking a whole category into a virtual catalog return for a user without catalog:categories:link?",
+        "Is the VCST-5318 category-link permission enforced server-side?"
+      ],
+      "anchors": [
+        "POST /api/catalog/listentrylinks"
+      ],
+      "scope": [
+        "module=catalog",
+        "operation=list-entry-link",
+        "surface=admin-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-1FE8762E",
       "path": "entries/KB-1FE8762E.md",
       "subject": "ImageTools 3.1006.0: thumbnail run notification always reports totalCount 0 / processedCount 0, and an invalid option backgroundColor is saved, then aborts the whole run with a raw stack trace",
@@ -10976,6 +10998,28 @@
       "disputed": 0
     },
     {
+      "id": "KB-331E6E65",
+      "path": "entries/KB-331E6E65.md",
+      "subject": "The new Admin shell category blade has no Automatic links widget (visible: Properties, Descriptions, SEO, Links, Assets; hidden: Index, Tags)",
+      "question": "Where is the Automatic links blade for a category in the new Admin shell?",
+      "questions": [
+        "Does the new admin shell category blade offer an automatic-link query widget?",
+        "Which widgets does the new admin shell category blade show?"
+      ],
+      "anchors": [
+        "GET /api/catalog/categories/{id}",
+        "POST /api/catalog/categories/{id}/automatic-links"
+      ],
+      "scope": [
+        "module=catalog",
+        "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-3320D7D3",
       "path": "entries/KB-3320D7D3.md",
       "subject": "Account sidebar items 'Missions & challenges' and 'Coupons & promotions' break mid-word at viewports 768-1279 px on every /account/* page",
@@ -12140,6 +12184,28 @@
       ],
       "scope": [
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-38612E35",
+      "path": "entries/KB-38612E35.md",
+      "subject": "In the new Admin shell the Link items picker of a virtual catalog lets a user without catalog:categories:link check category rows",
+      "question": "Does the Admin link picker hide or disable category selection for a user without catalog:categories:link?",
+      "questions": [
+        "Is VCST-5318 AC-1 (category rows not selectable without categories:link) met in the new admin shell?",
+        "Can a restricted user select a category in Select categories and products to link?"
+      ],
+      "anchors": [
+        "POST /api/catalog/listentrylinks"
+      ],
+      "scope": [
+        "module=catalog",
+        "operation=link-picker",
+        "surface=admin-ui"
       ],
       "plane": "experiential",
       "status": "active",
