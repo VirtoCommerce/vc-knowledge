@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T22:17:08.848Z",
-  "count": 2478,
+  "generated": "2026-12-01T22:25:51.878Z",
+  "count": 2479,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -3141,7 +3141,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -6181,7 +6181,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0,
       "resolved": 1
     },
@@ -44984,6 +44984,27 @@
       "trust": 2,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-CD6A5143",
+      "path": "entries/KB-CD6A5143.md",
+      "subject": "Admin order detail blade shows no Comments widget on subscription-renewal orders; it is present on ordinary orders",
+      "question": "When does the Admin order detail blade show the Comments widget?",
+      "questions": [
+        "Why is there no comments widget on some orders in the Admin orders blade?",
+        "How do I add a comment to a subscription renewal order in Admin?"
+      ],
+      "anchors": [
+        "GET /api/order/customerOrders/{id}"
+      ],
+      "scope": [
+        "module=orders",
+        "surface=admin-spa"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-CD6FC58A",
