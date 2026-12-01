@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T20:01:59.023Z",
-  "count": 2470,
+  "generated": "2026-12-01T20:20:39.808Z",
+  "count": 2471,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -15267,6 +15267,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-4546D567",
+      "path": "entries/KB-4546D567.md",
+      "subject": "Failed Basic-auth passwords on platform API calls count toward lockout, lock the account after MaxFailedAccessAttempts and are written to the sign-in log",
+      "question": "Does Authorization: Basic on a platform API call count failed passwords and lock the account out?",
+      "questions": [
+        "Is Basic authentication subject to account lockout?",
+        "Does a wrong Basic password write a sign-in log row?",
+        "Can Basic auth be used to guess passwords without lockout?"
+      ],
+      "anchors": [
+        "GET /api/platform/security/currentuser",
+        "POST /api/platform/security/sign-in-log/search"
+      ],
+      "scope": [
+        "auth=basic",
+        "surface=platform-rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
