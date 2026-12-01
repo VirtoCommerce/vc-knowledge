@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T11:10:03.254Z",
-  "count": 2448,
+  "generated": "2026-12-01T11:15:40.481Z",
+  "count": 2451,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -11916,7 +11916,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -22524,7 +22524,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -25734,6 +25734,30 @@
       "scope": [
         "feature=configurable-products",
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-76EEBDD4",
+      "path": "entries/KB-76EEBDD4.md",
+      "subject": "An Integer member dynamic property is not validated: REST rounds 3.5 to 4 and stores null for 'abc' (both 204), and the vc-shell Admin input turns typed 3.5 into 35",
+      "question": "What happens when a non-integer value is saved to an Integer dynamic property on a member (PUT /api/members, Admin contact widget)?",
+      "questions": [
+        "Does PUT /api/members reject a decimal value for an Integer dynamic property?",
+        "Is a text value for an Integer dynamic property rejected with 400?",
+        "Why did an Integer dynamic property value become 35 after typing 3.5 in Admin?"
+      ],
+      "anchors": [
+        "PUT /api/members",
+        "/customers/customer-contact"
+      ],
+      "scope": [
+        "feature=dynamic-properties",
+        "surface=admin-spa",
+        "surface=platform-rest"
       ],
       "plane": "experiential",
       "status": "active",
@@ -33637,6 +33661,31 @@
       "resolved": 1
     },
     {
+      "id": "KB-99139825",
+      "path": "entries/KB-99139825.md",
+      "subject": "PUT /api/members does not validate Dictionary dynamic property values: free text and an item of another property are stored (204); the Admin widget only offers the property's own items",
+      "question": "Does the platform restrict a Dictionary dynamic property on a member to its predefined items (PUT /api/members, Admin)?",
+      "questions": [
+        "Can free text be saved to a dictionary dynamic property through REST?",
+        "Is a dictionary item from another property accepted on PUT /api/members?",
+        "How are dictionary items managed in the vc-shell Admin?"
+      ],
+      "anchors": [
+        "PUT /api/members",
+        "POST /api/platform/dynamic/dictionaryitems/search",
+        "/dynamic-properties/dictionary-items"
+      ],
+      "scope": [
+        "feature=dynamic-properties",
+        "surface=admin-spa",
+        "surface=platform-rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-996BDF08",
       "path": "entries/KB-996BDF08.md",
       "subject": "cart-level promotion reward placement",
@@ -39170,6 +39219,24 @@
         "action=revert",
         "grant=impersonate",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-B352FC44",
+      "path": "entries/KB-B352FC44.md",
+      "subject": "A dynamic property name can exist on both Contact and Organization; values are independent per entity type",
+      "question": "Can the same dynamic property name be created for Contact and Organization, and do their values stay independent?",
+      "anchors": [
+        "POST /api/platform/dynamic/properties",
+        "PUT /api/members"
+      ],
+      "scope": [
+        "feature=dynamic-properties",
+        "surface=admin-spa"
       ],
       "plane": "experiential",
       "status": "active",
