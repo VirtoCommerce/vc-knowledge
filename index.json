@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T08:32:15.170Z",
-  "count": 2445,
+  "generated": "2026-12-01T08:49:08.817Z",
+  "count": 2446,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -14501,6 +14501,30 @@
       "scope": [
         "module=virtocommerce.pushmessages",
         "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-41EEC6D0",
+      "path": "entries/KB-41EEC6D0.md",
+      "subject": "On the vc-frontend-next PR-29 build the storefront footer link grid is 3 columns from 640 to 1439 px and switches to 5 columns with a 76 px gap at 1440 px; no footer link is clipped at 1024-1439",
+      "question": "How does the storefront footer link grid (.app-footer__links) lay out between 1024 and 1440 px on vc-frontend-next after the footer-columns fix?",
+      "questions": [
+        "Are footer links still truncated at 1024 px on vc-frontend-next?",
+        "At which width does the vc-frontend-next footer switch to five columns?",
+        "Do footer column titles break mid-word at 1280 px on the Next storefront?",
+        "Do vc-frontend-next footer links have a title attribute?"
+      ],
+      "anchors": [
+        "/catalog"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next",
+        "viewport=1023-1920px"
       ],
       "plane": "experiential",
       "status": "active",
