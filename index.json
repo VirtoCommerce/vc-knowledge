@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T20:34:25.820Z",
-  "count": 2474,
+  "generated": "2026-12-01T21:02:40.706Z",
+  "count": 2475,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -21330,6 +21330,29 @@
       "trust": 5,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-5F20EBBC",
+      "path": "entries/KB-5F20EBBC.md",
+      "subject": "The classic Admin order line items blade and line detail blade show the list price as \"Price per item\" and the per-unit discount rounded to 2 decimals; placedPrice is not shown anywhere",
+      "question": "Which price does the Admin order line items blade show, and does it show placedPrice unrounded?",
+      "questions": [
+        "Does the Admin order blade show the placed (sale) unit price of a line?",
+        "Why does price minus discount times quantity not match the line total in the Admin order blade?",
+        "Does the Admin Shell order line grid show placedPrice?"
+      ],
+      "anchors": [
+        "/apps/admin-shell#/orders/order/{id}",
+        "GET /api/order/customerOrders/{id}"
+      ],
+      "scope": [
+        "entity=customer-order-line-item",
+        "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-5F2B246A",
