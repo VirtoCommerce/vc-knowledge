@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T11:27:41.525Z",
-  "count": 2454,
+  "generated": "2026-12-01T11:28:18.961Z",
+  "count": 2455,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -54772,6 +54772,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-F93C0B49",
+      "path": "entries/KB-F93C0B49.md",
+      "subject": "On vcptcore_stable (Customer 3.1011.4) the password grant with organization_id of a locked membership is refused with user_is_locked_in_organization; there is no fallback to the contact's other organization",
+      "question": "On the stable bundle, does POST /connect/token password grant fall back to another organization when the sent organization_id membership is locked?",
+      "questions": [
+        "Does the organization fallback on sign-in exist on stable 15?",
+        "What does the storefront password sign-in return on vcptcore_stable when the last-used organization membership is locked?"
+      ],
+      "anchors": [
+        "POST /connect/token"
+      ],
+      "scope": [
+        "feature=organization-fallback",
+        "persona=multi-org",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
