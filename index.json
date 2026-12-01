@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T11:46:11.606Z",
-  "count": 2463,
+  "generated": "2026-12-01T11:49:49.964Z",
+  "count": 2464,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -3450,6 +3450,30 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-0E81D759",
+      "path": "entries/KB-0E81D759.md",
+      "subject": "New Admin (vc-shell) blade toolbars keep the first-rendered title and click handler: Paste stays 'Paste (0)' after Cut although it becomes enabled",
+      "question": "In the new Admin catalog browse blade, does the Paste (n) toolbar button show how many items were cut?",
+      "questions": [
+        "Why does a new Admin toolbar button become enabled but keep a stale count in its label?",
+        "Does the vc-shell blade toolbar update a button's title when the blade's toolbar items recompute?",
+        "Why does the new Admin picker Select button send the selection that existed when the picker opened?"
+      ],
+      "anchors": [
+        "POST /api/catalog/listentrylinks",
+        "POST /api/catalog/products/associations"
+      ],
+      "scope": [
+        "component=vc-shell-blade-toolbar",
+        "module=catalog",
+        "surface=admin-spa"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
