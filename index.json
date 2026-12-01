@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T13:07:14.694Z",
-  "count": 2468,
+  "generated": "2026-12-01T15:41:43.591Z",
+  "count": 2469,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -39633,6 +39633,28 @@
         "layer=platform-grid-style",
         "surface=admin-spa",
         "wcag=1.4.11-1.1.1"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-B3F84443",
+      "path": "entries/KB-B3F84443.md",
+      "subject": "New Admin product blade drops an existing Measure property value's unit when only the numeric value is edited: POST /api/catalog/products carries the new value without unitOfMeasureId",
+      "question": "Does editing the number of a Measure property that already has a unit keep the unit in the new Admin product blade?",
+      "questions": [
+        "Why does a product weight property revert to kg after I change its number in the new Admin?",
+        "Is unitOfMeasureId preserved when a measure property value is edited on the vc-shell product blade?",
+        "Measure property value edit loses unit of measure on save"
+      ],
+      "anchors": [
+        "POST /api/catalog/products"
+      ],
+      "scope": [
+        "module=catalog",
+        "surface=admin-spa"
       ],
       "plane": "experiential",
       "status": "active",
