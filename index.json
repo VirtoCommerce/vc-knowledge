@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T11:28:18.961Z",
-  "count": 2455,
+  "generated": "2026-12-01T11:30:55.630Z",
+  "count": 2461,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -10210,6 +10210,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-2F570172",
+      "path": "entries/KB-2F570172.md",
+      "subject": "New Admin item picker (associations, bill of materials, Link items) loses the selection: toolbar stays 'Select (0)' and the save request carries an empty array",
+      "question": "Can products or categories be associated or linked from the Admin picker blade?",
+      "questions": [
+        "Why does adding an association in the Admin do nothing?",
+        "Why does Link items into a virtual category not create a link?",
+        "What body does the Admin send to POST /api/catalog/products/associations after picking items?"
+      ],
+      "anchors": [
+        "POST /api/catalog/products/associations",
+        "POST /api/catalog/listentrylinks"
+      ],
+      "scope": [
+        "module=catalog",
+        "surface=admin-spa"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-2F64A447",
       "path": "entries/KB-2F64A447.md",
       "subject": "Target-org member reads a Customer-scope share only through sharedWishlist(sharingKey); wishlist(listId) is Forbidden and wishlists() omits it",
@@ -11017,7 +11040,7 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 1
     },
     {
       "id": "KB-3320D7D3",
@@ -25723,6 +25746,28 @@
       "resolved": 2
     },
     {
+      "id": "KB-75BD2ABF",
+      "path": "entries/KB-75BD2ABF.md",
+      "subject": "In the new Admin the 'Automatic links' widget appears only on virtual-catalog categories; a physical category mapped into a virtual catalog shows Links but no Automatic links",
+      "question": "Which Admin category blades show the Automatic links widget?",
+      "questions": [
+        "Where is the Automatic links widget in the Admin category blade?",
+        "What columns does the Admin Links blade show for a product or category linked to a virtual catalog?"
+      ],
+      "anchors": [
+        "/catalog/catalog-category/{id}",
+        "GET /api/catalog/categories/{id}"
+      ],
+      "scope": [
+        "module=catalog",
+        "surface=admin-spa"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-75BD84BE",
       "path": "entries/KB-75BD84BE.md",
       "subject": "UCP cart projection omits promotion gift lines that exist in the platform cart",
@@ -31566,6 +31611,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-906E96A3",
+      "path": "entries/KB-906E96A3.md",
+      "subject": "POST /api/catalog/properties with an invalid property name returns 500 'Validation failed', and validate-property-name reports that name as valid",
+      "question": "What does POST /api/catalog/properties return for a property name with spaces or special characters?",
+      "questions": [
+        "Which characters are allowed in a catalog property name?",
+        "Does validate-property-name check the name format?"
+      ],
+      "anchors": [
+        "POST /api/catalog/properties",
+        "POST /api/catalog/properties/validate-property-name"
+      ],
+      "scope": [
+        "module=catalog",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -40261,6 +40328,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-B7D7E330",
+      "path": "entries/KB-B7D7E330.md",
+      "subject": "Admin product Clone opens an unsaved copy from GET /api/catalog/products/{id}/clone with a generated SKU and the same name; Save creates it with BOM associations and variations copied under new ids",
+      "question": "How does the Admin product Clone work and what does it copy?",
+      "questions": [
+        "Does cloning a bill-of-materials product copy its components?",
+        "Are variations copied when a product is cloned?",
+        "Does the Admin ask for confirmation before cloning a product?"
+      ],
+      "anchors": [
+        "GET /api/catalog/products/{id}/clone",
+        "POST /api/catalog/products"
+      ],
+      "scope": [
+        "module=catalog",
+        "surface=admin-spa"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-B80BC7C6",
       "path": "entries/KB-B80BC7C6.md",
       "subject": "After sign-in, an organization's own white-labeling themePresetName replaces the store preset on every page (home, /catalog, /cart): html data-preset, --color-primary-500 and solid-primary button backgrounds all follow the organization preset",
@@ -46434,6 +46524,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-D57BD35D",
+      "path": "entries/KB-D57BD35D.md",
+      "subject": "New Admin product Videos blade 'Add video' only calls POST /api/catalog/videos/create and never saves, so the video is not persisted",
+      "question": "Does the Admin product Videos blade persist a video added by URL?",
+      "questions": [
+        "Why does a video added in the Admin Videos blade not appear in the list?",
+        "What does POST /api/catalog/videos/create do - does it save the video?",
+        "Which request saves a product video?"
+      ],
+      "anchors": [
+        "POST /api/catalog/videos/create",
+        "POST /api/catalog/videos",
+        "POST /api/catalog/videos/search"
+      ],
+      "scope": [
+        "module=catalog",
+        "surface=admin-spa"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-D59DDAAD",
       "path": "entries/KB-D59DDAAD.md",
       "subject": "A storefront organization switch that fails at /connect/token still stores the target org as last-used and signs the buyer out, so the next code sign-in sends the refused org",
@@ -46983,6 +47097,28 @@
         "file-scope=product-configuration",
         "owner=empty",
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D8622762",
+      "path": "entries/KB-D8622762.md",
+      "subject": "New Admin Videos grid requests the thumbnail with an _sm suffix (hqdefault_sm.jpg), which 404s for YouTube thumbnails, and the product Videos widget shows no count",
+      "question": "Why are video thumbnails broken in the Admin product Videos blade?",
+      "questions": [
+        "What URL does the Admin Videos grid load for a video thumbnail?",
+        "Does the product Videos widget show a count?"
+      ],
+      "anchors": [
+        "POST /api/catalog/videos/search",
+        "/catalog/catalog-product/{id}"
+      ],
+      "scope": [
+        "module=catalog",
+        "surface=admin-spa"
       ],
       "plane": "experiential",
       "status": "active",
