@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T21:02:40.706Z",
-  "count": 2475,
+  "generated": "2026-12-01T21:13:07.982Z",
+  "count": 2476,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -34860,6 +34860,31 @@
       "plane": "experiential",
       "status": "active",
       "trust": 4,
+      "disputed": 0
+    },
+    {
+      "id": "KB-9DD1BB55",
+      "path": "entries/KB-9DD1BB55.md",
+      "subject": "vc-frontend 2.63.0 shows catalog and cart line prices WITHOUT tax (tax only as a separate Order summary row) and shows no tier/volume table on the PDP",
+      "question": "Does the vc-frontend storefront show product and cart line prices with or without tax, and does the PDP show tier prices?",
+      "questions": [
+        "Are storefront PDP prices tax-inclusive?",
+        "Where does the shopper see tax on the cart page?",
+        "Does the PDP render a volume pricing table for tier prices?",
+        "Does the cart show a notice when a tier price kicks in?"
+      ],
+      "anchors": [
+        "/cart",
+        "Query.product",
+        "Query.cart"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
