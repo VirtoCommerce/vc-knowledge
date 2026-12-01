@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T11:38:26.548Z",
-  "count": 2462,
+  "generated": "2026-12-01T11:46:11.606Z",
+  "count": 2463,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -2656,6 +2656,29 @@
       "trust": 2,
       "disputed": 0,
       "resolved": 1
+    },
+    {
+      "id": "KB-0BA1A1A5",
+      "path": "entries/KB-0BA1A1A5.md",
+      "subject": "POST /api/catalog/properties/validate-property-name checks only name uniqueness/type collisions, never the property-name format rule",
+      "question": "Does validate-property-name reject a property name with spaces or special characters?",
+      "questions": [
+        "Which property name rules does validate-property-name enforce?",
+        "Why does validate-property-name return isValid true for an invalid property name?",
+        "Where is the catalog property name regex enforced?"
+      ],
+      "anchors": [
+        "POST /api/catalog/properties/validate-property-name",
+        "POST /api/catalog/properties"
+      ],
+      "scope": [
+        "module=catalog",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-0BA573B5",
