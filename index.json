@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T12:06:20.635Z",
-  "count": 2466,
+  "generated": "2026-12-01T13:01:42.354Z",
+  "count": 2467,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -36912,6 +36912,28 @@
         "module=salesrep",
         "role=sales-rep",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-A861A646",
+      "path": "entries/KB-A861A646.md",
+      "subject": "The new Admin shell Automatic links blade of a virtual-catalog category is a query generator: Source catalog* selector, Search query field, toolbar Save, Reset, Preview, Create links, Delete links",
+      "question": "What controls does the Automatic links blade of a virtual-catalog category show in the new Admin shell?",
+      "questions": [
+        "Is the category Automatic links blade a list of virtual catalog assignments?",
+        "Which toolbar buttons does the catalog-auto-links blade have?"
+      ],
+      "anchors": [
+        "/catalog/catalog-auto-links",
+        "GET /api/catalog/categories/{id}"
+      ],
+      "scope": [
+        "module=catalog",
+        "surface=admin-spa"
       ],
       "plane": "experiential",
       "status": "active",

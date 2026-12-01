@@ -12,3 +12,4 @@
 {"at":"2026-12-01T10:20:35.137Z","kind":"confirm","id":"KB-98307E42","deployment":"vcptcore_qa1","trust":2,"build":"bd5a2e1902d6d367","client":"2ae747f7","via":"mcp","call":"toolu_01TFuPoTDfh51FYx7JTTYcwQ","topic":"user API keys hashed shown once","who":"kutasinaelena","agent":"qa-backend-expert"}
 {"at":"2026-12-01T10:32:24.236Z","kind":"confirm","id":"KB-D8185F8B","deployment":"vcptcore_qa1","trust":2,"build":"bd5a2e1902d6d367","client":"2ae747f7","via":"mcp","call":"toolu_01PUYVB2V71apKHSHeEt6gyA","topic":"platform client API keys","who":"kutasinaelena","agent":"qa-backend-expert"}
 {"at":"2026-12-01T10:32:24.770Z","kind":"confirm","id":"KB-E67B7866","deployment":"vcptcore_qa1","trust":2,"build":"bd5a2e1902d6d367","client":"2ae747f7","via":"mcp","call":"toolu_01Ugk4JLSjUnSP2DxCp9j4tn","topic":"platform client API keys","who":"kutasinaelena","agent":"qa-backend-expert"}
+{"at":"2026-12-01T12:08:22.887Z","kind":"restart","why":"state-dropped","who":"kutasinaelena"}
