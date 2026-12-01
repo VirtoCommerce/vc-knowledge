@@ -100,5 +100,14 @@ evidence:
     defect: VCST-6605
     who: kutasinaelena
     note: "Still present on theme 2.63.0-alpha.2681, Firefox, personal account: USD->EUR on USD-only PEPSI 201482 PDP shows Price €0.00, disabled stepper, In stock 906, no unavailability message; related cards €0.00."
+  - method: observation
+    deployment: vcptcore_qa1
+    build: 60e8119339f19e7c
+    conditions: theme=2.63.0; store=B2B-store; role=organization user; browser=edge
+    at: 2026-12-01T21:34:53.868Z
+    by: session:eeaf30f6
+    bodyHash: 7d17b2f3b058
+    who: kutasinaelena
+    note: "REG-2026-12-01-2112 edge: USD->EUR on USD-only Epson XP-820 (553390824) PDP shows Price EUR 0.00, disabled stepper, In stock 9999+, no unavailability message; catalog card for ASUS Zenfone 2 parent shows From EUR 0.00. Still present."
 ---
 Signed-in buyer, store with USD+EUR. Product priced only in USD (xAPI EUR price.actual 0, isBuyable false). Header currency -> EUR: product page 'Price and delivery' reads 'Price: €0.00', quantity stepper and input disabled, in-stock badge still shown, no message that the product is unavailable in this currency. The cart (converted to EUR) shows that line at €0.00; catalog cards show '€0.00'. A product with an EUR price shows its EUR price-list value, not a conversion.
