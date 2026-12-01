@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T08:49:33.375Z",
-  "count": 2446,
+  "generated": "2026-12-01T09:02:39.072Z",
+  "count": 2447,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -21991,6 +21991,27 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-644E3FC8",
+      "path": "entries/KB-644E3FC8.md",
+      "subject": "The AngularJS admin's Resend messages on a delivered notification shows only \"409: Conflict\", without the API's explanation that the content expired or was deleted",
+      "question": "What does the old (AngularJS) admin show when Resend messages is refused for a delivered or expired notification?",
+      "questions": [
+        "Does the Notification activity feed explain why a resend failed with 409?",
+        "What error text does an admin see when resending a delivered reset email after the content-isolation change?"
+      ],
+      "anchors": [
+        "POST /api/notifications/scheduleresend"
+      ],
+      "scope": [
+        "admin=angularjs",
+        "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
