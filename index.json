@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T11:30:55.630Z",
-  "count": 2461,
+  "generated": "2026-12-01T11:38:26.548Z",
+  "count": 2462,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -14059,6 +14059,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 5,
+      "disputed": 0
+    },
+    {
+      "id": "KB-3FE52A11",
+      "path": "entries/KB-3FE52A11.md",
+      "subject": "GET /api/catalog/videos/options reports whether a YouTube API key is configured (isYouTubeApiKeyConfigured)",
+      "question": "How can a test tell whether the Catalog video feature has a YouTube API key configured on a stand?",
+      "questions": [
+        "GET /api/catalog/videos/options isYouTubeApiKeyConfigured",
+        "Is a YouTube API key set for catalog product videos?",
+        "How to check the precondition 'YouTube API key not configured' for catalog video cases"
+      ],
+      "anchors": [
+        "GET /api/catalog/videos/options"
+      ],
+      "scope": [
+        "feature=product-videos",
+        "module=catalog",
+        "surface=admin-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
