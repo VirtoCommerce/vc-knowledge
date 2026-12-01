@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-11-30T17:03:58.741Z",
-  "count": 2444,
+  "generated": "2026-12-01T08:32:15.170Z",
+  "count": 2445,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -40036,6 +40036,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-B7D379A9",
+      "path": "entries/KB-B7D379A9.md",
+      "subject": "POST /api/platform/export without an exportManifest in the body answers 200, then the backup job ends with errorCount 1 \"Object reference not set to an instance of an object.\" and a 0-byte backup blob, whatever is selected",
+      "question": "Why does a platform backup (POST /api/platform/export) finish with \"Object reference not set to an instance of an object.\" and no download?",
+      "questions": [
+        "What body does POST /api/platform/export need?",
+        "Is the exportManifest field required in a platform backup request?",
+        "Platform backup job fails immediately with NullReferenceException and totalCount 0 - why?"
+      ],
+      "anchors": [
+        "POST /api/platform/export",
+        "GET /api/platform/export/manifest/new"
+      ],
+      "scope": [
+        "module=virtocommerce.backuprestore",
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
