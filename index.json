@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T11:49:49.964Z",
-  "count": 2464,
+  "generated": "2026-12-01T12:06:20.635Z",
+  "count": 2466,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -12541,6 +12541,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-39B1FE01",
+      "path": "entries/KB-39B1FE01.md",
+      "subject": "In the vc-shell Admin an Integer dynamic property input traps keyboard focus: Tab and Shift+Tab do not leave the field, and Ctrl+A is swallowed",
+      "question": "Can a keyboard user Tab out of an Integer dynamic property field in the vc-shell Admin contact blade?",
+      "questions": [
+        "Does Tab move focus out of a VcInput type=integer field?",
+        "Why can't I select all text in an Admin Integer field with Ctrl+A?",
+        "Is the vc-shell integer input a keyboard trap?"
+      ],
+      "anchors": [
+        "/customers/customer-contact"
+      ],
+      "scope": [
+        "admin=vc-shell",
+        "feature=dynamic-properties",
+        "surface=admin-spa"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -31030,6 +31053,30 @@
       ],
       "scope": [
         "surface=admin-spa"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-8D000920",
+      "path": "entries/KB-8D000920.md",
+      "subject": "In the new Admin Link items picker the Select button counts only entry types the user may link, while row checkboxes are not permission-gated",
+      "question": "Is the Admin Link items picker's Select button enabled when a user without the link permission for an entry type ticks only that type?",
+      "questions": [
+        "Does the vc-shell link picker disable Select when only category rows are ticked and the user lacks catalog:categories:link?",
+        "Which part of the new Admin link picker enforces catalog:categories:link and catalog:products:link?",
+        "Can a user without catalog:products:link tick a product row in the Link items picker?"
+      ],
+      "anchors": [
+        "POST /api/catalog/listentrylinks",
+        "/catalog/catalog-browse"
+      ],
+      "scope": [
+        "module=catalog",
+        "operation=link-picker",
+        "surface=admin-ui"
       ],
       "plane": "experiential",
       "status": "active",
