@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T21:41:41.504Z",
-  "count": 2477,
+  "generated": "2026-12-01T21:49:08.237Z",
+  "count": 2478,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -28715,6 +28715,24 @@
       ],
       "scope": [
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-83475E78",
+      "path": "entries/KB-83475E78.md",
+      "subject": "On vcptcore_qa1 (theme 2.63.0) the ProductComparison module is not installed: /compare is a 404 and no Compare link or Add to Compare control appears for guests or signed-in buyers",
+      "question": "Why does /compare return 404 and no Add to Compare button appear on the vcptcore_qa1 storefront?",
+      "anchors": [
+        "/compare",
+        "Mutation.saveProductsToCompareList"
+      ],
+      "scope": [
+        "deployment=vcptcore_qa1",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
