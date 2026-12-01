@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T15:41:43.591Z",
-  "count": 2469,
+  "generated": "2026-12-01T20:01:59.023Z",
+  "count": 2470,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -7713,6 +7713,24 @@
       "scope": [
         "feature=session",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-223D85F9",
+      "path": "entries/KB-223D85F9.md",
+      "subject": "An AI-agent OAuth client's PKCE is stored as the entry ft:pkce inside permissions, not in requirements",
+      "question": "How is Require PKCE stored when an OAuth application is saved through POST /api/platform/oauthapps?",
+      "anchors": [
+        "POST /api/platform/oauthapps",
+        "POST /api/platform/oauthapps/search"
+      ],
+      "scope": [
+        "platform=3.1106.0",
+        "surface=platform-api"
       ],
       "plane": "experiential",
       "status": "active",
