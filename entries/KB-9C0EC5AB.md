@@ -64,5 +64,14 @@ evidence:
     bodyHash: d2299d649f0c
     defect: suspected
     note: "Re-observed 2026-11-18 (REG-2026-11-18-2014 CART-051), 3/3 switches. USD cart with QA-MULTICUR-001 x2 + Fixed Rate (Ground) $10 -> EUR: changeCartCurrency returned a different cart id (the EUR cart) with shipments [] (first time that cart existed), UI 'Select a delivery method', shipping EUR0.00, subtotal/tax/total re-priced correctly (EUR44.98/0.90/45.88). Chose Air in EUR, switched to USD: response = USD cart's own stale Ground $10, not Air. Switched to EUR again: EUR cart's own Air EUR50, not Ground. Source at XCart 3.1048.0 (ChangeCartCurrencyCommandHandler.Handle) clears and copies Items only — shipments, payments and coupons are never copied to the target-currency cart."
+  - method: observation
+    deployment: vcptcore_qa1
+    build: 60e8119339f19e7c
+    conditions: theme=2.63.0; store=B2B-store; role=personal customer; browser=chromium
+    at: 2026-12-01T21:40:08.691Z
+    by: session:eeaf30f6
+    bodyHash: d2299d649f0c
+    who: kutasinaelena
+    note: "REG-2026-12-01-2112 CART-049/051 on vcptcore_qa1: USD cart (AGENT-TEST-PO-D-001 $31 + PO-F-001 $45, Fixed Rate (Ground) +$10, total $86) -> EUR: lines re-priced from EUR list (EUR27.40 + EUR39.90 = EUR67.30) but Delivery method reset to 'Select a delivery method', Shipping EUR0.00, Total EUR67.30; re-selecting Ground gave +EUR10.00 (same numeric)."
 ---
 Signed-in personal user, B2B-store, consolidated cart+checkout page. USD cart with QA-MULTICUR-001 x2 and 'Fixed Rate (Ground)' selected (shipping +$150). Switching the header currency to EUR showed the same line re-priced from the EUR pricelist (EUR22.49 x2) but Delivery method reset to 'Select a delivery method' and Shipping cost EUR0.00. After selecting Ground in EUR, switching back to USD still showed Ground; choosing 'Fixed Rate (Air)' in USD and switching to EUR again showed the EUR cart's earlier Ground (EUR150), not Air. So line items (and their removal — an emptied USD cart also empties the EUR view) follow the switch, while the shipment stays per-currency cart; an applied coupon was also not carried (EUR cart showed no coupon). Fixed-rate shipping is the same numeric amount in both currencies (150 / EUR150).

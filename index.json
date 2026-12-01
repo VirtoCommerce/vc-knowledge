@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T21:34:54.573Z",
-  "count": 2476,
+  "generated": "2026-12-01T21:41:41.504Z",
+  "count": 2477,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -30102,7 +30102,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 5,
+      "trust": 6,
       "disputed": 0
     },
     {
@@ -34439,7 +34439,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 5,
+      "trust": 6,
       "disputed": 0
     },
     {
@@ -37044,6 +37044,28 @@
       "scope": [
         "module=catalog",
         "surface=admin-spa"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-A8636F04",
+      "path": "entries/KB-A8636F04.md",
+      "subject": "On the product page quantity field, Backspace-clearing 234 digit by digit sends UpdateShortCartItemQuantity with 23 while the field is still focused and empty, and 2 on blur",
+      "question": "On the product page, what does the quantity stepper field send to the cart when a quantity of 234 is cleared with Backspace digit by digit?",
+      "questions": [
+        "Does the PDP quantity field commit half-deleted quantities to the cart?",
+        "What does the PDP in-cart indicator show after clearing the quantity field with Backspace?"
+      ],
+      "anchors": [
+        "Mutation.updateCartQuantity",
+        "/cart"
+      ],
+      "scope": [
+        "page=product-detail",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -48523,7 +48545,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
