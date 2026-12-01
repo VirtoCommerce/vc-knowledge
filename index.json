@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T09:02:39.072Z",
-  "count": 2447,
+  "generated": "2026-12-01T10:12:06.771Z",
+  "count": 2448,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -14056,6 +14056,27 @@
       "scope": [
         "surface=admin-ui",
         "theme=dark"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-403F05E5",
+      "path": "entries/KB-403F05E5.md",
+      "subject": "Event Bus connection APIs return the Azure Event Grid AccessKey unmasked in connectionOptionsSerialized",
+      "question": "Does POST /api/eventbus/connections/search return the Azure Event Grid AccessKey in plain text?",
+      "questions": [
+        "Is the Event Bus connection access key masked in the REST API?",
+        "What does GET /api/eventbus/connections/{name} return in connectionOptionsSerialized?"
+      ],
+      "anchors": [
+        "POST /api/eventbus/connections/search",
+        "GET /api/eventbus/connections/{id}"
+      ],
+      "scope": [
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
