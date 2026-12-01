@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T20:20:39.808Z",
-  "count": 2471,
+  "generated": "2026-12-01T20:27:25.776Z",
+  "count": 2472,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -43912,6 +43912,28 @@
         "Query.return",
         "Query.returnStatuses",
         "DELETE /api/platform/security/users"
+      ],
+      "scope": [
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-C8640F3F",
+      "path": "entries/KB-C8640F3F.md",
+      "subject": "xAPI product tierPrices.priceWithTax is lower than tierPrices.price × (1 + tax rate) when the product has a list/sale discount",
+      "question": "Does tierPrices.priceWithTax on the xAPI product price equal the tier price plus tax?",
+      "questions": [
+        "why is tier priceWithTax less than the tier price",
+        "product price tierPrices priceWithTax wrong with tax enabled",
+        "Query.product price tierPrices priceWithTax vs saleWithTax"
+      ],
+      "anchors": [
+        "Query.product",
+        "Query.products"
       ],
       "scope": [
         "surface=xapi"
