@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-01T13:01:42.354Z",
-  "count": 2467,
+  "generated": "2026-12-01T13:07:14.694Z",
+  "count": 2468,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -25899,6 +25899,27 @@
       "scope": [
         "element=related-products-carousel",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-760A3C0D",
+      "path": "entries/KB-760A3C0D.md",
+      "subject": "New Admin product blade drops a Measure property's unit when the unit is chosen before the numeric value is entered: POST /api/catalog/products carries the value without unitOfMeasureId",
+      "question": "Does the Admin product blade save the unit of measure picked for a Measure property?",
+      "questions": [
+        "Why does a product Measure property revert to the default unit after save?",
+        "Is unitOfMeasureId saved when the unit is selected before typing the value?"
+      ],
+      "anchors": [
+        "POST /api/catalog/products"
+      ],
+      "scope": [
+        "module=catalog",
+        "surface=admin-spa"
       ],
       "plane": "experiential",
       "status": "active",

@@ -38,5 +38,14 @@ evidence:
     defect: suspected
     who: kutasinaelena
     note: "Re-observed 3/3 per value on a fresh Contact Integer property. More: JSON 2.5 -> stored 2 (round half to even, Convert.ToInt32); string \"3.5\" -> null like \"abc\"; 2147483648 -> HTTP 500 {\"message\":\"Value was either too large or too small for an Int32.\"}, value unchanged. Source at vc-platform 3.1106.0: DynamicPropertyObjectValueEntity.SetValue uses value.ToNullable<int>() (Convert.ChangeType for numbers; string overload swallows the parse exception and returns null). The Admin part (typed '.' dropped, so 3.5 -> 35; pasted 3.5 -> 3) matches the documented VcInput type=integer behaviour ('blocks decimal points and non-digit keys; emits truncated integers'), so the suspected defect is the REST/platform conversion, not the Admin input."
+  - method: observation
+    deployment: vcptcore_qa
+    build: 72d127ef4cdd9465
+    conditions: platform=3.1106.0; module:VirtoCommerce.Customer=3.1035.0; module:VirtoCommerce.AdminShell=3.1101.0
+    at: 2026-12-01T13:04:39.448Z
+    by: session:25a33e28
+    bodyHash: ab2d00c620b3
+    who: kutasinaelena
+    note: "REG-2026-12-01-1246 PLAT-070 re-observed: value with valueType Integer 3.5 -> 204 stored 4, 'abc' -> 204 stored null; Admin typed 3.5 -> 35 saved. Variant: a value sent WITHOUT valueType (property valueType as GET returns it, 'Undefined') -> 3.5 = HTTP 500 \"Unable to cast object of type 'System.Double' to type 'System.String'\", and 'abc' = 204 with 'abc' read back on the Integer property. Admin shows a null Integer value as 0."
 ---
 Created a Contact Integer dynamic property in the vc-shell Admin and a disposable contact. Admin contact > Dynamic properties: the Integer input ignores letters, but typing '3.5' (from empty) shows '35' with no validation message; Save sends PUT /api/members -> 204 and GET returns 35. REST PUT /api/members with values 42 / 3.5 / 'abc' -> 204 every time; stored 42 / 4 (rounded) / null (the previous value is wiped). No 400 is returned for a non-integer value.
