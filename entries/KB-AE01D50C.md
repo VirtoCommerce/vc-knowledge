@@ -81,5 +81,14 @@ evidence:
     contradicts: true
     contested: virtocommerce.news 3.1006.0 vs 3.1005.0; virtocommerce.profileexperienceapimodule 3.1024.0 vs 3.1023.0; virtocommerce.xapi 3.1031.0 vs 3.1029.0; virtocommerce.xcart 3.1046.0 vs 3.1043.0-pr-151-07b3; virtocommerce.xcatalog 3.1024.0 vs 3.1024.0-pr-115-8339; …
     note: "Regression REG-2026-11-12-1252: resend half held (MFA-054/064: second request inside the interval succeeded with a new ticket, resendSecondsRemaining 29-30, one journal row; code confirmed ticket 2, then invalid_code on ticket 1). Required clause did not hold (MFA-049/073): for an admin-set Required user, requestMfaChangeCode without organizationId answered succeeded false, mfa_locked_by_administrator, no twoFactorToken, 0 journal rows after 20 s (VCST-6688 fix build)."
+  - method: observation
+    deployment: vcst_qa
+    build: 08dd1fa0d541f512
+    conditions: platform=3.1101.0; module:VirtoCommerce.MFA=3.1008.0-pr-13-2fa0; setting:MultiFactorAuthentication.StoreMode=CustomerChoice (own AGENT-TEST-MFA store)
+    at: 2026-12-02T14:45:01.449Z
+    by: session:72c740d5
+    bodyHash: 1dffe05110b7
+    who: Lenajava1
+    note: "Resend-interval half only (the Required half was not tested): on MFA 3.1008.0-pr-13-2fa0, four accounts, two requestMfaChangeCode calls 0.2-0.3 s apart on fresh connections (no INGRESSCOOKIE): both succeeded=true, different twoFactorTokens, resendSecondsRemaining 30 on both, one journal row each."
 ---
 CustomerChoice run store, global off. Two requestMfaChangeCode calls back to back: both succeeded true, resendSecondsRemaining 30, errorCode null, a twoFactorToken each; the journal held one MfaSignInEmailNotification after 15 s, and the first ticket with that code still confirmed updateMfaUserMode (succeeded). Separately, with the user mode set to Required by the admin, requestMfaChangeCode answered succeeded true and one email was sent; updateMfaUserMode then answered mfa_locked_by_administrator. Outside CustomerChoice it answers mfa_self_service_not_allowed and sends nothing.
