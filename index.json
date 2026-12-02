@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T12:16:28.819Z",
-  "count": 2486,
+  "generated": "2026-12-02T12:17:27.427Z",
+  "count": 2491,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -5205,6 +5205,34 @@
       ],
       "scope": [
         "surface=admin-ui",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-16B1F708",
+      "path": "entries/KB-16B1F708.md",
+      "subject": "A platform started with ASPNETCORE_ENVIRONMENT=Production enforces a hardened password, lockout and inactivity policy by default",
+      "question": "What password, lockout and account-inactivity rules does the platform apply when it runs with ASPNETCORE_ENVIRONMENT=Production?",
+      "questions": [
+        "Why was a test account locked although nobody typed a wrong password?",
+        "How long is an account locked after failed sign-ins on a Production-mode platform?",
+        "Why is a 10-character password rejected on one stand and accepted on another?",
+        "When do passwords expire on a Production-mode platform?",
+        "Does the platform lock accounts that have not signed in for a long time?",
+        "Why does Backoffice sign-in ask for an email code?"
+      ],
+      "concepts": [
+        "sign-in"
+      ],
+      "anchors": [
+        "POST /connect/token"
+      ],
+      "scope": [
+        "environment=production",
         "surface=rest"
       ],
       "plane": "experiential",
@@ -11458,6 +11486,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-34ABC975",
+      "path": "entries/KB-34ABC975.md",
+      "subject": "Swagger and the GraphQL playground are switched off by default on a platform started with ASPNETCORE_ENVIRONMENT=Production",
+      "question": "Why are Swagger (/docs) and the GraphQL playground (/ui/graphiql) not available on a stand?",
+      "questions": [
+        "Is Swagger enabled on a Production-mode platform?",
+        "How do I turn Swagger back on for a stand?",
+        "Why does /ui/graphiql return 404?",
+        "Can I still call the REST API when Swagger UI is off?"
+      ],
+      "anchors": [
+        "/docs/index.html",
+        "/ui/graphiql"
+      ],
+      "scope": [
+        "environment=production",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-34C7A8DD",
       "path": "entries/KB-34C7A8DD.md",
       "subject": "On /compare the released theme exposes TWO native tables whose header and cell accessible names are noisy concatenations",
@@ -16291,6 +16343,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-49991AD7",
+      "path": "entries/KB-49991AD7.md",
+      "subject": "On a Production-mode platform the Backoffice signs out after 15 minutes without activity",
+      "question": "How long does a Backoffice session last without activity when the platform runs with ASPNETCORE_ENVIRONMENT=Production?",
+      "questions": [
+        "Why was I signed out of the Admin SPA in the middle of a run?",
+        "What is the Backoffice cookie lifetime in Production and in Development mode?",
+        "Is a Backoffice sign-out after idle time a bug?"
+      ],
+      "anchors": [
+        "POST /api/platform/security/login"
+      ],
+      "scope": [
+        "environment=production",
+        "surface=admin-spa"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -35398,6 +35472,31 @@
       "disputed": 0
     },
     {
+      "id": "KB-A01F67CA",
+      "path": "entries/KB-A01F67CA.md",
+      "subject": "A platform started with ASPNETCORE_ENVIRONMENT=Development never expires passwords, keeps the Backoffice signed in 12 hours and allows loopback OAuth clients",
+      "question": "What does ASPNETCORE_ENVIRONMENT=Development change on the platform?",
+      "questions": [
+        "Do passwords expire on a Development-mode platform?",
+        "Why are SQL queries no longer in the platform log?",
+        "Can an OAuth client use a client ID metadata document on localhost?",
+        "Why do asset URLs point to localhost:10645?",
+        "Is Development mode only for local machines?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "POST /api/platform/security/login"
+      ],
+      "scope": [
+        "environment=development",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-A01F868D",
       "path": "entries/KB-A01F868D.md",
       "subject": "GA4 view_cart and begin_checkout value on /cart is the cart grand total (after discount, with tax), not the subtotal",
@@ -47715,6 +47814,28 @@
       "scope": [
         "surface=storefront-ui",
         "theme=vc-frontend-next"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D948B3C5",
+      "path": "entries/KB-D948B3C5.md",
+      "subject": "On a Production-mode platform Assets refuses executable and server-side file types",
+      "question": "Which file extensions can not be uploaded to Assets when the platform runs with ASPNETCORE_ENVIRONMENT=Production?",
+      "questions": [
+        "Why is a .ps1 or .exe upload to Assets rejected?",
+        "Does the asset upload block server-side scripts like .aspx or .php?",
+        "What is VirtoCommerce.FileExtensionsBlackList in Production?"
+      ],
+      "anchors": [
+        "POST /api/assets"
+      ],
+      "scope": [
+        "environment=production",
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
