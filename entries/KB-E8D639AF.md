@@ -23,5 +23,13 @@ evidence:
     at: 2026-12-02T09:57:17.568Z
     by: session:9d222006
     who: kutasinaelena
+  - method: observation
+    deployment: vcptcore_stable
+    build: fd305a3efdafe148
+    at: 2026-12-02T11:14:05.980Z
+    by: session:9d222006
+    bodyHash: 62c499a6f959
+    who: kutasinaelena
+    note: "Confirmed via UI: duplicate-role banner and Error details dialog show name with braces as typed on 3.1039.24."
 ---
 In the signed-in Admin shell on Platform 3.1039.24 (and on the login page of 3.1076.22), the injector's $translate.instant('{{1+1}}') returned '{{1+1}}', $translate.instant('Product {{name}} saved', {name:'X'}) returned the string unchanged, and the translate filter on '{{2*3}} items' returned it as written. Real keys are unchanged: platform.commands.save -> 'Save'; platform.blades.module-detail.labels.update-version ('Update {{id}} to') with {id:'QA42'} -> 'Update QA42 to'. Before the hotfix (3.1039.23 / 3.1076.21) the served /dist/app.js lacked the decorator, and per the PR a non-key id with {{ }} was interpolated (e.g. {{1+1}} rendered 2). The change is a $translate decorator in i18n.js (vc-platform PR #3190); the dev line carries it in vc-module-admin-angular-js. Observed by console probe of the service, not through a UI path.

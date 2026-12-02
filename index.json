@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T11:08:41.956Z",
-  "count": 2481,
+  "generated": "2026-12-02T11:15:25.813Z",
+  "count": 2482,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -29099,6 +29099,23 @@
       "scope": [
         "feature=otp-sign-in",
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-846F156B",
+      "path": "entries/KB-846F156B.md",
+      "subject": "Admin Classic duplicate-role error banner and Error details dialog show a role name containing {{ }} as typed on 3.1039.24",
+      "question": "What does the Admin Classic Roles duplicate-name error dialog show for a role named with {{1+1}} {{'x'}}?",
+      "anchors": [
+        "PUT /api/platform/security/roles"
+      ],
+      "scope": [
+        "framework=admin-shell-angularjs",
+        "surface=admin-ui"
       ],
       "plane": "experiential",
       "status": "active",
