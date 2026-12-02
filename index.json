@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T15:48:16.303Z",
-  "count": 2506,
+  "generated": "2026-12-02T15:49:20.508Z",
+  "count": 2507,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -53923,6 +53923,28 @@
       "scope": [
         "surface=storefront-ui",
         "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-F09EB8AF",
+      "path": "entries/KB-F09EB8AF.md",
+      "subject": "Email notification type names in the journal: ResetPasswordEmailNotification, ConfirmationEmailNotification, OrganizationInviteNewUserEmailNotification",
+      "question": "What notificationType does the journal record for reset-password, email-confirmation and member-invite emails?",
+      "questions": [
+        "Which notification type name filters reset password emails in POST /api/notifications/journal?",
+        "What is the notification type of the invite email for a new organization member?",
+        "Is it PasswordResetEmailNotification or ResetPasswordEmailNotification?",
+        "notificationType for email confirmation message"
+      ],
+      "anchors": [
+        "POST /api/notifications/journal"
+      ],
+      "scope": [
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",
