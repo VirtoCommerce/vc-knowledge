@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T14:39:33.463Z",
-  "count": 2497,
+  "generated": "2026-12-02T14:44:52.808Z",
+  "count": 2499,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -21518,6 +21518,29 @@
       "scope": [
         "entity=customer-order-line-item",
         "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-5F296E9F",
+      "path": "entries/KB-5F296E9F.md",
+      "subject": "With the platform Redis configured (VirtoCommerce.MFA 3.1008.0-pr-13-2fa0) the MFA wrong-code cap and resend limit hold across fresh connections; 20 parallel wrong codes verify at most 3 and the rest of the burst may answer invalid_two_factor_token",
+      "question": "Is the MFA wrong-code cap and the resend interval shared across platform instances on vcst after the Redis fix, and what does a parallel burst of wrong codes answer?",
+      "questions": [
+        "Does a correct MFA code after three wrong ones get refused on every platform instance on vcst?",
+        "Why does a parallel burst of wrong MFA codes return invalid_two_factor_token?",
+        "Does a second MFA password step within 30 s send a second email on a multi-instance stand after VCST-6506?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "POST /api/mfa/resend"
+      ],
+      "scope": [
+        "feature=mfa-sign-in-limits",
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
@@ -47792,6 +47815,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D8CC9C1F",
+      "path": "entries/KB-D8CC9C1F.md",
+      "subject": "With the platform Redis configured (VirtoCommerce.MFA 3.1008.0-pr-13-2fa0) the xAPI change-code path shares the wrong-code cap with the sign-in step on fresh connections, and a second requestMfaChangeCode inside the interval answers a new ticket with resendSecondsRemaining 30 and sends no second email",
+      "question": "Do updateMfaUserMode wrong change codes and requestMfaChangeCode resend honour the shared MFA cap and interval without INGRESSCOOKIE after the Redis fix?",
+      "questions": [
+        "Is the change-code cap on updateMfaUserMode enforced without instance pinning on vcst after VCST-6506?"
+      ],
+      "anchors": [
+        "Mutation.updateMfaUserMode",
+        "Mutation.requestMfaChangeCode",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "feature=mfa-store-modes",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
