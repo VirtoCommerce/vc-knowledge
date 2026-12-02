@@ -22,3 +22,4 @@
 {"at":"2026-12-02T07:47:27.654Z","kind":"confirm","id":"KB-F618FA55","deployment":"vcptcore_qa1","trust":3,"build":"60e8119339f19e7c","client":"a0c4fa8f","via":"mcp","call":"toolu_01Q1C1VFCYDoX7tmKmA2TeZB","topic":"admin product blade navigation","who":"kutasinaelena","agent":"qa-frontend-expert"}
 {"at":"2026-12-02T07:48:58.779Z","kind":"dispute","id":"KB-02347FCF","deployment":"vcptcore_qa1","build":"60e8119339f19e7c","client":"a0c4fa8f","via":"mcp","call":"toolu_01SUMm81kfCGNRr4KWG6bVnq","topic":"cart currency rounding","who":"kutasinaelena","agent":"qa-backend-expert"}
 {"at":"2026-12-02T07:49:06.136Z","kind":"confirm","id":"KB-AD1FA66B","deployment":"vcptcore_qa1","trust":2,"build":"60e8119339f19e7c","client":"a0c4fa8f","via":"mcp","call":"toolu_0129g4R1sXejUrv3AhR3wrei","topic":"cart currency rounding","who":"kutasinaelena","agent":"qa-backend-expert"}
+{"at":"2026-12-02T12:37:28.873Z","kind":"restart","why":"state-dropped","who":"kutasinaelena"}

@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T13:02:26.786Z",
-  "count": 2496,
+  "generated": "2026-12-02T13:29:57.904Z",
+  "count": 2497,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -51437,6 +51437,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-E89D3AC4",
+      "path": "entries/KB-E89D3AC4.md",
+      "subject": "With PasswordLogin:Enabled=false, a non-administrator cannot sign in with a password through /connect/token or HTTP Basic, wrong Basic passwords are not counted, and administrators still sign in",
+      "question": "With PasswordLogin:Enabled=false, can a non-administrator still sign in with a password through /connect/token or Authorization: Basic?",
+      "questions": [
+        "What does the password grant return when password login is disabled?",
+        "Does HTTP Basic honour PasswordLogin:Enabled=false?",
+        "Do wrong Basic passwords lock a non-admin account when password login is disabled?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "GET /api/platform/security/currentuser"
+      ],
+      "scope": [
+        "auth=password",
+        "surface=platform-rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
