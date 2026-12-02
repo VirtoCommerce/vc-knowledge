@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T15:43:52.047Z",
-  "count": 2504,
+  "generated": "2026-12-02T15:44:05.888Z",
+  "count": 2505,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -30744,6 +30744,31 @@
       "scope": [
         "surface=background-jobs",
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-8B1638C1",
+      "path": "entries/KB-8B1638C1.md",
+      "subject": "addItem of a configurable product with an option product the section does not offer: HTTP 200, no errors, no line, validationErrors CONFIGURATION_SECTION_PRODUCT_UNAVAILABLE; omitting a required section gives CONFIGURATION_SECTION_REQUIRED",
+      "question": "Which validationErrors code does addItem return for a configured product when an option is not in its section, versus when a required section is missing?",
+      "questions": [
+        "Why does addItem of a configured product return an empty cart without errors?",
+        "What is CONFIGURATION_SECTION_PRODUCT_UNAVAILABLE?"
+      ],
+      "concepts": [
+        "configurable-product",
+        "cart-validation",
+        "add-to-cart"
+      ],
+      "anchors": [
+        "Mutation.addItem"
+      ],
+      "scope": [
+        "surface=xapi"
       ],
       "plane": "experiential",
       "status": "active",
