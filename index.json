@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T11:47:03.148Z",
-  "count": 2484,
+  "generated": "2026-12-02T11:57:33.405Z",
+  "count": 2485,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -49904,6 +49904,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-E327087E",
+      "path": "entries/KB-E327087E.md",
+      "subject": "When two stores share one storefront URL, xAPI resolves the domain to the store whose Name sorts first",
+      "question": "Which store does the storefront get from Query.store(domain) when two stores have the same Url?",
+      "questions": [
+        "Why did the storefront switch to another store after a new store was created?",
+        "How does StoreDomainResolverService pick a store by domain?",
+        "Sign-in fails with user_cannot_login_in_store after a new store was seeded with the same URL",
+        "What decides which store a storefront domain maps to in xAPI?"
+      ],
+      "anchors": [
+        "Query.store",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
