@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T15:14:11.957Z",
-  "count": 2503,
+  "generated": "2026-12-02T15:35:04.382Z",
+  "count": 2504,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -53021,6 +53021,33 @@
       ],
       "scope": [
         "surface=admin-pagebuilder-designer"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-EDC7B845",
+      "path": "entries/KB-EDC7B845.md",
+      "subject": "Concurrent wrong passwords at POST /connect/token grant_type=password are each checked and logged InvalidPassword but raise accessFailedCount by about one per burst, so the 5-failure lockout engages only after ~90 wrong passwords",
+      "question": "Does POST /connect/token grant_type=password count every wrong password toward the account lockout when the wrong passwords arrive concurrently?",
+      "questions": [
+        "Can parallel wrong-password requests bypass the 5-attempt account lockout?",
+        "Why is accessFailedCount 1 after 20 parallel wrong passwords?",
+        "How many wrong passwords can be checked before lockout when they are sent in parallel?",
+        "Is AccessFailedCount updated atomically on the token endpoint?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "GET /api/platform/security/users/id/{id}",
+        "POST /api/platform/security/sign-in-log/search"
+      ],
+      "scope": [
+        "feature=account-lockout",
+        "grant=password",
+        "kind=concurrency",
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
