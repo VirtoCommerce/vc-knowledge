@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T16:38:02.693Z",
-  "count": 2513,
+  "generated": "2026-12-02T16:45:07.945Z",
+  "count": 2514,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -20414,6 +20414,29 @@
       "status": "active",
       "trust": 1,
       "disputed": 2
+    },
+    {
+      "id": "KB-592279A1",
+      "path": "entries/KB-592279A1.md",
+      "subject": "GET /api/stores/{storeId}/accounts/{id}/loginonbehalf reports whether the user {id} itself may log in on behalf in that store — {id} is the operator, not the target customer",
+      "question": "What does CanLoginOnBehalf from GET /api/stores/{storeId}/accounts/{id}/loginonbehalf mean, and which user does {id} name?",
+      "questions": [
+        "Why does the store loginonbehalf endpoint return canLoginOnBehalf false for every customer id?",
+        "Does the Admin SPA Login on behalf button follow CanLoginOnBehalf?",
+        "How does a store-scoped loginOnBehalf permission show in the store loginonbehalf endpoint?"
+      ],
+      "anchors": [
+        "GET /api/stores/{id}/accounts/{id}/loginonbehalf",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "surface=admin-ui",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-592EFFDF",
