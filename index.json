@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T11:36:15.912Z",
-  "count": 2483,
+  "generated": "2026-12-02T11:45:57.868Z",
+  "count": 2484,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -34140,6 +34140,27 @@
       "scope": [
         "surface=storefront-ui",
         "viewport=mobile"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-99B3ABA4",
+      "path": "entries/KB-99B3ABA4.md",
+      "subject": "When the password grant refuses a user for the storefront's store, POST /connect/token answers 400 invalid_grant with code user_cannot_login_in_store and the Sign In page shows \"Access denied. You cannot sign in to the current store\"",
+      "question": "What does POST /connect/token return, and what does the storefront Sign In page show, when a customer user is not allowed to sign in to the store the storefront serves?",
+      "questions": [
+        "What does user_cannot_login_in_store mean on the storefront sign-in?",
+        "Why does storefront sign-in show Access denied. You cannot sign in to the current store?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "/sign-in"
+      ],
+      "scope": [
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
