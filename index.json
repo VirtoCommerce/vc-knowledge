@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T12:21:46.402Z",
-  "count": 2492,
+  "generated": "2026-12-02T12:46:57.475Z",
+  "count": 2494,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -18596,6 +18596,30 @@
       "scope": [
         "role=administrator",
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-5164CB5E",
+      "path": "entries/KB-5164CB5E.md",
+      "subject": "In the Admin SPA, the store's Payment methods widget has no permission gate; the Stores menu needs store:access, the store blade reads with store:read, the method list needs payment:read and its Save needs payment:update",
+      "question": "Which permissions does a back-office user need to reach Stores > store > Payment methods in the AngularJS Admin SPA and to save a method there?",
+      "questions": [
+        "Is the Payment methods widget on the store blade hidden without payment:read?",
+        "What permission does the Stores main-menu item require in the Admin SPA?",
+        "Which updatePermission does the payment method blade use after VCST-7086?"
+      ],
+      "anchors": [
+        "POST /api/payment/search",
+        "PUT /api/payment",
+        "GET /api/stores/{id}"
+      ],
+      "scope": [
+        "area=payment",
+        "surface=admin-spa"
       ],
       "plane": "experiential",
       "status": "active",
@@ -50110,6 +50134,34 @@
       ],
       "scope": [
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-E3619A4B",
+      "path": "entries/KB-E3619A4B.md",
+      "subject": "PUT /api/payment answers 403 to a Manager holding payment:read and store:update but not payment:update — saving a payment method follows payment:update, not store:update",
+      "question": "Is store:update enough to save a store payment method through PUT /api/payment after VCST-7086, or is payment:update required?",
+      "questions": [
+        "Does store:update still let a back-office user save a payment method?",
+        "Which permission does PUT /api/payment check on Payment 3.1015.0?",
+        "Can a user with payment:read but no payment:update update a payment method via REST?"
+      ],
+      "concepts": [
+        "payment-method",
+        "permission"
+      ],
+      "anchors": [
+        "PUT /api/payment",
+        "POST /api/payment/search"
+      ],
+      "scope": [
+        "area=payment",
+        "role=back-office manager with payment permissions",
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",
