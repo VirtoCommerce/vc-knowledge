@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T16:15:02.837Z",
-  "count": 2507,
+  "generated": "2026-12-02T16:20:14.030Z",
+  "count": 2509,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -608,6 +608,27 @@
       "trust": 1,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-0282419E",
+      "path": "entries/KB-0282419E.md",
+      "subject": "POST /connect/token grant_type=password with no storeId refuses a Customer account bound to a store with 400 user_cannot_login_in_store",
+      "question": "Does the password grant at POST /connect/token need a storeId for a storefront Customer account?",
+      "questions": [
+        "Why does a buyer token request without storeId answer user_cannot_login_in_store?",
+        "How do I mint a buyer bearer token over REST for a store-bound customer?"
+      ],
+      "anchors": [
+        "POST /connect/token"
+      ],
+      "scope": [
+        "feature=sign-in",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-02ACDBF7",
@@ -12348,7 +12369,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -27098,7 +27119,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 1,
       "resolved": 1
     },
@@ -29360,7 +29381,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -55239,6 +55260,27 @@
       ],
       "scope": [
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-F5DF440E",
+      "path": "entries/KB-F5DF440E.md",
+      "subject": "scheduleresend of a delivered (status Sent) password-reset message is refused with 409 \"has expired or been deleted\" and creates no journal row",
+      "question": "What does POST /api/notifications/scheduleresend answer for the id of a just-delivered (status Sent) ResetPasswordEmailNotification message?",
+      "questions": [
+        "Can an admin resend a password reset email that was already delivered?",
+        "Does resending a Sent notification create a new journal row on the content-isolation build?"
+      ],
+      "anchors": [
+        "POST /api/notifications/scheduleresend",
+        "POST /api/platform/security/users/{id}/requestpasswordreset"
+      ],
+      "scope": [
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
