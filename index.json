@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T07:52:21.095Z",
-  "count": 2479,
+  "generated": "2026-12-02T09:57:25.922Z",
+  "count": 2480,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -51094,6 +51094,28 @@
         "KB-54D11D0D",
         "KB-4E0175CF"
       ],
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-E8D639AF",
+      "path": "entries/KB-E8D639AF.md",
+      "subject": "Admin shell $translate.instant and the translate filter return a non-key string containing {{ }} as written (not interpolated) on Platform 3.1039.24 / 3.1076.22",
+      "question": "Does the Admin shell interpolate text that is not a translation key but contains {{ }} (blade title, dialog, breadcrumb), or show it as written?",
+      "questions": [
+        "Why did a name like {{1+1}} show as 2 in an Admin blade title?",
+        "Does angular-translate in the Admin shell evaluate {{ }} in a missing translation id?",
+        "After vc-platform PR #3190, how does the translate filter treat non-key strings with curly braces?"
+      ],
+      "anchors": [
+        "GET /dist/app.js"
+      ],
+      "scope": [
+        "framework=admin-shell-angularjs",
+        "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
       "trust": 1,
       "disputed": 0
     },

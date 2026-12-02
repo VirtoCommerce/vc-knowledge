@@ -1,3 +1,4 @@
 {"at":"2026-12-02T06:40:27.898Z","kind":"restart","why":"state-dropped","who":"kutasinaelena"}
 {"at":"2026-12-02T06:48:31.173Z","kind":"ask","q":"Who can call POST /api/changes/changed-entities and GET /api/changes/lastmodifieddate — anonymous, customer or which permission?","verdict":"ambiguous","p":0.21,"f":{"idfCoverage":0.35,"sentenceStrength":0.16,"sentenceMargin":0.05,"margin":0.02},"shown":["KB-557222F3","KB-08E205E3","KB-49F6B6EF"],"state":"ambiguous","ms":4236,"rank":"verdict-1","via":"mcp","call":"toolu_01HoALnk22sqxgTPbxzL849j","topic":"platform change tracking API access","deployment":"vcptcore_qa1","who":"kutasinaelena","agent":"main"}
 {"at":"2026-12-02T06:48:34.954Z","kind":"none","after":"2026-12-02T06:48:31.173Z","via":"mcp","call":"toolu_01QkDtaRCU656C1k3B26A6cK","topic":"platform change tracking API access","who":"kutasinaelena","agent":"main"}
+{"at":"2026-12-02T07:37:21.962Z","kind":"restart","why":"state-dropped","who":"kutasinaelena"}
