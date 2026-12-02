@@ -28,5 +28,12 @@ evidence:
     by: session:2f6b8998
     who: Lenajava1
     note: "distinct: KB-B881E350 is the org role held only on the membership (not asked); KB-DE731068 is a role-less own customer (not asked). This is the role held in user.Roles, which IS asked: the opposite outcome on the same rule."
+  - method: source
+    deployment: vc-module-mfa@2fa0ef9
+    at: 2026-12-02T14:49:35.993Z
+    by: session:72c740d5
+    bodyHash: 5c25b7513362
+    who: Lenajava1
+    note: "Source agrees: MfaRequirementService.IsBackofficeAccountAsync builds the permission list from user.Roles and asks IAdminUIAccessPolicy.EvaluateAsync, and CanSkipCodeInDisabledStoreAsync requires !IsBackofficeAccount, so a role in user.Roles removes the Disabled-store skip. Not observed live by this session."
 ---
 vcst 2026-11-04, global MultiFactorAuthentication.Enabled written true for 6 s (19:58:21-19:58:27Z, restored false). Disposable store StoreMode=Disabled; two confirmed-email Customer accounts bound to it. One got the platform role "Organization employee" added to user.Roles by PUT /api/platform/security/users. Password grant naming the store: role-less customer -> 200 tokens, no code; the one holding Organization employee -> 400 two_factor_required. With global off, GET /api/mfa/modes/users/{id}/status for the same store row read isDisabledModeSkipped false before and true after adding the role. So a storefront org role held in user.Roles classifies the buyer as a Backoffice account and removes the Disabled-store skip (VCST-6686). An org role held only on the organization membership does not (KB-B881E350).

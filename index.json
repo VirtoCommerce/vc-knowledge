@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T14:46:58.276Z",
-  "count": 2499,
+  "generated": "2026-12-02T14:50:53.690Z",
+  "count": 2500,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -38885,7 +38885,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -56539,6 +56539,27 @@
       "scope": [
         "module=site-builder",
         "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-FD01A048",
+      "path": "entries/KB-FD01A048.md",
+      "subject": "In grant_type=mfa, a wrong code whose failed attempt cannot be saved (AccessFailedAsync fails, typically under parallel requests) burns the two-factor ticket, so later requests with it answer invalid_two_factor_token ahead of code_attempts_exceeded",
+      "question": "Why does a burst of parallel wrong codes on one MFA two-factor ticket return invalid_two_factor_token instead of invalid_code or code_attempts_exceeded, and what does the right code on that ticket return afterwards?",
+      "anchors": [
+        "POST /connect/token",
+        "VirtoCommerce.MFA.Data/Services/MfaService.cs#VerifyCodeAsync",
+        "VirtoCommerce.MFA.Data/Services/MfaErrorDescriber.cs#GetError"
+      ],
+      "scope": [
+        "feature=mfa",
+        "grant=mfa",
+        "kind=wrong-code-limit",
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
