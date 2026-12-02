@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T14:58:55.867Z",
+  "generated": "2026-12-02T15:09:04.158Z",
   "count": 2502,
   "entries": [
     {
@@ -1036,7 +1036,7 @@
       "status": "active",
       "trust": 3,
       "disputed": 0,
-      "contested": 1
+      "contested": 2
     },
     {
       "id": "KB-045967F4",
