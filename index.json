@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T15:35:04.382Z",
+  "generated": "2026-12-02T15:43:52.047Z",
   "count": 2504,
   "entries": [
     {
@@ -51499,7 +51499,7 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 1
     },
     {
       "id": "KB-E88FFFEB",
