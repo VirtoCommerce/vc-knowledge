@@ -1,0 +1,2 @@
+{"at":"2026-12-02T06:36:01.778Z","kind":"restart","why":"state-dropped","who":"kutasinaelena"}
+{"at":"2026-12-02T06:36:05.344Z","kind":"flush","entries":0,"lines":11,"swept":["eeaf30f6.jsonl"],"retries":0,"ok":true,"convertedToConfirm":0,"who":"kutasinaelena"}
