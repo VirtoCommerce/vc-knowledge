@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T13:01:10.899Z",
-  "count": 2495,
+  "generated": "2026-12-02T13:02:26.786Z",
+  "count": 2496,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -23831,6 +23831,24 @@
       ],
       "scope": [
         "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-6AF3D6FF",
+      "path": "entries/KB-6AF3D6FF.md",
+      "subject": "In the Admin Shell, a store-blade user without payment:read sees the Payment methods widget (under More widgets) and an empty list with the alert \"POST /api/payment/search: 403\"; the method detail toolbar has no Save without payment:update and has Save with it, whatever store:update says",
+      "question": "What does the Admin Shell Payment methods list and method detail blade show to users with and without payment:read / payment:update?",
+      "anchors": [
+        "POST /api/payment/search"
+      ],
+      "scope": [
+        "area=payment",
+        "role=manager with store permissions",
+        "surface=admin-shell"
       ],
       "plane": "experiential",
       "status": "active",
