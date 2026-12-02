@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T14:50:53.690Z",
-  "count": 2500,
+  "generated": "2026-12-02T14:58:55.867Z",
+  "count": 2502,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -44937,6 +44937,26 @@
       "disputed": 0
     },
     {
+      "id": "KB-CBC2E3D8",
+      "path": "entries/KB-CBC2E3D8.md",
+      "subject": "Query.configurationItems without cartId or cartName only finds carts with no organization, so a line in an org-scoped default cart reads back empty",
+      "question": "Which cart does Query.configurationItems read when no cartId or cartName is passed?",
+      "questions": [
+        "Why does configurationItems return an empty list for a line that addConfigurationItem just updated?",
+        "Does configurationItems need cartId for a B2B user's default cart?"
+      ],
+      "anchors": [
+        "Query.configurationItems"
+      ],
+      "scope": [
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-CBD27946",
       "path": "entries/KB-CBD27946.md",
       "subject": "POST /api/members/customers/invite reports every refusal inside HTTP 200 as succeeded:false with typed errors[] (per email where applicable)",
@@ -51439,6 +51459,26 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-E886BAE6",
+      "path": "entries/KB-E886BAE6.md",
+      "subject": "addItem of a configurable product with an option product that is not in the section is not added: HTTP 200, no errors, itemsCount 0, validationErrors CONFIGURATION_SECTION_REQUIRED",
+      "question": "What does addItem return when configurationSections names an option product that the configurable product's section does not offer?",
+      "questions": [
+        "Why does addItem of a configured product return an empty cart without errors?",
+        "How is a missing required configuration section reported by addItem?"
+      ],
+      "anchors": [
+        "Mutation.addItem"
+      ],
+      "scope": [
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
