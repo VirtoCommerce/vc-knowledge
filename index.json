@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T16:36:42.216Z",
-  "count": 2511,
+  "generated": "2026-12-02T16:38:02.693Z",
+  "count": 2513,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -13042,6 +13042,29 @@
       ],
       "scope": [
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-3BC0765B",
+      "path": "entries/KB-3BC0765B.md",
+      "subject": "On Notifications 3.1022.0-pr-212 the Admin Shell Notification activity list has no Search in body filter (filters: Notification, Status, Created) and its message details show metadata only, no Body card",
+      "question": "What filters and details does the Admin Shell notification journal (Notification activity) show after the notification content-isolation change?",
+      "questions": [
+        "Does the new Admin Shell notification journal have a Search in body filter?",
+        "Does the Admin Shell notification message view show the email body?",
+        "Where is the notification journal in the Admin Shell?"
+      ],
+      "anchors": [
+        "/apps/admin-shell#/notifications/notification-journal",
+        "/apps/admin-shell#/notifications/notification-message/{id}",
+        "GET /api/notifications/journal/{id}"
+      ],
+      "scope": [
+        "surface=admin-shell"
       ],
       "plane": "experiential",
       "status": "active",
@@ -53362,6 +53385,29 @@
       "status": "active",
       "trust": 2,
       "disputed": 1
+    },
+    {
+      "id": "KB-EE31A6E8",
+      "path": "entries/KB-EE31A6E8.md",
+      "subject": "On Notifications 3.1022.0-pr-212 the AngularJS Notification activity feed has no Search in body switch (filter panel: Status and Date only) and its Notification Info blade has no Preview command",
+      "question": "What filters and commands does the AngularJS admin's Notification activity feed and its details blade show after the notification content-isolation change?",
+      "questions": [
+        "Does the old admin notification log still have a Search in body filter?",
+        "Does the AngularJS Notification Info blade still have a Preview command for the email body?",
+        "Does the AngularJS notification journal have a notification type filter?"
+      ],
+      "anchors": [
+        "POST /api/notifications/journal",
+        "POST /api/notifications/{id}/templates/{id}/rendercontent"
+      ],
+      "scope": [
+        "admin=angularjs",
+        "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-EE3C0613",
