@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T12:46:57.475Z",
-  "count": 2494,
+  "generated": "2026-12-02T13:01:10.899Z",
+  "count": 2495,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -14142,6 +14142,31 @@
         "layout=mobile-combined",
         "role=sales-rep",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-3F9B6A99",
+      "path": "entries/KB-3F9B6A99.md",
+      "subject": "DELETE /api/push-message?ids= deletes Draft and Scheduled push messages but refuses any message whose status is Sent",
+      "question": "Can a sent push message be deleted through the REST API (DELETE /api/push-message), and what does the push-messages module refuse to delete?",
+      "questions": [
+        "How do I clean up push messages a test created?",
+        "Why does deleting a push message fail with 'Cannot modify or delete messages with status Sent'?",
+        "Can a Sent push message be edited through PUT /api/push-message?",
+        "How do I stop a Sent push message with Track new recipients from reaching new members?"
+      ],
+      "anchors": [
+        "DELETE /api/push-message",
+        "PUT /api/push-message",
+        "PUT /api/push-message/{id}/tracking/{id}"
+      ],
+      "scope": [
+        "module=push-messages",
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",
