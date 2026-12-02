@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T16:31:38.395Z",
-  "count": 2510,
+  "generated": "2026-12-02T16:36:42.216Z",
+  "count": 2511,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -54164,6 +54164,29 @@
         "module=search",
         "surface=admin-ui",
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-F13AD574",
+      "path": "entries/KB-F13AD574.md",
+      "subject": "submitReturn and returnableItems report NOT_DELIVERED (deliveredQuantity 0) for a line whose Delivered shipment holds it with a DeliveryDate 62 days old, while GET /api/return/available-quantities/{orderId} still reports units available",
+      "question": "Why does submitReturn answer LINE_NOT_RETURNABLE NOT_DELIVERED on a Completed order whose shipment is Delivered, holds the line and carries a DeliveryDate?",
+      "questions": [
+        "Does an old DeliveryDate outside the return window make returnableItems say NOT_DELIVERED instead of a window reason?",
+        "Do the admin available-quantities endpoint and xAPI returnableItems agree on what is returnable for an old delivered order?"
+      ],
+      "anchors": [
+        "Mutation.submitReturn",
+        "Query.returnableItems",
+        "GET /api/return/available-quantities/{id}"
+      ],
+      "scope": [
+        "surface=rest",
+        "surface=xapi"
       ],
       "plane": "experiential",
       "status": "active",
