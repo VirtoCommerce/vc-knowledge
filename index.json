@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T15:09:04.158Z",
-  "count": 2502,
+  "generated": "2026-12-02T15:12:49.504Z",
+  "count": 2503,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -11331,6 +11331,26 @@
       ],
       "scope": [
         "store=b2b-store",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-34189264",
+      "path": "entries/KB-34189264.md",
+      "subject": "productConfiguration returns a section's options in a seed-dependent order, not sorted by price, so option[0] is not necessarily the cheapest",
+      "question": "In what order does Query.productConfiguration return a configuration section's options?",
+      "questions": [
+        "Is the first option of a configurable product section the base or cheapest one?",
+        "Can a test rely on option index to pick a cheaper or pricier option?"
+      ],
+      "anchors": [
+        "Query.productConfiguration"
+      ],
+      "scope": [
         "surface=xapi"
       ],
       "plane": "experiential",
