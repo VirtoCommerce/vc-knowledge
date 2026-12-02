@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T12:17:27.427Z",
-  "count": 2491,
+  "generated": "2026-12-02T12:21:46.402Z",
+  "count": 2492,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -15110,6 +15110,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-4481346A",
+      "path": "entries/KB-4481346A.md",
+      "subject": "Without a bearer token, Mutation.addOrUpdateCartShipment on /cart answers errors[] code Unauthorized (not Forbidden), and the storefront still lands on /sign-in?returnUrl=/cart",
+      "question": "What errors[] code does Mutation.addOrUpdateCartShipment return when sent anonymously after the storefront session died, and where does /cart land?",
+      "questions": [
+        "Does the cart shipment mutation answer Unauthorized or Forbidden for an anonymous request?",
+        "Where does a dead session on /cart send the user?"
+      ],
+      "anchors": [
+        "Mutation.addOrUpdateCartShipment",
+        "POST /graphql",
+        "/cart"
+      ],
+      "scope": [
+        "role=organization-maintainer",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-44B36132",
       "path": "entries/KB-44B36132.md",
       "subject": "GET /api/platform/settings/{name} for a name no module registered returns HTTP 500 with message \"Setting with name X is not registered\" (no stack trace) instead of 404",
@@ -28407,7 +28430,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -38500,7 +38523,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
