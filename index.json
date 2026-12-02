@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T09:57:25.922Z",
-  "count": 2480,
+  "generated": "2026-12-02T11:08:41.956Z",
+  "count": 2481,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -32297,6 +32297,24 @@
       "scope": [
         "module=x-cart",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-9206F18E",
+      "path": "entries/KB-9206F18E.md",
+      "subject": "In the Admin role error dialog a role name containing {{ }} is shown as typed only when the non-key translate fix is served; the role blade title, grid and strip show it as typed either way",
+      "question": "What does the Admin UI show for a role named with {{1+1}} {{'x'}}: blade title, breadcrumb strip, grid, error dialog, delete dialog?",
+      "anchors": [
+        "PUT /api/platform/security/roles",
+        "GET /api/platform/security/roles/{id}"
+      ],
+      "scope": [
+        "entity=role",
+        "surface=admin-ui"
       ],
       "plane": "experiential",
       "status": "active",
