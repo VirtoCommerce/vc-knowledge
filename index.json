@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T11:15:25.813Z",
-  "count": 2482,
+  "generated": "2026-12-02T11:36:15.912Z",
+  "count": 2483,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -16072,6 +16072,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-48CD3D32",
+      "path": "entries/KB-48CD3D32.md",
+      "subject": "vc-frontend flags a backend module as outdated when its installed version is below the version in the build's inlined backend-packages.json, comparing dot parts as integers (a PR tail is dropped)",
+      "question": "How does the storefront decide which backend modules are outdated for the \"outdated backend modules\" message on app start?",
+      "questions": [
+        "Which file declares the module versions the storefront requires?",
+        "Is a PR build of a module (3.1010.0-pr-19-…) treated as older than 3.1011.0 by the storefront compatibility check?",
+        "Does the storefront flag a required module that is not installed at all?",
+        "Where in the deployed storefront bundle can the required module versions be read?"
+      ],
+      "anchors": [
+        "Query.initializeApplication",
+        "/assets/index-*.js"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
