@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T15:44:05.888Z",
-  "count": 2505,
+  "generated": "2026-12-02T15:48:16.303Z",
+  "count": 2506,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -24777,6 +24777,33 @@
         "Store.settings"
       ],
       "scope": [
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-6F6C2AE9",
+      "path": "entries/KB-6F6C2AE9.md",
+      "subject": "In a concurrent burst of wrong codes at POST /connect/token grant_type=mfa, the account lockout counts only the InvalidCode attempts; checked codes logged FailedAttemptNotRecorded are not counted, so 7 codes were checked across 3 code-limit periods while accessFailedCount reached only 4",
+      "question": "How many of the wrong MFA codes checked in a concurrent burst are counted toward the account lockout (accessFailedCount)?",
+      "questions": [
+        "Does FailedAttemptNotRecorded raise accessFailedCount?",
+        "Can parallel wrong MFA codes delay the account lockout?",
+        "Are sequential wrong MFA codes counted exactly toward the lockout?",
+        "How many wrong MFA codes can be checked before lockout with parallel bursts?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "POST /api/platform/security/sign-in-log/search",
+        "GET /api/platform/security/users/id/{id}"
+      ],
+      "scope": [
+        "feature=account-lockout",
+        "grant=mfa",
+        "kind=concurrency",
         "surface=rest"
       ],
       "plane": "experiential",
