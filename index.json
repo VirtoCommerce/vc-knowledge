@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T16:50:45.595Z",
-  "count": 2514,
+  "generated": "2026-12-02T16:52:21.591Z",
+  "count": 2515,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -45686,6 +45686,27 @@
       "scope": [
         "surface=storefront-ui",
         "viewport=375"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-CE8FF1BE",
+      "path": "entries/KB-CE8FF1BE.md",
+      "subject": "In the AngularJS Admin role 'Select permissions to assign' picker only the row's checkbox icon toggles selection; clicking the row text does not, and Confirm is disabled until one permission is checked",
+      "question": "How do you select a permission in the Admin role 'Select permissions to assign' picker, and is Confirm enabled with nothing selected?",
+      "questions": [
+        "Does clicking a permission row in the role Assign picker select it?",
+        "Is the Confirm button of the role permission picker enabled at zero selections?",
+        "Does Cancel in the role permission picker discard checked permissions?"
+      ],
+      "anchors": [
+        "PUT /api/platform/security/roles"
+      ],
+      "scope": [
+        "surface=admin-spa"
       ],
       "plane": "experiential",
       "status": "active",
