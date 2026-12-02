@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T16:52:21.591Z",
-  "count": 2515,
+  "generated": "2026-12-02T17:00:19.850Z",
+  "count": 2516,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -6303,6 +6303,28 @@
         "module=taskmanagement",
         "role=admin",
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-1BA1478E",
+      "path": "entries/KB-1BA1478E.md",
+      "subject": "POST /connect/token grant_type=impersonate is refused with 403 insufficient_access (ID2095) and no access_token when the operator holds no platform:security:loginOnBehalf",
+      "question": "What does the impersonate grant on /connect/token answer when the operator's roles do not hold the loginOnBehalf permission?",
+      "questions": [
+        "Can a back-office Manager without Login on behalf impersonate a customer via the impersonate grant?",
+        "Can a storefront Customer with no roles mint an impersonation token for another member of its organization?",
+        "What error does /connect/token return for impersonate without permission?"
+      ],
+      "anchors": [
+        "POST /connect/token"
+      ],
+      "scope": [
+        "grant=impersonate",
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
