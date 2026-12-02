@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T11:57:33.405Z",
-  "count": 2485,
+  "generated": "2026-12-02T12:13:35.897Z",
+  "count": 2486,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -29661,6 +29661,27 @@
       ],
       "scope": [
         "module=pricing",
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-87691B50",
+      "path": "entries/KB-87691B50.md",
+      "subject": "With payment:read/payment:update, api/payment is global-or-per-store: a store-scoped user gets 403 for other stores, search without storeId and method types, and a cross-store takeover PUT; unknown id is 200 null for a global user and 403 for a scoped one",
+      "question": "How do payment:read and payment:update (global or StoreSelectedScope) gate POST /api/payment/search, GET /api/payment/{id}, GET /api/payment and PUT /api/payment?",
+      "anchors": [
+        "PUT /api/payment",
+        "POST /api/payment/search",
+        "GET /api/payment/{id}",
+        "GET /api/payment"
+      ],
+      "scope": [
+        "area=payment",
+        "role=back-office manager with payment permissions",
         "surface=rest-api"
       ],
       "plane": "experiential",
