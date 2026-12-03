@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-03T12:58:18.658Z",
-  "count": 2524,
+  "generated": "2026-12-03T13:00:45.236Z",
+  "count": 2528,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -40957,6 +40957,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-B67AF6B3",
+      "path": "entries/KB-B67AF6B3.md",
+      "subject": "Under a login-on-behalf token, requestMfaChangeCode and updateMfaUserMode answer GraphQL Forbidden \"Access denied.\" inside HTTP 200, while mfaSettings still answers canChangeUserMode true",
+      "question": "What do Mutation.requestMfaChangeCode and Mutation.updateMfaUserMode answer when sent with an impersonation (login on behalf) token?",
+      "questions": [
+        "Can an operator acting on behalf of a customer change the customer's MFA mode through xAPI?",
+        "Which error does the MFA change mutation give under impersonation?",
+        "Does mfaSettings report canChangeUserMode false for an operator's on-behalf session?"
+      ],
+      "anchors": [
+        "Mutation.requestMfaChangeCode",
+        "Mutation.updateMfaUserMode",
+        "/account/security"
+      ],
+      "scope": [
+        "feature=mfa-store-modes",
+        "surface=graphql"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-B6A59402",
       "path": "entries/KB-B6A59402.md",
       "subject": "A job enqueued via POST /api/background-jobs/enqueue that throws is retried (3 attempts) and reaches state Failed / completed=true only after ~3 minutes",
@@ -41218,6 +41242,31 @@
         "page=catalog",
         "surface=storefront-ui",
         "viewport=1280x900"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-B7C15FAA",
+      "path": "entries/KB-B7C15FAA.md",
+      "subject": "MFA 3.1006.0 (PR 9) refuses self-service MFA changes for an account with lockout disabled with errorCode lockout_disabled, before sending a code, and reports canChange* false",
+      "question": "What do mfaSettings, requestMfaChangeCode and the update mutations do for a storefront account whose lockout is disabled?",
+      "questions": [
+        "Why does the MFA widget show no switch for an account with lockoutEnabled false?",
+        "Which errorCode does updateMfaUserMode return for a lockout-disabled user?",
+        "Does a lockout-disabled user get an MFA change code email?"
+      ],
+      "anchors": [
+        "Query.mfaSettings",
+        "Mutation.requestMfaChangeCode",
+        "Mutation.updateMfaUserMode",
+        "Mutation.updateMfaOrganizationMode"
+      ],
+      "scope": [
+        "feature=mfa-store-modes",
+        "surface=graphql"
       ],
       "plane": "experiential",
       "status": "active",
@@ -44591,6 +44640,29 @@
       "status": "active",
       "trust": 1,
       "disputed": 1
+    },
+    {
+      "id": "KB-C83711B3",
+      "path": "entries/KB-C83711B3.md",
+      "subject": "A storefront xAPI query naming a field the type does not have answers HTTP 400, content-type application/graphql-response+json, errors[] with code FIELDS_ON_CORRECT_TYPE and no data",
+      "question": "What does the xAPI answer when a query selects a field that does not exist on the type, e.g. an unknown field on MfaSettings?",
+      "questions": [
+        "Is a GraphQL validation error from /graphql returned inside HTTP 200 or as HTTP 400?",
+        "What error shape does an older MFA module return to a storefront that asks a newer mfaSettings field?",
+        "Does an unknown-field GraphQL error carry a data key?"
+      ],
+      "anchors": [
+        "POST /graphql",
+        "Query.mfaSettings"
+      ],
+      "scope": [
+        "feature=xapi-errors",
+        "surface=graphql"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-C8374994",
@@ -53933,6 +54005,29 @@
         "store=b2b-store",
         "surface=storefront-ui",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-EF629135",
+      "path": "entries/KB-EF629135.md",
+      "subject": "On MFA 3.1008.0 Query.mfaSettings returns isLockoutEnabled (true for a customer with lockout on) and canChangeUserMode true in a CustomerChoice store, with no errors[]",
+      "question": "Does Query.mfaSettings return isLockoutEnabled on MFA 3.1008.0, and what does it answer for a lockout-on customer in a CustomerChoice store?",
+      "questions": [
+        "Is isLockoutEnabled part of the MfaSettings xAPI type on the deployed MFA module?",
+        "What does GetMfaSettings answer for a confirmed customer with lockout enabled?",
+        "Can a storefront query mfaSettings { isLockoutEnabled } without a GraphQL error?"
+      ],
+      "anchors": [
+        "Query.mfaSettings",
+        "/account/security"
+      ],
+      "scope": [
+        "feature=mfa-store-modes",
+        "surface=graphql"
       ],
       "plane": "experiential",
       "status": "active",
