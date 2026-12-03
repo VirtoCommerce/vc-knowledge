@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-03T13:00:45.236Z",
-  "count": 2528,
+  "generated": "2026-12-03T13:11:45.081Z",
+  "count": 2530,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -4947,6 +4947,28 @@
       "trust": 2,
       "disputed": 0,
       "resolved": 3
+    },
+    {
+      "id": "KB-15B32C7B",
+      "path": "entries/KB-15B32C7B.md",
+      "subject": "After a header language switch the first paint of /account/security shows raw translation keys (passkeys.security_page.passkeys.* nearly every time, mfa.user.title and mfa.status.off occasionally) for a fraction of a second; a cold load of /<locale>/account/security showed none",
+      "question": "Can raw i18n keys (mfa.* or passkeys.*) flash on the Account Security page right after switching language with the language selector?",
+      "questions": [
+        "Why do I see mfa.user.title for a moment after changing the storefront language",
+        "Is a raw passkeys.security_page key visible while the page loads in another language"
+      ],
+      "anchors": [
+        "/account/security",
+        "/de/account/security"
+      ],
+      "scope": [
+        "feature=locale-switch",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-15CD2C50",
@@ -26468,7 +26490,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -38887,6 +38909,28 @@
       "trust": 2,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-AD4D993D",
+      "path": "entries/KB-AD4D993D.md",
+      "subject": "B2B-store lists Greek (Ελληνικά) in the language selector, but /el/ renders the whole storefront in English, including the MFA widget, because no Greek locale ships",
+      "question": "What does the storefront show when the visitor picks Greek in the language selector on B2B-store?",
+      "questions": [
+        "Which languages does the B2B-store language selector offer",
+        "Is there a Greek translation of the storefront"
+      ],
+      "anchors": [
+        "/el/account/security",
+        "/en-GB/account/security"
+      ],
+      "scope": [
+        "feature=locale-switch",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-AD528300",
