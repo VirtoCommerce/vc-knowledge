@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-03T13:32:47.902Z",
-  "count": 2530,
+  "generated": "2026-12-03T13:50:48.099Z",
+  "count": 2531,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -48291,6 +48291,29 @@
       "scope": [
         "module=catalog",
         "surface=admin-spa"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D884F793",
+      "path": "entries/KB-D884F793.md",
+      "subject": "Query.mfaSettings for the current organization reports isRequired true and requiredBy Organization when another (non-current) organization of the contact is Required, while organizationMode shows the current organization's own Off",
+      "question": "What does Query.mfaSettings(storeId, organizationId = current org) report when a second, non-current organization of the contact is Required?",
+      "questions": [
+        "Does mfaSettings name the organization requirement of a contact's other organization?",
+        "For a contact in two organizations, where only the non-current one is Required, is the password sign-in challenged and what does mfaSettings say?"
+      ],
+      "anchors": [
+        "Query.mfaSettings",
+        "POST /connect/token",
+        "PUT /api/mfa/modes/organizations/{id}"
+      ],
+      "scope": [
+        "feature=mfa-store-modes",
+        "surface=xapi"
       ],
       "plane": "experiential",
       "status": "active",
