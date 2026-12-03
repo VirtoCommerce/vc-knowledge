@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-03T12:54:37.050Z",
-  "count": 2520,
+  "generated": "2026-12-03T12:56:59.082Z",
+  "count": 2524,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -7354,6 +7354,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-204C83EA",
+      "path": "entries/KB-204C83EA.md",
+      "subject": "On MFA 3.1008.0 Query.mfaSettings returns isLockoutEnabled; a lockout-enabled storefront customer in a CustomerChoice store reads isLockoutEnabled true and canChangeUserMode true, and the /account/security widget shows the switch with no lockout hint",
+      "question": "What does GetMfaSettings return for isLockoutEnabled for an ordinary customer, and does the Account Security widget show a switch?",
+      "questions": [
+        "Does mfaSettings expose isLockoutEnabled?",
+        "Why would the storefront two-factor switch be missing for a customer?",
+        "What does the storefront GetMfaSettings answer look like on MFA 3.1008?"
+      ],
+      "anchors": [
+        "Query.mfaSettings",
+        "/account/security"
+      ],
+      "scope": [
+        "feature=mfa-store-modes",
+        "store-mode=customer-choice",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-205EAEF9",
       "path": "entries/KB-205EAEF9.md",
       "subject": "Invite member emails textarea: aria-invalid=\"true\" + aria-describedby to <textarea-id>-details while the validation message shows; both attributes absent once the value is valid",
@@ -10049,7 +10073,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-2E057301",
@@ -14506,7 +14531,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -21249,6 +21274,31 @@
       ],
       "scope": [
         "feature=sales-rep-list-sharing",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-5D5006B2",
+      "path": "entries/KB-5D5006B2.md",
+      "subject": "On MFA 3.1008.0 a customer with an unconfirmed email can turn MFA on from /account/security: the change code is emailed, accepting it turns MFA on and confirms the account's email",
+      "question": "Can a storefront customer whose email is not confirmed turn on two-factor authentication, and what happens to emailConfirmed?",
+      "questions": [
+        "Does requestMfaChangeCode send a code to an unconfirmed email?",
+        "Is isProviderAvailable true for an unconfirmed email on MFA 3.1008?",
+        "Does confirming an MFA change code confirm the user's email?"
+      ],
+      "anchors": [
+        "/account/security",
+        "Mutation.requestMfaChangeCode",
+        "Mutation.updateMfaUserMode"
+      ],
+      "scope": [
+        "feature=mfa-store-modes",
+        "store-mode=customer-choice",
         "surface=storefront-ui"
       ],
       "plane": "experiential",
@@ -33359,8 +33409,9 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
-      "disputed": 0
+      "trust": 4,
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-94C2ADCC",
@@ -35367,7 +35418,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -46006,6 +46057,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-CF565BC9",
+      "path": "entries/KB-CF565BC9.md",
+      "subject": "In a login-on-behalf session Query.mfaSettings answers canChangeUserMode true for the target (CustomerChoice store, lockout on); only the storefront widget hides the switch for the operator",
+      "question": "Does Query.mfaSettings report canChangeUserMode false in an impersonated (login on behalf) storefront session?",
+      "questions": [
+        "Is impersonation reflected in the mfaSettings canChange flags?",
+        "Who hides the MFA switch from an operator acting on behalf of a customer: the server or the widget?",
+        "What does GetMfaSettings return while an organization maintainer is logged in on behalf of a member?"
+      ],
+      "anchors": [
+        "Query.mfaSettings",
+        "/account/security"
+      ],
+      "scope": [
+        "feature=mfa-self-service",
+        "session=login-on-behalf",
+        "surface=graphql"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-CF5C7FBE",
       "path": "entries/KB-CF5C7FBE.md",
       "subject": "When the Sales Rep plugin manifest fails (404, HTML body with 200, or requiredHostVersion mismatch) every hub route and /company/sales-reps renders the host 404 \"Page not found\" with no Reload offer, and the Corporate \"Sales reps\" link and the \"Sales Rep hub\" rail are withdrawn",
@@ -48226,6 +48301,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D91B166A",
+      "path": "entries/KB-D91B166A.md",
+      "subject": "PUT /api/platform/security/users refuses to clear a user's email: email null answers 200 with succeeded false and \"Email '' is invalid.\", and the stored email is unchanged",
+      "question": "Can an administrator remove a platform user's email address with PUT /api/platform/security/users?",
+      "questions": [
+        "How do I create a storefront account with no email for testing?",
+        "What does the security users PUT answer when email is null or empty?",
+        "Is an account without an email possible on the platform?"
+      ],
+      "anchors": [
+        "PUT /api/platform/security/users"
+      ],
+      "scope": [
+        "feature=platform-security-users",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {

@@ -92,5 +92,25 @@ evidence:
     bodyHash: d2a244ca6840
     who: Lenajava1
     note: "Re-observed 2026-11-16 on the Next theme build: CustomerChoice user Off -> Off/\"Signing in needs only your password.\"/Turn on; admin user Required -> \"The administrator turned it on...\" + \"Set by the administrator: you can't turn it off.\", no button; AdminManaged -> status + \"The store administrator manages two-factor authentication.\", no button; on behalf -> \"You can't change it while you act on behalf of the customer.\", no button, page sent only GetMfaSettings; org Required (PUT /api/mfa/modes/organizations/{id}) -> \"Your company requires it...\" + \"Your company turned it on for all its members, so you can't change it here.\", no button."
+  - method: observation
+    deployment: vcst_qa
+    build: 958f726f465cbab0
+    conditions: platform=3.1101.0; module:VirtoCommerce.MFA=3.1008.0-pr-13-2fa0; theme=2.64.0-pr-2692-0ff0-0ff0bd28; setting:MultiFactorAuthentication.StoreMode=CustomerChoice; store=B2B-store
+    at: 2026-12-03T12:54:49.141Z
+    by: session:16a1ae8b
+    bodyHash: d2a244ca6840
+    who: Lenajava1
+    contradicts: true
+    contested: theme 2.64.0-pr-2692-0ff0-0ff0bd28 vs vc-frontend-next-3.3.0-pr-23-7be3; theme 2.64.0-pr-2692-0ff0-0ff0bd28 vs 2.62.0; virtocommerce.customer 3.1034.0 vs 3.1033.0; virtocommerce.fileexperienceapi 3.1010.0 vs 3.1008.0; virtocommerce.marketingexperienceapi 3.1006.0 vs 3.1004.0; …
+    note: "Only the unconfirmed-email clause no longer holds (2026-12-03, MFA 3.1008.0-pr-13 + theme 2.64.0-pr-2692): an unconfirmed-email customer, mode Off, sees \"Off\" / \"Signing in needs only your password.\" with an ENABLED \"Turn on\" and no \"Confirm your email...\" text; Turn on opens the code step, the emailed code turns MFA on (\"On\" / \"You turned it on: we send a code to <masked> every time you sign in.\" + Turn off, toast \"Two-factor authentication is on.\") and the account is emailConfirmed=true afterwards. The theme no longer ships the confirm-email text at all (key removed in PR 2692; the provider alert now reads \"We can't send a code to this account. Contact your administrator.\"). The CustomerChoice confirmed-customer Off row (Off / Signing in needs only your password. / Turn on) was re-observed as stated."
+  - method: observation
+    deployment: vcst_qa
+    build: 958f726f465cbab0
+    conditions: platform=3.1101.0; module:VirtoCommerce.MFA=3.1008.0-pr-13-2fa0; theme=2.64.0-pr-2692-0ff0bd28; setting:MultiFactorAuthentication.StoreMode=CustomerChoice; browser=firefox
+    at: 2026-12-03T12:56:18.178Z
+    by: session:16a1ae8b
+    bodyHash: d2a244ca6840
+    who: Lenajava1
+    note: "Re-observed 2026-12-03 (live answers, no rewriting) on theme 2.64.0-pr-2692: CustomerChoice user Off -> Off / \"Signing in needs only your password.\" + Turn on; admin Required -> \"The administrator turned it on for your account...\" + \"Set by the administrator: you can't turn it off.\", no button; organization Enabled -> \"Your company requires it...\" + \"Your company turned it on for all its members, so you can't change it here.\", no button; login on behalf -> \"You can't change it while you act on behalf of the customer.\", no button; Company > Info maintainer, company Off -> Turn on."
 ---
 Live, 2026-11-04, theme 2.62.0-pr-2622 + MFA 3.1002.0-pr-3, the storefront store switched through StoreMode values. CustomerChoice, user Off: status "Off" / "Signing in needs only your password." and a "Turn on" button; Turn on opens an inline code step ("To turn on two-factor authentication, enter the code we sent to <masked>", Code field auto-submits at 6 digits, Confirm, "Resend code in N s", Cancel); a wrong code shows the alert "That code didn't work."; Resend after the countdown shows "New code sent."; once confirmed the status reads "On" / "You turned it on: we send a code to <masked> every time you sign in." with a "Turn off" button (same code step to turn off). User Required by the admin: "On" / "The administrator turned it on for your account: …" plus "Set by the administrator: you can't turn it off." and no button. Organization requires it (member, own mode Off): "On" / "Your company requires it: …" plus "Your company turned it on for all its members, so you can't change it here." and no button. Login on behalf: status shown plus "You can't change it while you act on behalf of the customer." and no button. Unconfirmed email: "Turn on" is disabled with "Confirm your email to turn on two-factor authentication."; if the admin sets such a user to Enabled, the widget reads "On" with an empty destination ("we send a code to  every time…") and an enabled "Turn off" that answers "We can't send a sign-in code to this account. Please contact your administrator." (requestMfaChangeCode mfa_provider_not_available), and the password sign-in shows the same message (account cannot sign in). AdminManaged: status plus "The store administrator manages two-factor authentication." and no button (Off user and Required user alike). Store Enabled: "On" / "The store requires it: we send a code to <masked> every time you sign in." and no button.
