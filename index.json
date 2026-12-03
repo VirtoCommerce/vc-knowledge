@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-03T14:17:03.317Z",
-  "count": 2531,
+  "generated": "2026-12-03T14:32:48.473Z",
+  "count": 2532,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -32279,6 +32279,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-900111D1",
+      "path": "entries/KB-900111D1.md",
+      "subject": "MFA mfaSettings computes isRequired/requiredBy without regard to lockout, so a lockout-disabled account whose MFA applies reads isRequired true while its password sign-in is refused lockout_disabled before any code is sent",
+      "question": "Does Query.mfaSettings report isRequired true for an account with lockout disabled whose MFA applies, and what does POST /connect/token answer for that account?",
+      "questions": [
+        "Is mfaSettings.isRequired affected by isLockoutEnabled?",
+        "What does the storefront password sign-in return for a lockout-disabled user when MFA is required?",
+        "Can mfaSettings answer isRequired true and isLockoutEnabled false at the same time?"
+      ],
+      "anchors": [
+        "Query.mfaSettings",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "feature=mfa-store-modes",
+        "surface=graphql"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
