@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-02T18:34:05.096Z",
-  "count": 2516,
+  "generated": "2026-12-03T08:03:56.274Z",
+  "count": 2517,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -33061,6 +33061,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-93AEFE60",
+      "path": "entries/KB-93AEFE60.md",
+      "subject": "On /account/impersonate an already signed-in non-admin operator whose Login on behalf is store-scoped gets \"This account is not allowed to log in on behalf of a customer\" from the storefront itself — no token call is made",
+      "question": "Why does an operator who is already signed in on the storefront (passkey, external provider or password) see \"This account is not allowed to log in on behalf of a customer\" on /account/impersonate although its scoped Login on behalf grant is valid?",
+      "questions": [
+        "Does Sign in with Passkey work on the login-on-behalf Security Verification form?",
+        "Does the storefront accept a store-scoped platform:security:loginOnBehalf permission in me.permissions?",
+        "Why is login on behalf refused only after the operator signs in on the storefront?"
+      ],
+      "anchors": [
+        "/account/impersonate/{id}",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
