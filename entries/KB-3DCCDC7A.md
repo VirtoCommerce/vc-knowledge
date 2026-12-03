@@ -51,5 +51,14 @@ evidence:
     bodyHash: baa9a82d4f77
     who: kutasinaelena
     note: "2026-11-26 AUTH-028: signed-in org maintainer (password only) -> Actions -> Login on behalf -> dialog 'You are logging in on behalf of <email>. The session will be audited.' with Cancel/OK; OK -> /account/impersonate/{id} -> grant_type=impersonate 200 -> / with '<operator> logged in as <target>'; 'Back to <operator>' landed on /company/members."
+  - method: observation
+    deployment: vcptcore_qa1
+    build: f13444b734fc4060
+    conditions: platform=3.1108.0-pr-3191-97ad; theme=2.63.0; store=B2B-store; setting:MultiFactorAuthentication.StoreMode=Enabled; setting:MultiFactorAuthentication.Enabled=false; role=custom role with platform:security:loginOnBehalf scoped to B2B-store
+    at: 2026-12-03T08:19:44.806Z
+    by: session:74428e8d
+    bodyHash: baa9a82d4f77
+    who: kutasinaelena
+    note: "Signed-out /account/impersonate/{id} form: password grant -> 400 two_factor_required, code step shown; wrong code -> grant_type=mfa 400 invalid_code, 'That code didn't work.', no impersonate request. Correct-code leg not re-observed (code unreadable from journal: body redacted)."
 ---
 On vcst_qa 2026-10-23 (B2B-store StoreMode=Enabled), an org maintainer signed in with password + emailed code (amr=mfa). On /company/members, Actions -> Login on behalf opened a confirm dialog with only Cancel/OK and no code field. Cancel closed it and sent no request. OK went to /account/impersonate/{targetUserId} ("Security verification"), which immediately POSTed grant_type=impersonate (200) and landed on / with the "<operator> logged in as <target>" banner; the token carried vc_operator_user_id and no amr. "Back to <operator>" restored the operator and went to /company/members. Signed out, opening /account/impersonate/{targetUserId} showed a "Security verification" form (operator email + password, Verify and continue / Cancel). Submitting it answered two_factor_required and showed the same 6-cell code step with a Cancel link. A wrong code showed "That code didn't work." and sent no impersonate request. Cancel went to / still signed out. The right code sent grant_type=mfa (200) then grant_type=impersonate (200) and showed the impersonation banner.
