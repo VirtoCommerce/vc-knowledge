@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-03T14:37:36.623Z",
-  "count": 2532,
+  "generated": "2026-12-03T14:47:27.632Z",
+  "count": 2533,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -8651,6 +8651,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-26DD905B",
+      "path": "entries/KB-26DD905B.md",
+      "subject": "In the Sales Rep Send a message popup, removing the last recipient or Clear all moves focus to the non-focusable VcSelect wrapper, not the Customers combobox",
+      "question": "Where does keyboard focus go in the Sales Rep Send a message popup after the last recipient is removed or Clear all is pressed?",
+      "questions": [
+        "Does focus return to the Customers field after Clear all in the sales rep Send a message dialog?",
+        "Send a message popup: can a keyboard user keep typing in Customers after removing the last recipient?"
+      ],
+      "anchors": [
+        "/company/my-customers",
+        "Mutation.sendCustomerCommunication"
+      ],
+      "scope": [
+        "feature=sales-rep-send-message",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {

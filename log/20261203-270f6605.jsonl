@@ -3,3 +3,4 @@
 {"at":"2026-12-03T09:00:34.317Z","kind":"show","id":"KB-E918AC14","state":"answer","after":"2026-12-03T09:00:27.347Z","via":"mcp","call":"toolu_01QbNTeAXnGNZfx3bRvkmWEX","topic":"graphql telemetry in application insights","agent":"main","who":"Dan-BV"}
 {"at":"2026-12-03T12:11:59.844Z","kind":"restart","why":"state-dropped","who":"Dan-BV"}
 {"at":"2026-12-03T12:40:03.840Z","kind":"flush","entries":0,"lines":24,"swept":["01ae0a90.jsonl","85f4d306.jsonl","87c73cd3.jsonl","94dd320c.jsonl","a8bffdc1.jsonl","db45981e.jsonl","dc873a84.jsonl"],"retries":1,"ok":true,"convertedToConfirm":0,"who":"Dan-BV"}
+{"at":"2026-12-03T14:09:27.350Z","kind":"restart","why":"state-dropped","who":"Dan-BV"}
