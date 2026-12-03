@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-03T14:47:27.632Z",
-  "count": 2533,
+  "generated": "2026-12-03T14:48:03.237Z",
+  "count": 2534,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -35577,6 +35577,28 @@
       "scope": [
         "surface=storefront-ui",
         "theme=vc-frontend"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-9DEB2D36",
+      "path": "entries/KB-9DEB2D36.md",
+      "subject": "axe reports scrollable-region-focusable (serious) on every open storefront VcSelect list, while the options stay fully keyboard-reachable through the combobox",
+      "question": "Is the axe scrollable-region-focusable hit on an open storefront VcSelect list a real keyboard barrier?",
+      "questions": [
+        "Why does axe flag .vc-select__scroll as scrollable-region-focusable?",
+        "Can keyboard users reach all options of a storefront select whose scroll region has tabindex=-1?"
+      ],
+      "anchors": [
+        "/account/profile",
+        "/company/tasks"
+      ],
+      "scope": [
+        "feature=ui-kit-select-accessibility",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
