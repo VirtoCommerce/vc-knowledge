@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-03T08:23:43.810Z",
-  "count": 2519,
+  "generated": "2026-12-03T10:38:16.488Z",
+  "count": 2520,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -21317,6 +21317,28 @@
         "GET /api/catalog/products/{id}"
       ],
       "scope": [
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-5D6CFF92",
+      "path": "entries/KB-5D6CFF92.md",
+      "subject": "The back-office password reset email of a Manager does not depend on the account's StoreId: sent the same with StoreId set or empty",
+      "question": "Does a Manager's StoreId change the back-office reset-password email (POST /api/platform/security/users/{loginOrEmail}/requestpasswordreset)?",
+      "questions": [
+        "What breaks if StoreId is cleared on back-office Manager accounts?",
+        "Which template and sender does requestpasswordreset use for a Manager without a store?",
+        "Why did requestpasswordreset return 200 but send no email?"
+      ],
+      "anchors": [
+        "POST /api/platform/security/users/{id}/requestpasswordreset"
+      ],
+      "scope": [
+        "actor=back-office-non-admin",
         "surface=rest"
       ],
       "plane": "experiential",
