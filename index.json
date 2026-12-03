@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-03T08:19:58.529Z",
-  "count": 2517,
+  "generated": "2026-12-03T08:20:48.868Z",
+  "count": 2518,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -15721,6 +15721,28 @@
       "scope": [
         "build=platform-3.1084.0-pr-3142",
         "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-469274C2",
+      "path": "entries/KB-469274C2.md",
+      "subject": "The signed-out /account/impersonate/{id} form asks the operator for a sign-in code only when MFA applies to the operator's sign-in (store StoreMode=Enabled, or global on); with global MFA off and StoreMode unset it impersonates straight after email+password",
+      "question": "When does the signed-out Login on behalf form (/account/impersonate/{userId}) ask the operator for an emailed sign-in code?",
+      "questions": [
+        "Why does the impersonate security verification form show a code step?",
+        "Does Login on behalf require MFA when MultiFactorAuthentication.Enabled is false?"
+      ],
+      "anchors": [
+        "/account/impersonate/{id}",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "feature=mfa",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
