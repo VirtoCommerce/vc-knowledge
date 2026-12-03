@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-03T14:48:03.237Z",
-  "count": 2534,
+  "generated": "2026-12-03T15:52:02.232Z",
+  "count": 2536,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -3574,6 +3574,29 @@
       "scope": [
         "module=site-builder",
         "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-0F46FB6C",
+      "path": "entries/KB-0F46FB6C.md",
+      "subject": "When Query.mfaSettings answers isLockoutEnabled false (canChange* false), the /account/security widget replaces the switch with \"Two-factor authentication isn't available for your account, so you can't change it here. Contact your administrator.\" but still promises a sign-in code when the mode is On, Required or set by the company",
+      "question": "What does the storefront two-factor widget show for an account whose mfaSettings has isLockoutEnabled false, and does the status line still say a code is sent?",
+      "concepts": [
+        "sign-in"
+      ],
+      "anchors": [
+        "Query.mfaSettings",
+        "/account/security",
+        "/company/info"
+      ],
+      "scope": [
+        "feature=mfa-store-modes",
+        "store-mode=customer-choice",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -26513,6 +26536,23 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-7646FBE1",
+      "path": "entries/KB-7646FBE1.md",
+      "subject": "The Backoffice sign-in page (#!/login) shows the heading \"Sign in to Virto Commerce Manager\", fields \"Login *\" and \"Password *\", \"Remember me\", a \"Log in\" button and the \"Google sign-in\", \"Microsoft Entra ID\" and \"Passkey\" alternatives",
+      "question": "What are the labels on the Backoffice (Admin SPA) login page at /#!/login?",
+      "anchors": [
+        "GET /api/platform/settings/VirtoCommerce.Platform.UI.WidgetColorMarkers"
+      ],
+      "scope": [
+        "page=login",
+        "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
