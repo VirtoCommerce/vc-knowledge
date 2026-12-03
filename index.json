@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-03T08:20:48.868Z",
-  "count": 2518,
+  "generated": "2026-12-03T08:23:43.810Z",
+  "count": 2519,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -34596,6 +34596,30 @@
       ],
       "scope": [
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-99C0AAEA",
+      "path": "entries/KB-99C0AAEA.md",
+      "subject": "Share-list 'Who can access' switcher on theme 2.64.0-pr-2679 is one radiogroup named by its visible label, roving tabindex, arrows move and select with wrap; vertical with 4 scopes, row from 768px with 3",
+      "question": "How is the Share list dialog's 'Who can access' scope switcher exposed to assistive tech and keyboard on /account/lists?",
+      "questions": [
+        "Is the list sharing scope switcher a radiogroup or toggle buttons?",
+        "How many Tab stops does the Share dialog scope selector have?",
+        "Do arrow keys change the sharing scope in the Share list dialog?",
+        "When does the Share dialog stack the scope options vertically?"
+      ],
+      "anchors": [
+        "/account/lists",
+        "Mutation.changeWishlist"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=2.64.0-pr-2679-e356-e3569fd3"
       ],
       "plane": "experiential",
       "status": "active",
