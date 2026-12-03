@@ -42,5 +42,14 @@ evidence:
     bodyHash: b39835692ef8
     who: Lenajava1
     note: "Regression REG-2026-11-12-1252 MFA-048/075: in AdminManaged, Enabled, Disabled and Use global setting, requestMfaChangeCode answered succeeded false, mfa_self_service_not_allowed, no ticket, 0 journal rows after 20 s; CustomerChoice control sent exactly one code."
+  - method: observation
+    deployment: vcst_qa
+    build: 958f726f465cbab0
+    conditions: platform=3.1101.0; module:VirtoCommerce.MFA=3.1008.0-pr-13; theme=2.64.0-pr-2692; setting:MultiFactorAuthentication.StoreMode=AdminManaged
+    at: 2026-12-03T14:16:11.650Z
+    by: session:16a1ae8b
+    bodyHash: b39835692ef8
+    who: Lenajava1
+    note: "Regression REG-2026-12-03-1513 MFASF-016: user mode Off, customer bearer, requestMfaChangeCode(command:{storeId}) answered HTTP 200 succeeded false, twoFactorToken null, errorCode mfa_self_service_not_allowed, same errorDescription; journal 0 rows before and ~8 s after."
 ---
 Live on vcst_qa, 2026-11-04 (MFA module 3.1002.0-pr-3, theme 2.62.0-pr-2622, global MultiFactorAuthentication.Enabled=false, store StoreMode=AdminManaged): a confirmed-email customer of the store with user MFA mode Off signed in by password (no challenge), then POST /graphql requestMfaChangeCode(command:{storeId}) with the customer's bearer answered HTTP 200, no errors[], data.requestMfaChangeCode = {succeeded:false, twoFactorToken:null, errorCode:"mfa_self_service_not_allowed", errorDescription:"The store doesn't let customers manage multi-factor authentication."}. The MfaSignInEmailNotification journal for the account stayed at 0 rows (checked ~8 s later): the refusal happens before any code is sent. The refusal is a payload errorCode, not a GraphQL error.
