@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T22:56:44.059Z",
-  "count": 2574,
+  "generated": "2026-12-04T22:59:49.743Z",
+  "count": 2575,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -676,7 +676,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-02E83646",
@@ -12470,6 +12471,30 @@
         "module=sales-rep",
         "surface=storefront-ui",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-37B804D2",
+      "path": "entries/KB-37B804D2.md",
+      "subject": "The designer's Discard changes dialog lists never-published theme drafts (footer, config/settings_data.json as 'Theme settings') marked '(never published)' and unticked; ticking one turns the confirm into a danger 'Discard and delete', and discarding deletes the draft file",
+      "question": "How does the Site Builder designer's Discard changes dialog treat never-published theme files such as footer-group.json and settings_data.json?",
+      "questions": [
+        "Is config/settings_data.json visible or discardable in the Site Builder designer?",
+        "What does Discard and delete do to a never-published footer draft?",
+        "Does the Discard dialog list a header draft that has a published version?"
+      ],
+      "anchors": [
+        "POST /api/site-builder/designer/discard",
+        "GET /api/site-builder/theme/status",
+        "/apps/admin-shell#/content/site-builder-designer/{pageId}"
+      ],
+      "scope": [
+        "module=sitebuilder",
+        "surface=admin-designer"
       ],
       "plane": "experiential",
       "status": "active",
@@ -57587,7 +57612,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-F9C6F549",

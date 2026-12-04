@@ -70,5 +70,16 @@ evidence:
     bodyHash: 3ddb3bdf6bf9
     who: ivan-kalachikov
     note: "REG-2026-11-26-1832 SB-098 re-run: 8 never-published builder files answered discard-draft 409 and designer/discard 200 with drafts kept; Content API DELETE removed them. Custom type and settings_data (live copy) discard-draft 204 and gone."
+  - method: observation
+    deployment: vcst_dev
+    build: 0efa894ad7702c2d
+    conditions: module:VirtoCommerce.SiteBuilder=3.1004.0-alpha.16; store=Clothing; role=admin
+    at: 2026-12-04T22:57:00.067Z
+    by: session:38061124
+    bodyHash: 3ddb3bdf6bf9
+    who: ivan-kalachikov
+    contradicts: true
+    contested: module:VirtoCommerce.SiteBuilder 3.1004.0-alpha.16 vs 3.1003.0-pr-5-1129; store Clothing vs Electronics
+    note: "On SiteBuilder 3.1004.0-alpha.16, through the designer UI: Clothing never-published sections/footer-group.json draft (theme/status newDrafts) discarded via the Discard dialog's 'Discard and delete' sent POST /api/site-builder/designer/discard?storeId=Clothing {themeFiles:[\"default/sections/footer-group.json\"]} 200, and the next GET theme/status returned drafts/newDrafts [config/settings_data.json] only — the footer draft was removed. Only the designer route was exercised; discard-draft (REST) was not re-checked."
 ---
 B2B-store at a moment its theme had no sections/header-group.json published: a header-group.json draft written by POST /api/site-builder/save?draft=true was refused by POST /api/site-builder/discard-draft?storeId=B2B-store&path=default/sections/header-group.json&type=themes&theme=default with 409 "Nothing is published: the draft is the only copy." POST /api/site-builder/designer/discard?storeId=B2B-store with {themeFiles:["default/sections/header-group.json"]} and with {themeFiles:["sections/header-group.json"]} each answered 200 {saveId} but the draft still read back from designer/theme-file and template?draft=true. The draft blob was removed only with DELETE /api/content/themes/B2B-store?urls=/default/sections/header-group.json-draft (204).
