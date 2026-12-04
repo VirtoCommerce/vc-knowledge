@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T13:52:35.388Z",
-  "count": 2571,
+  "generated": "2026-12-04T22:56:25.816Z",
+  "count": 2572,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -5640,6 +5640,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-17E28A56",
+      "path": "entries/KB-17E28A56.md",
+      "subject": "The Site Builder designer marks a page section whose custom- type has no theme file with a 'Not found' badge as soon as the page loads, without waiting for the storefront preview",
+      "question": "When does the Site Builder designer show the 'Not found' badge for a section whose custom type is missing or invalid?",
+      "questions": [
+        "Does the Not found badge need the storefront preview's schema catalog?",
+        "Why does a custom-Agent-Test section show Not found in the designer tree?",
+        "Where does the Not found badge sit relative to the section name in the designer tree?"
+      ],
+      "anchors": [
+        "/apps/admin-shell#/content/site-builder-designer/{pageId}",
+        "GET /api/site-builder/theme/status"
+      ],
+      "scope": [
+        "module=sitebuilder",
+        "surface=admin-designer"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
