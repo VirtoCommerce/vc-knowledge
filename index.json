@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T10:30:26.100Z",
-  "count": 2556,
+  "generated": "2026-12-04T10:38:04.781Z",
+  "count": 2557,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -21294,6 +21294,31 @@
       "plane": "experiential",
       "status": "active",
       "trust": 4,
+      "disputed": 0
+    },
+    {
+      "id": "KB-5AE50C93",
+      "path": "entries/KB-5AE50C93.md",
+      "subject": "With MultiFactorAuthentication.EnableForNewUsers on in a CustomerChoice store, a storefront company invite (Mutation.inviteUser) creates the invitee's platform user at invite time with MFA mode Enabled; the mode stays Enabled through /confirm-invitation and the first password sign-in asks for an emailed code",
+      "question": "Does a user invited through the storefront Company members Invite (Mutation.inviteUser) get MFA mode Enabled, and is the platform user created at invite time or at acceptance?",
+      "questions": [
+        "When does Mutation.inviteUser create the security account for the invitee?",
+        "Is MFA mode Enabled for a storefront-invited company member in a CustomerChoice store?",
+        "Does the first password sign-in of an invited company member require an email code?"
+      ],
+      "anchors": [
+        "Mutation.inviteUser",
+        "GET /api/mfa/modes/users/{id}",
+        "/confirm-invitation",
+        "/company/members"
+      ],
+      "scope": [
+        "surface=rest",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
