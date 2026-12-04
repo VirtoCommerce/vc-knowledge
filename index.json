@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T12:18:42.908Z",
-  "count": 2562,
+  "generated": "2026-12-04T12:23:49.996Z",
+  "count": 2563,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -46551,6 +46551,29 @@
       "scope": [
         "surface=storefront-ui",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-CDE736F3",
+      "path": "entries/KB-CDE736F3.md",
+      "subject": "DELETE /api/order/customerOrders?ids= deletes every order the caller may delete and answers 403 if any id was not allowed, so a 403 can follow a partial delete",
+      "question": "With order:delete limited to OnlyOrderResponsibleScope, what does DELETE /api/order/customerOrders?ids= do with a mix of the caller's own orders, other employees' orders and unknown ids?",
+      "questions": [
+        "Is a bulk order delete all-or-nothing when one order is not the caller's?",
+        "Why did my own order disappear although the delete call returned 403?",
+        "What does the order delete API return for a non-existent order id?"
+      ],
+      "anchors": [
+        "DELETE /api/order/customerOrders"
+      ],
+      "scope": [
+        "area=orders",
+        "role=back-office manager with order:delete onlyorderresponsiblescope",
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",
