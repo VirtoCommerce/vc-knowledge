@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T08:45:29.342Z",
-  "count": 2545,
+  "generated": "2026-12-04T08:52:25.006Z",
+  "count": 2546,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -25664,6 +25664,30 @@
       ],
       "scope": [
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-72060BC9",
+      "path": "entries/KB-72060BC9.md",
+      "subject": "In the Admin SPA, the user blade's 'Login on behalf' button first reads the target's store (GET api/stores/{storeId}); an operator without store:read gets 403 there and the button silently does nothing — no storefront tab, no message",
+      "question": "Why does clicking 'Login on behalf' in the Admin SPA user blade open no storefront tab for a non-admin operator?",
+      "questions": [
+        "Which permissions does a back-office operator need for the Admin SPA Login on behalf button?",
+        "Does the Admin Login on behalf button need store:read?"
+      ],
+      "concepts": [
+        "impersonation",
+        "permission"
+      ],
+      "anchors": [
+        "GET /api/stores/{id}"
+      ],
+      "scope": [
+        "surface=admin-spa"
       ],
       "plane": "experiential",
       "status": "active",
