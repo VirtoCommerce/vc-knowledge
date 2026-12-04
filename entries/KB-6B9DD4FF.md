@@ -26,5 +26,12 @@ evidence:
     at: 2026-12-04T08:41:57.558Z
     by: session:791e67d1
     who: kutasinaelena
+  - method: observation
+    deployment: vcptcore_qa
+    build: d7bc034d62d359f6
+    at: 2026-12-04T08:56:32.354Z
+    by: session:791e67d1
+    bodyHash: 37453e7bc158
+    who: kutasinaelena
 ---
 vcptcore 2026-12-04, MFA 3.1008.0-pr-16, global MFA off, B2B-store StoreMode=CustomerChoice + EnableForNewUsers=true, Stores.EmailVerificationEnabled=true / Required=false. (1) Storefront /sign-up as Company account: user storeId=B2B-store, emailConfirmed=false, GET /api/mfa/modes/users/{id} -> Enabled. First password sign-in showed 'Enter the sign-in code' (MfaSignInEmailNotification in the journal); entering it signed in despite the unconfirmed email, and afterwards the user read emailConfirmed=true. (2) Backoffice Contacts > Invite customers, store B2B-store, no organization: the platform user exists immediately (storeId=B2B-store, status null, emailConfirmed=false) with mode Enabled, before the invitee accepts; after /confirm-invitation registration (emailConfirmed=true) the first password sign-in asked for a code and the code signed in. (3) After Account > Security Turn off (emailed code, mode Off), a storefront profile update and sign-out/sign-in left the mode Off and no code was asked.
