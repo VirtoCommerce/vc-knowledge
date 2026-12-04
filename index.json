@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T10:38:04.781Z",
-  "count": 2557,
+  "generated": "2026-12-04T10:58:33.154Z",
+  "count": 2558,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -26836,6 +26836,30 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-7642B1A2",
+      "path": "entries/KB-7642B1A2.md",
+      "subject": "User sessions search flags an impersonated session with isImpersonated=true and the operator, and an ordinary session with isImpersonated=false",
+      "question": "Does POST /api/platform/security/users/{userId}/sessions/search distinguish an impersonated session from the user's own session?",
+      "questions": [
+        "How do I tell which session of a user was opened by login on behalf?",
+        "Which sign-in log record opened a given user session?",
+        "Does the sessions search return operatorUserName for an impersonated session?"
+      ],
+      "anchors": [
+        "POST /api/platform/security/users/{id}/sessions/search",
+        "POST /connect/token",
+        "POST /api/platform/security/sign-in-log/search"
+      ],
+      "scope": [
+        "area=security-sessions",
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
