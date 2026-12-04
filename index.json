@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T11:29:02.896Z",
-  "count": 2559,
+  "generated": "2026-12-04T11:49:46.557Z",
+  "count": 2560,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -14274,6 +14274,27 @@
       "scope": [
         "role=personal customer",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-3F36698E",
+      "path": "entries/KB-3F36698E.md",
+      "subject": "The storefront order detail status label renders GetFullOrder statusDisplayValue (the stand's localized order-status name), not the raw status code",
+      "question": "Why does the storefront order status label differ from the order status code?",
+      "questions": [
+        "What field does /account/orders/{id} use for the Status label?",
+        "Order status shows a custom name like 'New en1' on the storefront — is that a bug?"
+      ],
+      "anchors": [
+        "/account/orders/{id}",
+        "Query.order"
+      ],
+      "scope": [
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
