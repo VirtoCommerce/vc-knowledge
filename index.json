@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T10:11:09.920Z",
-  "count": 2552,
+  "generated": "2026-12-04T10:16:59.989Z",
+  "count": 2554,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -3699,6 +3699,23 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-101E5971",
+      "path": "entries/KB-101E5971.md",
+      "subject": "Backoffice \"Invite customers\" into a store without invite configuration answers 200 succeeded:false StoreNotConfigured",
+      "question": "Why does POST /api/members/customers/invite return 200 with succeeded:false and error StoreNotConfigured?",
+      "anchors": [
+        "POST /api/members/customers/invite"
+      ],
+      "scope": [
+        "surface=admin-ui",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -57466,6 +57483,25 @@
       "scope": [
         "deployment-shape=multi-instance",
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-FB78319C",
+      "path": "entries/KB-FB78319C.md",
+      "subject": "Admin Shell store Settings blade: Refresh sends no request and keeps the values it loaded",
+      "question": "Does Refresh in the Admin Shell store Settings blade re-read the store (GET /api/stores/{id})?",
+      "concepts": [
+        "store"
+      ],
+      "anchors": [
+        "GET /api/stores/{id}"
+      ],
+      "scope": [
+        "surface=admin-ui"
       ],
       "plane": "experiential",
       "status": "active",
