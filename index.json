@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T08:37:58.328Z",
-  "count": 2542,
+  "generated": "2026-12-04T08:44:32.083Z",
+  "count": 2544,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -1666,6 +1666,28 @@
       "scope": [
         "surface=storefront-ui",
         "theme=vc-frontend-next"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-072B3B88",
+      "path": "entries/KB-072B3B88.md",
+      "subject": "After a refused Login on behalf form attempt (impersonate grant 403, page /403, header shows Sign in) the storefront keeps the operator's password-grant session; the next /account/impersonate/{id} of an in-scope customer then impersonates with no Security verification form (silent grant 200, header 'operator logged in as customer') while the page still lands on /403 Access denied",
+      "question": "What happens on /account/impersonate/{id} in the same browser after an earlier Login on behalf form attempt was refused with 403?",
+      "questions": [
+        "Does a refused impersonation leave the operator signed in on the storefront?",
+        "Can the Security verification form be skipped after a failed Login on behalf attempt?",
+        "Why does /account/impersonate go straight to /403 without showing the form?"
+      ],
+      "anchors": [
+        "/account/impersonate/{id}",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -44592,6 +44614,27 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-C639381E",
+      "path": "entries/KB-C639381E.md",
+      "subject": "The impersonate grant on /connect/token returns a refresh_token only when scope=offline_access is sent; refreshing that token adds one more Impersonation sign-in-log row that keeps the original operator",
+      "question": "Does POST /connect/token grant_type=impersonate return a refresh token, and what does refreshing an impersonated session write to the sign-in log?",
+      "questions": [
+        "Why does a refresh_token grant after impersonation fail with 'mandatory refresh_token parameter is missing'?",
+        "Does an impersonated refresh keep operatorUserName in the sign-in log?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "POST /api/platform/security/sign-in-log/search"
+      ],
+      "scope": [
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
