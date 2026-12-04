@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T12:57:56.140Z",
-  "count": 2567,
+  "generated": "2026-12-04T13:10:55.869Z",
+  "count": 2568,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -21895,6 +21895,28 @@
       "scope": [
         "auth=guest",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-5E4A68EA",
+      "path": "entries/KB-5E4A68EA.md",
+      "subject": "Abandoned-cart reminder: the cron is a global (platform) setting; Enable and HoursUntilCartAbandoned are applied per store",
+      "question": "Where are the abandoned cart reminder settings (enable, cron, hours) configured, globally or per store?",
+      "questions": [
+        "Is there a store-level cron for the abandoned cart reminder email?",
+        "Why does the global Cart settings group show only the abandoned-cart cron expression?",
+        "How do I turn on abandoned cart notifications for one store?"
+      ],
+      "anchors": [
+        "GET /api/stores/{id}",
+        "GET /api/platform/settings"
+      ],
+      "scope": [
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
