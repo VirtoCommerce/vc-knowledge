@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T13:46:35.360Z",
-  "count": 2570,
+  "generated": "2026-12-04T13:52:35.388Z",
+  "count": 2571,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -23217,6 +23217,28 @@
         "buyer=guest",
         "store=b2b-store",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-64FAB135",
+      "path": "entries/KB-64FAB135.md",
+      "subject": "A store-scoped loginOnBehalf operator impersonating a non-existent user_id gets 403 (empty body) and the sign-in log records failureReason Forbidden, not 400 UserNotFound",
+      "question": "What does POST /connect/token grant_type=impersonate return, and what sign-in-log row is written, when a store-scoped loginOnBehalf operator passes a user_id that does not exist?",
+      "questions": [
+        "Is impersonating a non-existent user recorded as UserNotFound in the sign-in log?",
+        "Does the impersonate grant answer 400 or 403 for an unknown user_id?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "POST /api/platform/security/sign-in-log/search"
+      ],
+      "scope": [
+        "grant=impersonate",
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
