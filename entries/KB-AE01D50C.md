@@ -90,5 +90,14 @@ evidence:
     bodyHash: 1dffe05110b7
     who: Lenajava1
     note: "Resend-interval half only (the Required half was not tested): on MFA 3.1008.0-pr-13-2fa0, four accounts, two requestMfaChangeCode calls 0.2-0.3 s apart on fresh connections (no INGRESSCOOKIE): both succeeded=true, different twoFactorTokens, resendSecondsRemaining 30 on both, one journal row each."
+  - method: observation
+    deployment: vcptcore_qa
+    build: d7bc034d62d359f6
+    conditions: module:VirtoCommerce.MFA=3.1008.0-pr-16-631a; setting:MultiFactorAuthentication.StoreMode=CustomerChoice (own AGENT-TEST-MFA store)
+    at: 2026-12-04T09:32:02.664Z
+    by: session:791e67d1
+    bodyHash: 1dffe05110b7
+    who: kutasinaelena
+    note: "Resend half only, MFA 3.1008.0-pr-16-631a, with the stand's affinity cookie: second request inside the interval succeeded with a new ticket, resendSecondsRemaining 29-30, one journal row; the first ticket with that code still confirmed (MFA-054). Required half: refused mfa_locked_by_administrator, no email (MFA-049/073), as the VCST-6688 fix build."
 ---
 CustomerChoice run store, global off. Two requestMfaChangeCode calls back to back: both succeeded true, resendSecondsRemaining 30, errorCode null, a twoFactorToken each; the journal held one MfaSignInEmailNotification after 15 s, and the first ticket with that code still confirmed updateMfaUserMode (succeeded). Separately, with the user mode set to Required by the admin, requestMfaChangeCode answered succeeded true and one email was sent; updateMfaUserMode then answered mfa_locked_by_administrator. Outside CustomerChoice it answers mfa_self_service_not_allowed and sends nothing.

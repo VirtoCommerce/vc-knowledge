@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T09:13:23.397Z",
-  "count": 2549,
+  "generated": "2026-12-04T09:37:12.099Z",
+  "count": 2551,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -16020,6 +16020,28 @@
       "disputed": 0
     },
     {
+      "id": "KB-4708BD4D",
+      "path": "entries/KB-4708BD4D.md",
+      "subject": "On vcptcore the edge (nginx/Cloudflare) answers HTTP 403 to any POST /graphql whose body holds the updateUser mutation, before xAPI sees it",
+      "question": "Can the xAPI updateUser mutation be exercised on vcptcore from outside, or is it blocked at the edge?",
+      "questions": [
+        "Why does updateUser return an nginx 403 HTML page instead of GraphQL errors?"
+      ],
+      "anchors": [
+        "POST /graphql",
+        "Mutations.updateUser"
+      ],
+      "scope": [
+        "layer=edge-waf",
+        "module=profileexperienceapi",
+        "surface=xapi-graphql"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-470C4177",
       "path": "entries/KB-470C4177.md",
       "subject": "The Sales Reps admin app has an 'Analytics diagnostics' blade (#/analytics-diagnostics) with a Store select, a Deep check switch that spends GA API quota and a Run diagnostics button, backed by POST /api/sales-rep/analytics-diagnostics and permission sales-rep:diagnostics",
@@ -27567,6 +27589,27 @@
       "trust": 4,
       "disputed": 1,
       "resolved": 1
+    },
+    {
+      "id": "KB-7A571147",
+      "path": "entries/KB-7A571147.md",
+      "subject": "On vcptcore GET /api/platform/security/users/{id}/apikeys answers an nginx 403 (also with the admin bearer), and the Admin Shell user blade then opens empty with its widgets disabled",
+      "question": "Why does the Admin Shell user blade open empty on vcptcore with a 403 Forbidden banner?",
+      "questions": [
+        "Is the user API keys endpoint blocked at the edge on vcptcore?",
+        "Why is the Multi-factor authentication widget disabled on the Admin Shell user blade?"
+      ],
+      "anchors": [
+        "GET /api/platform/security/users/{id}/apikeys"
+      ],
+      "scope": [
+        "layer=edge-waf",
+        "surface=admin-shell"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-7A613BE4",
@@ -39468,7 +39511,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0,
       "contested": 3
     },
