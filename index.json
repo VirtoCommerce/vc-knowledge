@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T10:28:41.273Z",
-  "count": 2555,
+  "generated": "2026-12-04T10:30:26.100Z",
+  "count": 2556,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -16950,6 +16950,27 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-4A4371E0",
+      "path": "entries/KB-4A4371E0.md",
+      "subject": "An invited customer of a CustomerChoice store with MultiFactorAuthentication.EnableForNewUsers=false gets MFA mode Off at invite time",
+      "question": "What MFA mode does a user created by a no-organization invite get when the store's EnableForNewUsers is off?",
+      "questions": [
+        "Does EnableForNewUsers=false leave an invited user's MFA mode Off?",
+        "GET /api/mfa/modes/users/{id} for an invited user of a store with EnableForNewUsers off"
+      ],
+      "anchors": [
+        "POST /api/members/customers/invite",
+        "GET /api/mfa/modes/users/{id}"
+      ],
+      "scope": [
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
