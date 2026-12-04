@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T09:37:12.099Z",
-  "count": 2551,
+  "generated": "2026-12-04T09:58:56.745Z",
+  "count": 2552,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -24902,6 +24902,22 @@
       "trust": 5,
       "disputed": 0,
       "resolved": 2
+    },
+    {
+      "id": "KB-6E33B2AF",
+      "path": "entries/KB-6E33B2AF.md",
+      "subject": "With VirtoCommerce.Store 3.1015.0 the permission platform:security:loginOnBehalf offers no StoreSelectedScope, so a store-scoped login-on-behalf role cannot be created",
+      "question": "Can platform:security:loginOnBehalf be scoped to a store (StoreSelectedScope) on a stand running VirtoCommerce.Store 3.1015.0?",
+      "anchors": [
+        "GET /api/platform/security/permissions"
+      ],
+      "scope": [
+        "surface=platform-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-6E4F5067",
