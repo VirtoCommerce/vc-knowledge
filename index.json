@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T08:52:25.006Z",
-  "count": 2546,
+  "generated": "2026-12-04T08:56:54.188Z",
+  "count": 2548,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -8895,6 +8895,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-27A98625",
+      "path": "entries/KB-27A98625.md",
+      "subject": "A storefront personal sign-up in a CustomerChoice store gets MFA mode Enabled while MultiFactorAuthentication.EnableForNewUsers is true, and no mode (Off, no code at sign-in) when it is false; a change is seen by the next sign-up within seconds",
+      "question": "After a storefront personal sign-up on /sign-up in a store with MultiFactorAuthentication.StoreMode CustomerChoice, what is the new user's MFA mode (GET /api/mfa/modes/users/{id}) with EnableForNewUsers true vs false?",
+      "questions": [
+        "Does EnableForNewUsers apply to personal (non-company) storefront registration?",
+        "How fast does a change of the store setting MultiFactorAuthentication.EnableForNewUsers reach new sign-ups?",
+        "With EnableForNewUsers false, is a new CustomerChoice-store user asked for an MFA code?"
+      ],
+      "anchors": [
+        "/sign-up",
+        "GET /api/mfa/modes/users/{id}",
+        "PUT /api/stores"
+      ],
+      "scope": [
+        "surface=rest",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-27B4CD10",
       "path": "entries/KB-27B4CD10.md",
       "subject": "storefront members Active column reads contact status not account state",
@@ -12958,6 +12982,29 @@
       "scope": [
         "module=virtocommerce.adminshell",
         "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-3A7E84EF",
+      "path": "entries/KB-3A7E84EF.md",
+      "subject": "Turning MFA off in /account/security requires the emailed change code; a wrong code shows \"That code didn't work.\" and leaves the user mode Enabled",
+      "question": "Turning MFA off in /account/security (requestMfaChangeCode, updateMfaUserMode) — is an emailed change code required, and what happens with a wrong code?",
+      "questions": [
+        "What does the storefront show when the MFA change code is wrong?",
+        "Can a customer switch MFA off without the emailed code?"
+      ],
+      "anchors": [
+        "/account/security",
+        "Mutation.requestMfaChangeCode",
+        "Mutation.updateMfaUserMode"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "surface=xapi"
       ],
       "plane": "experiential",
       "status": "active",
