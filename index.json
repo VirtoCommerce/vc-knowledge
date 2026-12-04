@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T12:57:34.907Z",
-  "count": 2566,
+  "generated": "2026-12-04T12:57:56.140Z",
+  "count": 2567,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -50397,6 +50397,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 6,
+      "disputed": 0
+    },
+    {
+      "id": "KB-DDF720E6",
+      "path": "entries/KB-DDF720E6.md",
+      "subject": "OrderSentEmailNotification fires when the FIRST shipment of an order goes to Send, not when all shipments/items are shipped; a later shipment going to Send adds no second entry",
+      "question": "Does OrderSentEmailNotification wait until every shipment of an order is sent?",
+      "questions": [
+        "When is the order sent email raised for an order with two shipments?",
+        "Does a partial shipment trigger OrderSentEmailNotification?",
+        "How many OrderSentEmailNotification entries does an order with several shipments get?"
+      ],
+      "anchors": [
+        "PUT /api/order/customerOrders",
+        "POST /api/notifications/journal"
+      ],
+      "scope": [
+        "surface=admin-ui",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
