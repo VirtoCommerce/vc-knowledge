@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T12:23:49.996Z",
-  "count": 2563,
+  "generated": "2026-12-04T12:38:34.959Z",
+  "count": 2564,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -30621,7 +30621,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -35461,6 +35461,29 @@
       "supersededBy": [
         "KB-17555498"
       ],
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-9BC39334",
+      "path": "entries/KB-9BC39334.md",
+      "subject": "The Admin Shell Orders list has no create-order action, and POST /api/order/customerOrders without a number returns 400; numbers from the store template are applied only when an order is made from a cart",
+      "question": "How do you create a new customer order from the back office on an Admin Shell (vc-shell) stand, and does the REST create endpoint generate the order number?",
+      "questions": [
+        "Is there an Add order button in the Admin Shell Orders blade?",
+        "Why does POST /api/order/customerOrders return 400 without a Number?",
+        "When is the store's order number template applied?"
+      ],
+      "anchors": [
+        "POST /api/order/customerOrders",
+        "POST /api/order/customerOrders/{id}"
+      ],
+      "scope": [
+        "area=orders",
+        "surface=admin-shell"
+      ],
+      "plane": "experiential",
+      "status": "active",
       "trust": 1,
       "disputed": 0
     },
