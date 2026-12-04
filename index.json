@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T07:40:43.632Z",
-  "count": 2539,
+  "generated": "2026-12-04T07:49:39.594Z",
+  "count": 2540,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -30137,6 +30137,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-86A610D3",
+      "path": "entries/KB-86A610D3.md",
+      "subject": "The impersonate grant on /connect/token is refused 403 insufficient_access when the target's store is outside the operator's StoreSelectedScope on loginOnBehalf, even if the operator also holds an unscoped loginOnBehalf from an org role; a target on the scoped store gets 200",
+      "question": "Does a store-scoped platform:security:loginOnBehalf role restrict which customers an operator can impersonate through POST /connect/token grant_type=impersonate?",
+      "questions": [
+        "Can an operator whose loginOnBehalf is scoped to store A impersonate a customer of store B?",
+        "Does an unscoped loginOnBehalf from an organization role still allow impersonation once a store-scoped grant exists?",
+        "What does the impersonate grant answer for an out-of-scope target after VCST-6608?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "PUT /api/platform/security/roles"
+      ],
+      "scope": [
+        "grant=impersonate",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
