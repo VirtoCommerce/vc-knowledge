@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T13:31:46.099Z",
-  "count": 2569,
+  "generated": "2026-12-04T13:46:35.360Z",
+  "count": 2570,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -18393,6 +18393,27 @@
         "element=barcode-currency-price-filter",
         "surface=storefront-ui",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-4F2A5954",
+      "path": "entries/KB-4F2A5954.md",
+      "subject": "Impersonation sign-in-log rows (allowed and refused 403) are written asynchronously: a sign-in-log search issued within ~1 s of the impersonate call can miss them; a search seconds later returns them",
+      "question": "Is a refused or allowed impersonate attempt searchable in the sign-in log immediately after POST /connect/token grant_type=impersonate?",
+      "questions": [
+        "Why does sign-in-log/search not show the Forbidden impersonation row right after a 403?",
+        "Do I need to wait or poll before asserting an impersonation sign-in-log row?"
+      ],
+      "anchors": [
+        "POST /api/platform/security/sign-in-log/search",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",
