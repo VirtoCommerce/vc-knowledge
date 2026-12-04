@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T10:24:13.322Z",
-  "count": 2554,
+  "generated": "2026-12-04T10:28:41.273Z",
+  "count": 2555,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -24919,6 +24919,27 @@
       "trust": 5,
       "disputed": 0,
       "resolved": 2
+    },
+    {
+      "id": "KB-6DAEB3CF",
+      "path": "entries/KB-6DAEB3CF.md",
+      "subject": "After the Security verification form on /account/impersonate/{id} succeeds for a store-scoped Manager operator and a contact-less Customer, the impersonated session starts but the page lands on /403 Access denied; opening / then shows '<operator> logged in as <customer>'",
+      "question": "Where does the storefront land after a successful Security verification on /account/impersonate/{id}?",
+      "questions": [
+        "Why does Login on behalf end on a 403 page although the impersonation worked?",
+        "Is the 403 Access denied after Security verification a failed impersonation?"
+      ],
+      "anchors": [
+        "/account/impersonate/{id}",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-6E33B2AF",
