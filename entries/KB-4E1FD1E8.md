@@ -73,5 +73,16 @@ evidence:
     defect: none
     who: Lenajava1
     note: "Defect marker withdrawn: the QA team judged this behaviour by design (team decision, no doc page cited). An operator with loginOnBehalf can impersonate an Administrator-type user and the session carries the target's rights; the claim is unchanged. BL-AUTH-005/006 and the IMP-022 expectation still say the opposite and need a separate sync."
+  - method: observation
+    deployment: vcptcore_qa1
+    build: f13444b734fc4060
+    conditions: platform=3.1108.0-pr-3191-97ad; module:VirtoCommerce.Store=3.1017.0-pr-201-d1ff; role=loginOnBehalf with StoreSelectedScope
+    at: 2026-12-04T07:29:10.552Z
+    by: session:74428e8d
+    bodyHash: 3ae5a715e779
+    who: kutasinaelena
+    contradicts: true
+    contested: platform 3.1108.0-pr-3191-97ad vs 3.1076.0; virtocommerce.fileexperienceapi 3.1010.0 vs 3.1004.0; virtocommerce.marketingexperienceapi 3.1006.0 vs 3.1004.0; virtocommerce.profileexperienceapimodule 3.1029.0 vs 3.1019.0; virtocommerce.xapi 3.1034.0-alpha.238-vcst-6824 vs 3.1024.0; …
+    note: "On the VCST-6608 build the impersonate grant refuses an Administrator target: a Manager scoped to the target's store (StoreSelectedScope) POST /connect/token grant_type=impersonate user_id=<Administrator with StoreId in scope> answered 403 insufficient_access (ID2095) with no access_token, also from inside an impersonated session (checklist B2, B5 in the ticket run 2026-12-02). The claim 'no guard on the target' holds only for builds without vc-platform#3191."
 ---
 On vcst (Platform 3.1076.0) regression run REG-2026-10-02-2022 (suite 082 / IMP-022): a storefront operator holding only platform:security:loginOnBehalf (role 'Organization maintainer', non-admin) opened the built-in Administrator user record in the Admin SPA, which showed an ENABLED 'Login on behalf' button, and successfully switched the storefront into the admin account's session (banner 'John Mitchell logged in as admin'; target userId 1eb2fa8ac6574541afdb525833dadb46). Source confirms the mechanism: vc-platform AuthorizationController.Exchange() impersonate-grant block (POST /connect/token grant_type=impersonate) authorizes the OPERATOR's SecurityLoginOnBehalf permission (skipped for nested impersonation) but validates the TARGET only for existence — no IsAdministrator / user-type / lock-state / privilege guard — and builds the token from the target (context.User = impersonatedUser.CloneTyped(); CreateTicketAsync(impersonatedUser,...)), so the issued token carries the target's roles incl. Administrator. Same class as the punchout escalation in KB-ACC12F26 (that sibling grant was live-observed to yield role=__administrator / currentuser isAdministrator:true). NOT yet live-verified on 3.1076.0: calling an admin-only platform API with the admin impersonation token to read isAdministrator first-hand (the read-only repro was blocked by the test harness this session). Candidate privilege-escalation bug; contradicts BL-AUTH-005/006 and IMP-022 oracle (admins must not be impersonable).
