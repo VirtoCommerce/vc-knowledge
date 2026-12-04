@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T12:46:34.884Z",
-  "count": 2564,
+  "generated": "2026-12-04T12:50:34.626Z",
+  "count": 2565,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -10750,6 +10750,29 @@
       "trust": 1,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-305181C5",
+      "path": "entries/KB-305181C5.md",
+      "subject": "On /sign-up, requestRegistration errors render inline: InvalidEmail/DuplicateEmail under Email, password-policy codes under Password, any other code as a form-level message above Sign up",
+      "question": "Where does /sign-up show the errors that Mutation.requestRegistration returns in result.errors?",
+      "questions": [
+        "Does the storefront show server-side InvalidEmail and PasswordTooShort errors on the registration form?",
+        "Which field gets the PasswordTooShort error after sign-up submit?",
+        "Are all errors of one requestRegistration response shown, or only the first?"
+      ],
+      "anchors": [
+        "/sign-up",
+        "Mutation.requestRegistration"
+      ],
+      "scope": [
+        "actor=guest",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-306353A9",
