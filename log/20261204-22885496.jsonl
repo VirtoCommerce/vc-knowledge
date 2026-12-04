@@ -1,0 +1,2 @@
+{"at":"2026-12-04T07:33:44.020Z","kind":"restart","why":"state-dropped","who":"ivan-kalachikov"}
+{"at":"2026-12-04T07:33:45.382Z","kind":"flush","entries":0,"lines":16,"swept":["38061124.jsonl","5aac943d.jsonl","afb53f66.jsonl"],"retries":0,"ok":true,"convertedToConfirm":0,"who":"ivan-kalachikov"}
