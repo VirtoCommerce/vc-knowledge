@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T11:55:35.167Z",
-  "count": 2560,
+  "generated": "2026-12-04T11:59:21.565Z",
+  "count": 2561,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -44635,6 +44635,32 @@
       "trust": 1,
       "disputed": 1,
       "resolved": 1
+    },
+    {
+      "id": "KB-C4662805",
+      "path": "entries/KB-C4662805.md",
+      "subject": "Query.searchHistory and Mutation.saveSearchQuery answer HTTP 200 with errors[] \"Access denied.\" / extensions.code Forbidden for a back-office administrator with no store; on theme 2.64.0-pr-2718 the storefront swallows both (no /403, no toast)",
+      "question": "What do searchHistory and saveSearchQuery return for a back-office administrator signed in to the storefront, and does the storefront send them to /403?",
+      "questions": [
+        "Why does the storefront header search history fail for the admin account?",
+        "Does saveSearchQuery return Forbidden for an Administrator whose user has no storeId?",
+        "After VCST-7150, does a Forbidden search history still redirect the storefront to the Access denied page?",
+        "Which storefront GraphQL operations does the admin account get Forbidden on during a page load?"
+      ],
+      "anchors": [
+        "Query.searchHistory",
+        "Mutation.saveSearchQuery",
+        "/search"
+      ],
+      "scope": [
+        "role=back-office-administrator",
+        "surface=storefront-ui",
+        "surface=xapi-graphql"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-C466AD5C",
