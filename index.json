@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T07:49:39.594Z",
-  "count": 2540,
+  "generated": "2026-12-04T08:08:55.367Z",
+  "count": 2542,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -33686,6 +33686,23 @@
       "disputed": 0
     },
     {
+      "id": "KB-95416280",
+      "path": "entries/KB-95416280.md",
+      "subject": "A refused loginOnBehalf impersonate grant answers 403 insufficient_access with an empty body and a WWW-Authenticate header",
+      "question": "What does POST /connect/token grant_type=impersonate return for an operator whose loginOnBehalf has no StoreSelectedScope covering the target?",
+      "anchors": [
+        "POST /connect/token"
+      ],
+      "scope": [
+        "grant=impersonate",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-954877C5",
       "path": "entries/KB-954877C5.md",
       "subject": "On /company/tasks a call due earlier today whose time has already passed stays Upcoming, not Overdue: Overdue is decided by local day, not by the due time",
@@ -49825,6 +49842,23 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-DDC76079",
+      "path": "entries/KB-DDC76079.md",
+      "subject": "Security users and roles are deleted with DELETE ?names= and DELETE ?ids=, not POST delete",
+      "question": "How do I delete a test user or role through the platform security REST API?",
+      "anchors": [
+        "DELETE /api/platform/security/users",
+        "DELETE /api/platform/security/roles"
+      ],
+      "scope": [
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
