@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T22:56:25.816Z",
-  "count": 2572,
+  "generated": "2026-12-04T22:56:44.059Z",
+  "count": 2574,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -8031,6 +8031,29 @@
       "scope": [
         "build=pagebuildermodule 3.1035.0-pr-171-61df",
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-22D9BE4B",
+      "path": "entries/KB-22D9BE4B.md",
+      "subject": "On vcst_dev with SiteBuilder 3.1004.0-alpha.16 and theme 2.64.0-alpha.2719 the designer preview reports 'This storefront does not support the new Site Builder designer' on every store, so Add section lists nothing and creating a template fails",
+      "question": "Why does the Site Builder designer say the storefront does not support the new designer, and what stops working then?",
+      "questions": [
+        "Why is the Add section list empty ('No sections match') in the designer?",
+        "Why does New template fail with 'The template couldn't be created'?"
+      ],
+      "anchors": [
+        "/designer-preview",
+        "/apps/admin-shell#/content/site-builder-designer/{pageId}",
+        "GET /api/site-builder/template"
+      ],
+      "scope": [
+        "module=sitebuilder",
+        "surface=admin-designer"
       ],
       "plane": "experiential",
       "status": "active",
@@ -27321,6 +27344,24 @@
       "trust": 1,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-77F25C46",
+      "path": "entries/KB-77F25C46.md",
+      "subject": "After a theme draft is discarded in the designer, the 'Publish theme (N)' toolbar count keeps the old N until the designer is reloaded, although theme/status already reports fewer drafts",
+      "question": "Does the designer's Publish theme (N) count update after Discard all changes removes a theme draft?",
+      "anchors": [
+        "GET /api/site-builder/theme/status",
+        "POST /api/site-builder/designer/discard"
+      ],
+      "scope": [
+        "module=sitebuilder",
+        "surface=admin-designer"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-78188952",
