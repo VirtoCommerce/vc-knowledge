@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T07:29:10.959Z",
-  "count": 2537,
+  "generated": "2026-12-04T07:30:38.848Z",
+  "count": 2539,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -12242,6 +12242,24 @@
       "resolved": 2
     },
     {
+      "id": "KB-372E1024",
+      "path": "entries/KB-372E1024.md",
+      "subject": "Inside an impersonated session the impersonate grant re-checks the original operator's store scope: Administrator and out-of-scope targets are refused, an in-scope re-target keeps the original operator claim",
+      "question": "Can an impersonated session impersonate another user, and which operator does the new token name?",
+      "anchors": [
+        "POST /connect/token"
+      ],
+      "scope": [
+        "grant=impersonate",
+        "session=impersonated",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-375CEF71",
       "path": "entries/KB-375CEF71.md",
       "subject": "The Page Builder shell's impersonated access token was rejected 401 about 5 minutes after issue although expires_in was 1799 s, and the shell fell back to its own login screen",
@@ -16131,6 +16149,25 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-47D35D39",
+      "path": "entries/KB-47D35D39.md",
+      "subject": "Refreshing an impersonated session is refused with 400 invalid_grant once the operator's loginOnBehalf store scope is removed or the operator is locked",
+      "question": "What happens when an impersonation session's refresh token is used after the operator lost the loginOnBehalf scope or was locked?",
+      "anchors": [
+        "POST /connect/token",
+        "POST /api/platform/security/sign-in-log/search"
+      ],
+      "scope": [
+        "grant=refresh_token",
+        "session=impersonated",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -53522,7 +53559,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-ED1C55C0",
