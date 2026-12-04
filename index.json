@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T10:58:33.154Z",
-  "count": 2558,
+  "generated": "2026-12-04T11:29:02.896Z",
+  "count": 2559,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -27779,6 +27779,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-7A664B17",
+      "path": "entries/KB-7A664B17.md",
+      "subject": "The mobile main-menu Catalog drill-down lists the store's catalog-menu link list in the order the GetMenu query returns, the same order as the desktop header bar, including each entry's child panel",
+      "question": "In what order does the storefront mobile main menu show the catalog menu link list (Frontend.CatalogMenuLinkListName)?",
+      "questions": [
+        "Does the mobile catalog menu re-sort link list items by priority?",
+        "Is the mobile hamburger catalog menu order the same as the desktop header catalog bar?",
+        "Which GraphQL query does the storefront use to load the catalog menu link list?"
+      ],
+      "anchors": [
+        "Query.menu"
+      ],
+      "scope": [
+        "feature=catalog-menu-link-list",
+        "surface=storefront-ui",
+        "viewport=mobile"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
