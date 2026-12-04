@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T08:44:32.083Z",
-  "count": 2544,
+  "generated": "2026-12-04T08:45:29.342Z",
+  "count": 2545,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -24398,6 +24398,31 @@
         "layer=platform-cache",
         "module=sales-rep",
         "surface=api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-6B9DD4FF",
+      "path": "entries/KB-6B9DD4FF.md",
+      "subject": "With MultiFactorAuthentication.EnableForNewUsers on in a CustomerChoice store, storefront company sign-up and a Backoffice Invite customers (no organization) both create the user with that StoreId and MFA mode Enabled; the invited account is created (mode Enabled) at invite time, before acceptance",
+      "question": "Which user-creation paths get MFA mode Enabled from MultiFactorAuthentication.EnableForNewUsers, and when is an invited user's mode set (GET /api/mfa/modes/users/{id})?",
+      "questions": [
+        "Does accepting a customer invitation create the user with a StoreId so EnableForNewUsers applies?",
+        "Is a user who signs up a company on the storefront challenged for an MFA code at the first password sign-in?",
+        "Does the MFA code sign-in work for a user whose email is not confirmed, and does it confirm the email?"
+      ],
+      "anchors": [
+        "GET /api/mfa/modes/users/{id}",
+        "/sign-up",
+        "/confirm-invitation",
+        "POST /api/members/customers/invite"
+      ],
+      "scope": [
+        "surface=rest",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
