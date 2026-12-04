@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-03T15:52:02.232Z",
-  "count": 2536,
+  "generated": "2026-12-04T06:01:32.424Z",
+  "count": 2537,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -41393,6 +41393,29 @@
         "page=catalog",
         "surface=storefront-ui",
         "viewport=1280x900"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-B79EBB75",
+      "path": "entries/KB-B79EBB75.md",
+      "subject": "VcSelect with server-filter + answered-query shows the previous answer (\"No results found\", \"Select all 0 of 0\") with no Loading row during the 300 ms debounce after the query is replaced",
+      "question": "What does VcSelect server-filter show between typing a new query and the search request (debounce window)?",
+      "questions": [
+        "Does VcSelect server-filter show a Loading row while the search is debounced?",
+        "Why does VcSelect briefly show No results found for a query that has matches?",
+        "VcSelect answered-query stale empty state after paste or keystroke over selection"
+      ],
+      "anchors": [
+        "/iframe.html?id=components-molecules-vcselect--server-filter-select-all",
+        "client-app/ui-kit/components/molecules/select/vc-select.vue"
+      ],
+      "scope": [
+        "component=vcselect",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
