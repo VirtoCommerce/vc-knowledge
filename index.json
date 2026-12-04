@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T08:56:54.188Z",
-  "count": 2548,
+  "generated": "2026-12-04T09:13:23.397Z",
+  "count": 2549,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -19721,6 +19721,28 @@
       "trust": 1,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-53B80C52",
+      "path": "entries/KB-53B80C52.md",
+      "subject": "On /account/impersonate/{userId} an operator already signed in to the storefront is never shown the Security verification form: the page calls the impersonate grant at once; with vc-frontend PR #2741 this includes an operator whose loginOnBehalf is store-scoped",
+      "question": "Does an operator who is already signed in on the storefront see the Security verification form on /account/impersonate/{userId}?",
+      "questions": [
+        "Why did Login on behalf impersonate without asking for the password again?",
+        "When does the storefront skip the Security verification step of Login on behalf?",
+        "Does a store-scoped loginOnBehalf operator signed in on the storefront get impersonated silently from /account/impersonate?"
+      ],
+      "anchors": [
+        "/account/impersonate/{id}",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-53C4B8B8",
