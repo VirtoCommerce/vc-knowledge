@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T13:10:55.869Z",
-  "count": 2568,
+  "generated": "2026-12-04T13:31:46.099Z",
+  "count": 2569,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -1126,6 +1126,28 @@
         "module=xcatalog",
         "subsystem=search-index",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-04F13E55",
+      "path": "entries/KB-04F13E55.md",
+      "subject": "Two platform backups started in the same second get the same vc_backup_<yyyyMMddHHmmss> blob name; the second fails with Azure blob 412 ConditionNotMet and both notifications point at one archive",
+      "question": "What happens when two users start a platform backup (POST /api/platform/export) at the same moment?",
+      "questions": [
+        "Why does a backup finish with 'The condition specified using HTTP conditional header(s) is not met' (412)?",
+        "Can two concurrent platform exports overwrite each other's archive?"
+      ],
+      "anchors": [
+        "POST /api/platform/export",
+        "POST /api/platform/pushnotifications"
+      ],
+      "scope": [
+        "module=virtocommerce.backuprestore",
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",
@@ -11894,7 +11916,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -42039,7 +42061,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
