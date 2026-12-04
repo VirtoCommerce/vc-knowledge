@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T12:50:34.626Z",
-  "count": 2565,
+  "generated": "2026-12-04T12:52:05.012Z",
+  "count": 2566,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -39101,6 +39101,29 @@
         "module=virtocommerce.pushmessages",
         "surface=admin-ui",
         "version=3.1006.0-pr-28"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-AC0A064C",
+      "path": "entries/KB-AC0A064C.md",
+      "subject": "Before the VCST-7165 fix, a requestRegistration answer containing InvalidEmail showed no error at all on /sign-up; the vue-i18n compile error reached App Insights as \"SyntaxError: 10\", not the browser console",
+      "question": "What did /sign-up show, and what was logged, when requestRegistration returned InvalidEmail on a theme with the raw @ in identity_error.InvalidEmail?",
+      "questions": [
+        "Why does sign-up show nothing after a server InvalidEmail error?",
+        "Where does a vue-i18n message compilation error show up in a production storefront build?",
+        "What does SyntaxError: 10 in App Insights from the storefront mean?"
+      ],
+      "anchors": [
+        "/sign-up",
+        "Mutation.requestRegistration"
+      ],
+      "scope": [
+        "actor=guest",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
