@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-04T22:59:49.743Z",
-  "count": 2575,
+  "generated": "2026-12-05T00:23:48.052Z",
+  "count": 2576,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -3540,7 +3540,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -30734,7 +30734,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-872FB6EB",
@@ -33714,6 +33715,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-93079233",
+      "path": "entries/KB-93079233.md",
+      "subject": "The vc-shell blade desktop toolbar keeps a snapshot of the toolbar items and refreshes it only when the item ids change: a plain-string title passed in a recomputed toolbar array goes stale, while disabled stays live; a Ref/ComputedRef title is read live",
+      "question": "Why does a vc-shell blade toolbar button label not update when the toolbar computed changes, while its disabled state does?",
+      "questions": [
+        "Why does the Site Builder designer's Publish theme (N) label not change after a discard or a new template?",
+        "How should a module pass a dynamic toolbar title to VcBlade?"
+      ],
+      "anchors": [
+        "/apps/admin-shell#/content/site-builder-designer/{pageId}",
+        "GET /api/site-builder/theme/status"
+      ],
+      "scope": [
+        "module=sitebuilder",
+        "surface=admin-designer"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
