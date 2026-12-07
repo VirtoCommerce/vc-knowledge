@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-07T13:32:23.637Z",
-  "count": 2576,
+  "generated": "2026-12-07T13:34:22.414Z",
+  "count": 2586,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -4486,6 +4486,25 @@
       "disputed": 0
     },
     {
+      "id": "KB-134C1D1B",
+      "path": "entries/KB-134C1D1B.md",
+      "subject": "AngularJS admin role Add/Delete/Save gate on platform:security:create/delete/update, and the account type select is disabled when the AccountTypes setting read is 403",
+      "question": "Which permissions enable role Add, Delete and Save in the AngularJS admin (PUT/DELETE /api/platform/security/roles), and why is the account type select disabled?",
+      "anchors": [
+        "PUT /api/platform/security/roles",
+        "DELETE /api/platform/security/roles",
+        "GET /api/platform/settings/VirtoCommerce.Platform.Security.AccountTypes"
+      ],
+      "scope": [
+        "area=platform-security",
+        "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-1359749E",
       "path": "entries/KB-1359749E.md",
       "subject": "passkeyRequestOptions is anonymous, derives rpId from the request host, requires user verification and returns no allowCredentials; REST /api/passkeys/request-options is 405 through the storefront origin",
@@ -8868,7 +8887,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -10562,6 +10581,24 @@
       ],
       "scope": [
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-2EFE8C13",
+      "path": "entries/KB-2EFE8C13.md",
+      "subject": "A non-admin security manager can issue an API key for, and reset the password of, a non-admin user whose roles exceed its own; only administrators are protected",
+      "question": "Can a non-admin call POST /api/platform/security/users/apikeys or POST /api/platform/security/users/{id}/resetpassword for a user with more permissions than itself?",
+      "anchors": [
+        "POST /api/platform/security/users/apikeys",
+        "POST /api/platform/security/users/{id}/resetpassword"
+      ],
+      "scope": [
+        "area=platform-security",
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
@@ -12789,6 +12826,24 @@
       "scope": [
         "feature=bopis",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-38907081",
+      "path": "entries/KB-38907081.md",
+      "subject": "Scoped platform:security:update:role refuses a role add/remove outside its RoleScope/AccountTypeScope with a 403 JSON reason on PUT users",
+      "question": "What does PUT /api/platform/security/users answer when a user with scoped platform:security:update:role assigns or removes a role outside its RoleScope or AccountTypeScope?",
+      "anchors": [
+        "PUT /api/platform/security/users",
+        "POST /api/platform/security/users/create"
+      ],
+      "scope": [
+        "area=platform-security",
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
@@ -15265,6 +15320,23 @@
         "surface=storefront-ui",
         "theme=vc-frontend-next",
         "viewport=1023-1920px"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-42154E37",
+      "path": "entries/KB-42154E37.md",
+      "subject": "isAdministrator needs platform:security:update:administrator, but unscoped update:role lets a user grant itself a role holding it and then become administrator",
+      "question": "Can a user with unscoped platform:security:update:role become administrator by giving itself a role with platform:security:update:administrator via PUT /api/platform/security/users?",
+      "anchors": [
+        "PUT /api/platform/security/users"
+      ],
+      "scope": [
+        "area=platform-security",
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
@@ -23117,6 +23189,24 @@
       "disputed": 0
     },
     {
+      "id": "KB-63D56ED2",
+      "path": "entries/KB-63D56ED2.md",
+      "subject": "Role names are case-insensitive: GET roles/{name} and the users/search roles filter match another letter case",
+      "question": "Does GET /api/platform/security/roles/{roleName} or POST /api/platform/security/users/search with roles match a role name in another letter case?",
+      "anchors": [
+        "GET /api/platform/security/roles/{id}",
+        "POST /api/platform/security/users/search"
+      ],
+      "scope": [
+        "area=platform-security",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-6436CF1C",
       "path": "entries/KB-6436CF1C.md",
       "subject": "Page Builder designer preview frame is refused (ERR_BLOCKED_BY_RESPONSE) when the admin designer page sends COEP credentialless and the storefront document sends no COEP",
@@ -26554,6 +26644,25 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-73AB59A8",
+      "path": "entries/KB-73AB59A8.md",
+      "subject": "Platform security user reads return passwordHash and securityStamp empty",
+      "question": "Do GET /api/platform/security/users/{userName}, POST users/search and GET currentuser expose passwordHash or securityStamp?",
+      "anchors": [
+        "GET /api/platform/security/users/{id}",
+        "POST /api/platform/security/users/search",
+        "GET /api/platform/security/currentuser"
+      ],
+      "scope": [
+        "area=platform-security",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -34238,6 +34347,24 @@
       "trust": 1,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-94ECA597",
+      "path": "entries/KB-94ECA597.md",
+      "subject": "PUT roles refuses the reserved role names __administrator, __manager and __customer in any letter case with 400",
+      "question": "Can PUT /api/platform/security/roles create a role named __administrator, __manager or __customer?",
+      "anchors": [
+        "PUT /api/platform/security/roles",
+        "GET /api/platform/security/roles/{id}"
+      ],
+      "scope": [
+        "area=platform-security",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-95270CC3",
@@ -46053,6 +46180,23 @@
       "disputed": 0
     },
     {
+      "id": "KB-CAC5021F",
+      "path": "entries/KB-CAC5021F.md",
+      "subject": "Admin Shell user editor: after a refused save the roles field stays empty until Reset",
+      "question": "In Admin Shell, what does the user's roles field show after PUT /api/platform/security/users is refused?",
+      "anchors": [
+        "PUT /api/platform/security/users"
+      ],
+      "scope": [
+        "component=admin-shell-security",
+        "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-CB05268E",
       "path": "entries/KB-CB05268E.md",
       "subject": "A tracked Sent push (Track new recipients + free-text memberQuery) reaches a member within seconds of the member's creation",
@@ -47567,7 +47711,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -51186,6 +51330,24 @@
       ],
       "scope": [
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-E0562FA2",
+      "path": "entries/KB-E0562FA2.md",
+      "subject": "Changing userType on PUT users needs platform:security:update:accounttype, but POST users/create accepts any userType without it",
+      "question": "Does POST /api/platform/security/users/create or PUT /api/platform/security/users require platform:security:update:accounttype to set userType?",
+      "anchors": [
+        "PUT /api/platform/security/users",
+        "POST /api/platform/security/users/create"
+      ],
+      "scope": [
+        "area=platform-security",
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
@@ -56693,7 +56855,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-F5901D4D",
@@ -57182,6 +57345,25 @@
       "scope": [
         "role=sales-rep",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-F7E16A38",
+      "path": "entries/KB-F7E16A38.md",
+      "subject": "Permission-policy refusals on the security user endpoints are 403 with an empty body; only the in-controller checks return a JSON reason",
+      "question": "What body does PUT /api/platform/security/users return when the caller lacks platform:security:update (Authorize permission policy)?",
+      "anchors": [
+        "PUT /api/platform/security/users",
+        "POST /api/platform/security/users/create",
+        "DELETE /api/platform/security/users/apikeys"
+      ],
+      "scope": [
+        "area=platform-security",
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
