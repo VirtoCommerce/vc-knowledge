@@ -61,5 +61,13 @@ evidence:
     bodyHash: d8ffd94c6831
     who: kutasinaelena
     note: "2026-11-10: same user, same two carts. GetFullCart (no cartId) returned named cart 8eba5be8 (2 lines). ChangeFullCartItemsQuantity (no cartId, lineItemId from 8eba5be8) returned the empty 'default' cart 84eed7e4, with HTTP 200 and errors[] empty. The cart page kept quantity 2 but the subtotal stayed the same, and after a reload the quantity was back to 1. Reproduced twice. Still happens on the OpenTelemetry PR builds."
+  - method: observation
+    deployment: vcptcore_qa1
+    build: 18395f69047b73f5
+    at: 2026-12-07T12:01:56.555Z
+    by: session:8700d066
+    bodyHash: d8ffd94c6831
+    who: kutasinaelena
+    note: "2026-12-07, vcptcore_qa1 (Platform 3.1109.0), org buyer on B2B-store /cart: GetFullCart (no cartId) returned cart 3ac664dc (1 line) while AddOrUpdateCartShipment with identical storeId/userId/currency and no cartId returned another, empty cart be5f1dea (ALL_LINE_ITEMS_UNSELECTED); picked shipping address never shows, Place order stays disabled. Reproduced twice."
 ---
 Query.cart with no cartName returns the most-recently-touched cart, NOT the one named 'default'.
