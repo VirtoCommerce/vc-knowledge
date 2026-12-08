@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T20:01:48.206Z",
-  "count": 2626,
+  "generated": "2026-12-08T20:15:50.504Z",
+  "count": 2627,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -40513,6 +40513,25 @@
       ],
       "scope": [
         "feature=locale-switch",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-AD5200E9",
+      "path": "entries/KB-AD5200E9.md",
+      "subject": "Site Builder designer Preview opens /designer-preview with a signed preview.-prefixed pageId that shows the draft to anyone for 1 hour, only in its own store",
+      "question": "Site Builder designer Preview button new tab preview link — what does it open and who can see the draft?",
+      "anchors": [
+        "POST /api/site-builder/preview-auth/page-link",
+        "/designer-preview",
+        "Query.builderPage"
+      ],
+      "scope": [
+        "surface=admin-designer",
         "surface=storefront-ui"
       ],
       "plane": "experiential",
