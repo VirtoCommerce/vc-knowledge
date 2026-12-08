@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T17:07:08.732Z",
-  "count": 2617,
+  "generated": "2026-12-08T17:10:40.502Z",
+  "count": 2620,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -23247,7 +23247,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -25593,6 +25593,24 @@
       ],
       "scope": [
         "surface=platform-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-6E48AA28",
+      "path": "entries/KB-6E48AA28.md",
+      "subject": "A valid PunchOutSetupRequest for a MAPPED identity returns cXML Status 500 while the store's Punchout.Enabled is false, so no start link can be minted",
+      "question": "Why does POST /api/punchout/cxml return Status 500 for a valid shared secret and a mapped identity?",
+      "anchors": [
+        "POST /api/punchout/cxml"
+      ],
+      "scope": [
+        "module=virtocommerce.punchout",
+        "setting=punchout.enabled=false",
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
@@ -38956,6 +38974,25 @@
       "disputed": 0
     },
     {
+      "id": "KB-A7D71BFA",
+      "path": "entries/KB-A7D71BFA.md",
+      "subject": "On /compare the product header row sticks with its top equal to the app header's bottom (header height published as --vc-app-header-height); at 375 px the end-of-page clamp slides it 9 px under the mobile header",
+      "question": "Does the sticky product header row on /compare sit flush below the pinned app header, at which widths?",
+      "anchors": [
+        "/compare"
+      ],
+      "scope": [
+        "browser=firefox",
+        "design=classic",
+        "session=guest",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-A8067930",
       "path": "entries/KB-A8067930.md",
       "subject": "A vc-shell embedded app renders its own environment badge inside the platform iframe even though the shell knows it is embedded, so the badge appears twice.",
@@ -41933,6 +41970,25 @@
       "scope": [
         "surface=storefront-ui",
         "theme=vc-frontend-next"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-B40B4EFE",
+      "path": "entries/KB-B40B4EFE.md",
+      "subject": "In a punchout session the xAPI narrows me.contact.organizations to the current organization, so me.contact.organizations.totalCount is 1 and the storefront's multi-organization switcher is not rendered",
+      "question": "Why is there no organization switcher for a multi-organization buyer in a punchout session?",
+      "anchors": [
+        "Query.me",
+        "/punchout/{id}"
+      ],
+      "scope": [
+        "module=virtocommerce.punchout",
+        "surface=storefront-ui",
+        "surface=xapi"
       ],
       "plane": "experiential",
       "status": "active",
@@ -45096,7 +45152,7 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 1
     },
     {
       "id": "KB-C27CECBE",
