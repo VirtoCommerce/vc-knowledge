@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T20:55:13.769Z",
-  "count": 2631,
+  "generated": "2026-12-08T21:08:27.733Z",
+  "count": 2632,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -23054,6 +23054,22 @@
       "trust": 1,
       "disputed": 0,
       "resolved": 1
+    },
+    {
+      "id": "KB-618170F8",
+      "path": "entries/KB-618170F8.md",
+      "subject": "Site Builder page-settings move: rollback outcome per page",
+      "question": "POST /api/site-builder/page-settings-migration/rollback: what happens to a page edited, published, deleted or archived after the move?",
+      "anchors": [
+        "/api/site-builder/page-settings-migration/rollback"
+      ],
+      "scope": [
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-61CABA8C",
