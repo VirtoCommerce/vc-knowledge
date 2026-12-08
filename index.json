@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T17:41:11.653Z",
-  "count": 2622,
+  "generated": "2026-12-08T17:50:06.132Z",
+  "count": 2623,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -8272,6 +8272,27 @@
       ],
       "scope": [
         "surface=platform-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-23749BA1",
+      "path": "entries/KB-23749BA1.md",
+      "subject": "Storefront account-menu Logout clicked on the public home page / signs out and stays on / (home), not /sign-in",
+      "question": "Where does the storefront send the user after clicking Logout in the account menu while on the home page?",
+      "questions": [
+        "Does Logout from the storefront home page redirect to /sign-in?",
+        "What URL does sign-out-button land on when clicked from a public page?"
+      ],
+      "anchors": [
+        "/sign-in"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "viewport=desktop"
       ],
       "plane": "experiential",
       "status": "active",
@@ -49239,7 +49260,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
