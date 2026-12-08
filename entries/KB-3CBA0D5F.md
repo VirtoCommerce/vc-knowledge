@@ -165,5 +165,16 @@ evidence:
     bodyHash: 9e8fee29dd1b
     who: kutasinaelena
     note: "2026-11-26 storefront: refresh token minted before POST /api/customer/organization-memberships/{id}/lock -> refresh_token switch to the locked org answered 400 invalid_grant ID2018 'no longer valid', code-less."
+  - method: observation
+    deployment: vcst_qa
+    build: 6e3632c0a532ab7c
+    conditions: platform=3.1109.0; module:VirtoCommerce.Customer=3.1037.0; theme=2.64.0-pr-2701-be3f-be3fba7d; store=B2B-store; setting:Authorization:EnablePersistentStorageTokenValidation=true
+    at: 2026-12-08T19:51:16.348Z
+    by: session:ef677d4e
+    bodyHash: 9e8fee29dd1b
+    who: Lenajava1
+    contradicts: true
+    contested: platform 3.1109.0 vs 3.1090.0; virtocommerce.customer 3.1037.0 vs 3.1031.0; virtocommerce.otp 3.1003.0 vs 3.1001.0
+    note: "Disputes only the 'unlock' in the 2026-10-28 note ('a refresh token minted BEFORE any membership write (lock/unlock/removal) is revoked'). An unlock does not end the buyer's sessions. REG-2026-12-08-1911 B2C-ORG-048 (storefront): buyer in two orgs signed in AFTER one membership was locked, so its tokens predate the unlock; the membership was then unlocked out of band (POST /api/customer/organization-memberships/{id}/unlock), wait 65 s, fresh page load in the SAME session: no redirect to Sign In, no re-login, every /graphql 200, no 401/403; GetOrganizations returns isLockedForCurrentUser=false for both orgs and the header Organizations listbox has no disabled option. Source agrees: vc-module-customer RevokeTokenOrganizationMembershipChangedEventHandler calls TerminateAllUserSessions only for a membership Deleted, Modified to IsCurrentlyLocked, or Modified into a blocking status; an unlock (IsLocked true->false, status unchanged) matches none. The lock and removal legs of the entry, and its otp_email/password fallback claim, are not disputed. The 10-28 observation likely saw the revocation caused by the preceding lock."
 ---
 On vcptcore_qa1 running VirtoCommerce.Customer 3.1030.0-pr-321-c54f (PR build of vc-module-customer#321), a disposable buyer with memberships in org A and org B signed in with organization_id=A on every call. For the otp_email grant (fresh code per scenario from POST /api/otp/request) and the password grant, results were identical. Both active: 200 with claim A. Removed from A: 200 with claim B. Locked in A: 200 with claim B. Membership Invited, Rejected or Deleted in A: 200 with claim B. Locked in both: 200 with no organization_id claim. Rejected in both: 400 invalid_grant, code user_is_rejected_in_organization. grant_type=refresh_token with organization_id=A while locked in A: 400 invalid_grant, code user_is_locked_in_organization, so an explicit switch still gets no fallback. Before the fix (3.1029.0) the removed-from-A otp_email case returned 400 invalid_grant; see KB-ED213173.
