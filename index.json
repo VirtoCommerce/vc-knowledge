@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T21:54:48.844Z",
-  "count": 2634,
+  "generated": "2026-12-08T21:56:20.937Z",
+  "count": 2635,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -23528,6 +23528,30 @@
       "scope": [
         "module=virtocommerce.ucp 3.1011.0-pr-13",
         "surface=ucp"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-635F3DD6",
+      "path": "entries/KB-635F3DD6.md",
+      "subject": "MCP edit_page_draft on a Site Builder page stored as a file builds a new section or block with one text: the file's language, else the store's default language",
+      "question": "When edit_page_draft adds a section or block to a page stored as a file, does a schema default that is a text per language stay an object or become one text?",
+      "questions": [
+        "Does edit_page_draft on pages/x.de-DE.page store a per-language default as one de-DE text?",
+        "What language does a new section get on a no-language file page via MCP?",
+        "Can a one-text field of a file page take language equal to the file's language in edit_page_draft?"
+      ],
+      "anchors": [
+        "POST /admin/mcp",
+        "GET /api/site-builder/git/publish-status"
+      ],
+      "scope": [
+        "module=virtocommerce.sitebuilder",
+        "surface=rest",
+        "tool=edit_page_draft"
       ],
       "plane": "experiential",
       "status": "active",
