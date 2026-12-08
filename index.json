@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T18:45:12.142Z",
-  "count": 2624,
+  "generated": "2026-12-08T18:56:12.249Z",
+  "count": 2625,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -8293,6 +8293,28 @@
       "scope": [
         "surface=storefront-ui",
         "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-237E43CF",
+      "path": "entries/KB-237E43CF.md",
+      "subject": "A category slug whose first two letters equal a locale code (/destinations vs de) keeps every character when the buyer switches to Deutsch or loads the unprefixed URL with Deutsch active",
+      "question": "Does the storefront eat the leading characters of a category slug that starts with a locale code (e.g. /destinations with de) when switching language or navigating directly?",
+      "questions": [
+        "Locale-slug collision: does /de/destinations become /de/stinations?",
+        "Language switcher on /en-GB/destinations to Deutsch: what URL results?",
+        "With Deutsch active, where does a direct load of /destinations land?"
+      ],
+      "anchors": [
+        "/de/destinations",
+        "/destinations"
+      ],
+      "scope": [
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -28854,7 +28876,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 11,
+      "trust": 12,
       "disputed": 0
     },
     {
@@ -38511,7 +38533,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -57078,7 +57100,7 @@
       "status": "active",
       "trust": 1,
       "disputed": 0,
-      "contested": 1
+      "contested": 2
     },
     {
       "id": "KB-F30520A6",
