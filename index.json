@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T21:34:14.368Z",
-  "count": 2633,
+  "generated": "2026-12-08T21:34:55.607Z",
+  "count": 2634,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -50258,6 +50258,22 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D8E4B461",
+      "path": "entries/KB-D8E4B461.md",
+      "subject": "Site Builder page-settings move: the status call with the store id in another letter case reports the storefront as not ready",
+      "question": "Why does GET /api/site-builder/page-settings-migration say storefrontReady false and both sections missing for a store whose storefront has them?",
+      "anchors": [
+        "/api/site-builder/page-settings-migration"
+      ],
+      "scope": [
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
