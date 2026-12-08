@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T16:20:14.748Z",
-  "count": 2604,
+  "generated": "2026-12-08T16:22:17.317Z",
+  "count": 2605,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -9366,7 +9366,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 9,
+      "trust": 10,
       "disputed": 0,
       "resolved": 2
     },
@@ -39466,6 +39466,31 @@
       "trust": 1,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-AB073A34",
+      "path": "entries/KB-AB073A34.md",
+      "subject": "The storefront currency is kept per browser across an organization switch, while carts are per organization and per currency: switching org keeps the picked currency and opens the new org's own cart in it, with nothing from the other org's cart",
+      "question": "After a multi-org buyer picks EUR in one organization and switches to another, which currency and which cart does the storefront use?",
+      "questions": [
+        "Does the currency picked in one organization carry over to another organization after an org switch?",
+        "Are storefront carts per organization and per currency?",
+        "Do cart lines leak between organizations when the buyer switches organization?"
+      ],
+      "anchors": [
+        "Query.cart",
+        "Mutation.changeCartCurrency",
+        "/cart"
+      ],
+      "scope": [
+        "actor=multi-org-buyer",
+        "store=b2b-store",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-AB2A1125",
