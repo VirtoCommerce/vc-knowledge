@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T19:51:23.637Z",
-  "count": 2625,
+  "generated": "2026-12-08T19:56:23.882Z",
+  "count": 2626,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -29716,6 +29716,25 @@
       ],
       "scope": [
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-7F15A6A1",
+      "path": "entries/KB-7F15A6A1.md",
+      "subject": "Anonymous Query.pageDocuments returns only published Site Builder pages but includes organization-restricted ones",
+      "question": "Query.pages / Query.pageDocuments keyword search: does an anonymous caller get Site Builder unpublished or restricted pages?",
+      "anchors": [
+        "Query.pageDocuments",
+        "Query.pageDocument"
+      ],
+      "scope": [
+        "caller=anonymous",
+        "page-source=site-builder",
+        "surface=xapi-graphql"
       ],
       "plane": "experiential",
       "status": "active",
