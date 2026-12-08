@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T15:12:10.994Z",
-  "count": 2590,
+  "generated": "2026-12-08T15:12:23.448Z",
+  "count": 2595,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -24875,6 +24875,24 @@
       "disputed": 0
     },
     {
+      "id": "KB-6B51CF3B",
+      "path": "entries/KB-6B51CF3B.md",
+      "subject": "The product-subscription storefront plugin still renders the period as a VcSelect dropdown in its compact layout (variation rows on the product page); the card picker is used in the full layout and in the purchase-options dialog",
+      "question": "Where does the product-subscription storefront plugin use the card picker for the delivery interval, and where a select?",
+      "anchors": [
+        "/product/{id}",
+        "Mutation.setCartItemSubscription"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-6B6030B5",
       "path": "entries/KB-6B6030B5.md",
       "subject": "vcst_qa serves the scoped sales-rep GraphQL endpoint from at least two backend instances with independent in-memory caches, and cookie-less requests spread across them",
@@ -26467,6 +26485,26 @@
       ],
       "scope": [
         "surface=rest-api",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-73265C19",
+      "path": "entries/KB-73265C19.md",
+      "subject": "Anonymous xAPI: subscription and saved-card operations answer Unauthorized inside HTTP 200 errors[]; subscriptionTerms, subscriptionOffers and Product.subscriptionOffer are public",
+      "question": "Which product-subscription GraphQL operations can an anonymous caller use?",
+      "anchors": [
+        "Mutation.setCartItemSubscription",
+        "Query.productSubscriptions",
+        "Query.subscriptionOffers",
+        "Query.savedPaymentMethods"
+      ],
+      "scope": [
+        "role=anonymous",
         "surface=xapi"
       ],
       "plane": "experiential",
@@ -30391,6 +30429,23 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-845B00E4",
+      "path": "entries/KB-845B00E4.md",
+      "subject": "Query.subscriptionOffers fails with INVALID_OPERATION when currencyCode is omitted, although the argument is nullable; cultureName may be omitted",
+      "question": "Why does subscriptionOffers return \"Error trying to resolve field 'subscriptionOffers'\" INVALID_OPERATION?",
+      "anchors": [
+        "Query.subscriptionOffers"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -44120,6 +44175,27 @@
       "disputed": 0
     },
     {
+      "id": "KB-BFF58217",
+      "path": "entries/KB-BFF58217.md",
+      "subject": "On the product page, the 'Get it every' frequency cards show hover as a 2px neutral frame, checked as a 2px accent frame, and never mark a checked card unavailable",
+      "question": "How does the storefront product page 'Get it every' subscription frequency card picker show hover, checked and unavailable states?",
+      "questions": [
+        "What does hovering a subscription period card look like on the product page?",
+        "Can a checked subscription frequency card show the dashed unavailable outline?",
+        "Which frame marks the selected Subscribe & Save period card?"
+      ],
+      "anchors": [
+        "/product/{id}"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-BFF94794",
       "path": "entries/KB-BFF94794.md",
       "subject": "Storybook rejects a VcStatWidget color/deltaColor value outside the 8-option list and keeps the story default",
@@ -55101,6 +55177,25 @@
       "scope": [
         "store=b2b-store",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-EE8D6965",
+      "path": "entries/KB-EE8D6965.md",
+      "subject": "api/product-subscription REST: anonymous gets 401 on all 26 endpoints, a shopper with no subscription permission gets 403 on plans, scheduler/run and import/legacy",
+      "question": "What status does api/product-subscription return to an anonymous caller and to a customer without product-subscription permissions?",
+      "anchors": [
+        "POST /api/product-subscription/plans/search",
+        "POST /api/product-subscription/scheduler/run",
+        "POST /api/product-subscription/import/legacy"
+      ],
+      "scope": [
+        "role=customer-without-permission",
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
