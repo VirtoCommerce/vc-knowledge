@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T15:23:38.310Z",
-  "count": 2597,
+  "generated": "2026-12-08T15:51:46.058Z",
+  "count": 2598,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -41883,6 +41883,30 @@
       ],
       "scope": [
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-B54DE5FD",
+      "path": "entries/KB-B54DE5FD.md",
+      "subject": "Admin Shell user blade narrows to the scope of platform:security:update:role: only allowed roles offered, account type read-only, no Administrator switch, and an out-of-scope user opens read-only with a reason banner",
+      "question": "What does Admin Shell show a user with scoped platform:security:update:role on the user details blade?",
+      "questions": [
+        "Which roles can a scoped role manager pick in the Admin Shell user card?",
+        "Why is a user card read-only in Admin Shell for a support user?",
+        "Can a non-admin see the Administrator switch on another user in Admin Shell?",
+        "What does classic admin show a scoped role manager in Select roles to assign?"
+      ],
+      "anchors": [
+        "/apps/admin-shell#/security/user",
+        "/apps/admin-shell#/security/role"
+      ],
+      "scope": [
+        "area=platform-security",
+        "surface=admin-ui"
       ],
       "plane": "experiential",
       "status": "active",
