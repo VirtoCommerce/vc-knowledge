@@ -47,5 +47,16 @@ evidence:
     contradicts: true
     contested: browser chromium-155.0.8059.12 vs chrome
     note: On Chromium 155 (Playwright lane, guest, 1440x900, home page) with vc-color-mode=system, emulating prefers-color-scheme dark added html.dark and emulating light afterwards removed it without a reload, 3/3 attempts (System picked by click twice, System restored from storage after a reload once). Together with the earlier Firefox non-repro, the stuck html.dark has not reproduced on the same build; the original Chrome observation may depend on a condition not captured.
+  - method: observation
+    deployment: vcst_qa
+    build: 6e3632c0a532ab7c
+    conditions: browser=playwright-chrome; role=guest; viewport=1440x900; store=B2B-store
+    at: 2026-12-08T17:59:26.643Z
+    by: session:ef677d4e
+    bodyHash: 775b7feda124
+    who: Lenajava1
+    contradicts: true
+    contested: browser playwright-chrome vs chrome
+    note: "Regression run, playwright-chrome lane, guest, 1440x900, home page, after clearing local/session storage: Dark pick set html.dark + vc-color-mode=dark and survived a reload; Light pick removed html.dark + vc-color-mode=light and survived a reload; System picked by click (no reload), emulating prefers-color-scheme dark added html.dark and emulating light afterwards removed it within 1 s, no reload. The stuck html.dark did not reproduce (1/1 on this lane), the third non-repro on this build."
 ---
 Guest, Chrome at 1440x900 on the home page (GetPageContext permalink /), vc-color-mode=system. Emulating prefers-color-scheme dark adds the 'dark' class to html; emulating light afterwards leaves the 'dark' class in place until the page is reloaded (reproduced twice). Dark and Light picks persist across a reload (vc-color-mode dark/light, html.dark follows). No doc statement was checked, so this is recorded as a suspected defect, not asserted as expected behaviour.
