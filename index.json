@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T16:29:42.495Z",
-  "count": 2613,
+  "generated": "2026-12-08T16:48:11.256Z",
+  "count": 2614,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -29533,6 +29533,25 @@
       "disputed": 0
     },
     {
+      "id": "KB-7F0A2B05",
+      "path": "entries/KB-7F0A2B05.md",
+      "subject": "On PR 2701 the Preferences panel currency and language rows keep text contrast at 4.74:1 or better in classic light and 7.59:1 or better in classic dark; the 3.92:1 figure from the review thread does not occur because hover and current rows use currentColor",
+      "question": "Is the text in the desktop Preferences panel readable (WCAG 1.4.3) in classic light and dark, and does the 3.92:1 contrast reported in the PR review hold?",
+      "anchors": [
+        "Query.pageContext"
+      ],
+      "scope": [
+        "design=classic",
+        "frontend=2.64.0-pr-2701",
+        "surface=storefront-ui",
+        "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-7F0B12BF",
       "path": "entries/KB-7F0B12BF.md",
       "subject": "POST /api/payment/search pages saved methods first, then the unsaved ones, with one totalCount (saved + unsaved) on every page; each code appears once across pages",
@@ -36178,7 +36197,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
