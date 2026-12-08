@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T21:08:27.733Z",
-  "count": 2632,
+  "generated": "2026-12-08T21:34:14.368Z",
+  "count": 2633,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -19993,6 +19993,27 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-52DE79A1",
+      "path": "entries/KB-52DE79A1.md",
+      "subject": "Site Builder page-settings move: the real run reports exactly what its dry run reported, and rollback restores every page byte for byte",
+      "question": "Does the Site Builder page-settings move (header / hideBreadcrumbs to page-heading and breadcrumbs sections) do what its dry run reports, and does rollback restore pages exactly?",
+      "questions": [
+        "Is the page settings migration rollback exact?"
+      ],
+      "anchors": [
+        "/api/site-builder/page-settings-migration",
+        "/api/site-builder/page-settings-migration/rollback",
+        "/api/site-builder/page-settings-migration/documents"
+      ],
+      "scope": [
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
