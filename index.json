@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T23:43:21.823Z",
-  "count": 2638,
+  "generated": "2026-12-08T23:44:01.320Z",
+  "count": 2639,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -16354,7 +16354,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -51424,6 +51424,31 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-DC989341",
+      "path": "entries/KB-DC989341.md",
+      "subject": "A Site Builder preview code is issued only to a back-office editor with builder:preview-as for a customer the store lists, and exchanged at the storefront's own /connect/token it yields a one-time, non-renewable token the storefront /graphql accepts as that customer",
+      "question": "Who can get a Site Builder 'Preview as' code, and what token does exchanging it at the storefront give?",
+      "questions": [
+        "Can a signed-in storefront customer get a preview-as code for another customer?",
+        "Does the site_builder_preview grant return a refresh token?",
+        "Does Preview as update the customer's last login date?",
+        "Why does POST /api/site-builder/preview-auth/code return 403?"
+      ],
+      "anchors": [
+        "POST /api/site-builder/preview-auth/code",
+        "POST /connect/token",
+        "Query.me"
+      ],
+      "scope": [
+        "module=sitebuilder",
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
