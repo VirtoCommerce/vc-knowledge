@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T16:48:11.256Z",
-  "count": 2614,
+  "generated": "2026-12-08T17:02:33.144Z",
+  "count": 2615,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -22009,6 +22009,25 @@
       "contested": 1
     },
     {
+      "id": "KB-5CE87528",
+      "path": "entries/KB-5CE87528.md",
+      "subject": "On vc-frontend PR 2701 the header no longer shows the organization name or user name as text: the account-button is an initials avatar, and the names appear only inside the lazily rendered account menu panel",
+      "question": "Where does the storefront header show the organization name and user name after the account menu moved to the bottom header avatar (VCST-6236 / VCST-6239)?",
+      "anchors": [
+        "/account/dashboard",
+        "/sign-in"
+      ],
+      "scope": [
+        "frontend=2.64.0-pr-2701",
+        "surface=storefront-ui",
+        "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-5CEB51A1",
       "path": "entries/KB-5CEB51A1.md",
       "subject": "Share dialog: Undo after Clear all restores recipients but Share stays disabled when nothing changed",
@@ -36119,7 +36138,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
