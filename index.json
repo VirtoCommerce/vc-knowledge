@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T13:57:53.526Z",
-  "count": 2589,
+  "generated": "2026-12-08T15:12:10.994Z",
+  "count": 2590,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -24945,6 +24945,30 @@
       ],
       "scope": [
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-6BFAC27C",
+      "path": "entries/KB-6BFAC27C.md",
+      "subject": "A stand on platform 3.1109.0 reports environmentName Production; with the MFA module uninstalled the administrator's Admin Shell password sign-in completes with no code step",
+      "question": "Why can the administrator not sign in to the Backoffice after the platform upgrade to 3.1108+/3.1109, and does it work without the MFA module?",
+      "questions": [
+        "Does the Backoffice ask the admin for an emailed code on a Production-mode stand",
+        "How does the admin sign in when MFA blocks the Backoffice",
+        "Which environment name does GET /api/platform/diagnostics/systeminfo report on vcptcore"
+      ],
+      "anchors": [
+        "/apps/admin-shell#/login",
+        "POST /api/platform/security/login",
+        "GET /api/platform/diagnostics/systeminfo"
+      ],
+      "scope": [
+        "feature=mfa",
+        "surface=admin-ui"
       ],
       "plane": "experiential",
       "status": "active",
