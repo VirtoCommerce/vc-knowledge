@@ -35,5 +35,16 @@ evidence:
     bodyHash: 38aa42e77194
     defect: VCST-7046
     who: ivan-kalachikov
+  - method: observation
+    deployment: vcst_dev
+    build: bcb38ac5130b961d
+    conditions: module:VirtoCommerce.SiteBuilder=3.1004.0-pr-29-b8c8; languages=en-US,de-DE; store=disposable AGENT-TEST store with schema catalog
+    at: 2026-12-08T21:54:48.760Z
+    by: session:a4b67487
+    bodyHash: 38aa42e77194
+    who: ivan-kalachikov
+    contradicts: true
+    contested: module:VirtoCommerce.SiteBuilder 3.1004.0-pr-29-b8c8 vs 3.1003.0-pr-5-01b3; virtocommerce.pages 3.1013.0 vs 3.1012.0
+    note: "Defect fixed on a later build: get_publish_readiness with multilanguage_page_id for a two-language page (de-DE + en-US) that places one missing custom section type returned one section-type-missing finding per language version, each title prefixed with its language (\"en-US: Page ... places custom section types the theme does not hold ...\", \"de-DE: ...\"); the permalink-shared finding of the de-DE version was prefixed \"de-DE: \" once, without a second \"in de-DE\" in the sentence."
 ---
 On SiteBuilder 3.1003.0-pr-5-01b3, get_publish_readiness with multilanguage_page_id for a two-language page (en-US, de-DE) placing one missing and one draft-only custom section type returns one section-type-missing and one section-type-unpublished finding per language version. The titles are identical; only object_id tells them apart. On the same build the publish_page dry run with all_languages and create_page prefix each warning with its language ("en-US: …", "de-DE: …"). In source, the multilanguage readiness branch (CheckLanguageVersionAsync) adds no prefix. Two separate lanes saw it.
