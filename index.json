@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T22:00:55.960Z",
-  "count": 2636,
+  "generated": "2026-12-08T22:07:28.055Z",
+  "count": 2638,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -31500,7 +31500,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0,
       "contested": 1
     },
@@ -40125,6 +40125,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-ABFBA7B2",
+      "path": "entries/KB-ABFBA7B2.md",
+      "subject": "Site Builder designer Version history: the unsaved-changes banner's Discard asks to confirm and drops only the unsaved edits, keeping the saved draft; footer and toolbar Discard open the Discard changes dialog",
+      "question": "What does Discard in the Site Builder Version history unsaved-changes banner do to the page's saved draft?",
+      "questions": [
+        "Does the Version history banner Discard open Discard all?",
+        "Which Discard in the designer keeps the saved draft?",
+        "What do the Version history footer and toolbar Discard buttons open while there are unsaved edits?"
+      ],
+      "anchors": [
+        "/apps/admin-shell#/content/site-builder-designer/{pageId}",
+        "GET /api/site-builder-pages/grouped/{id}/content"
+      ],
+      "scope": [
+        "module=site-builder",
+        "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-AC05FCD4",
       "path": "entries/KB-AC05FCD4.md",
       "subject": "The Push Messages audience-builder mode shown when a saved message is reopened is derived from the stored recipients query, not persisted alongside it.",
@@ -48243,6 +48266,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-CFB5B3A4",
+      "path": "entries/KB-CFB5B3A4.md",
+      "subject": "In the Admin Shell with a right-to-left language (Hebrew), a VcButton's hit area is shifted right by half its width, so clicking Cancel in the Site Builder Discard changes dialog triggers the Discard button",
+      "question": "Does clicking Cancel in the Site Builder Discard changes dialog work when the admin UI is in Hebrew?",
+      "questions": [
+        "Why does a click on a button in the Hebrew admin shell hit the neighbouring button?",
+        "Is the vc-button hit area correct in RTL?"
+      ],
+      "anchors": [
+        "/apps/admin-shell#/content/site-builder-designer/{pageId}"
+      ],
+      "scope": [
+        "locale=he",
+        "module=admin-shell",
+        "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
