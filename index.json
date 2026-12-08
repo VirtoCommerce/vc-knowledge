@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T17:10:40.502Z",
-  "count": 2620,
+  "generated": "2026-12-08T17:14:50.999Z",
+  "count": 2621,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -22729,6 +22729,30 @@
         "feature=catalog-personalization",
         "surface=xapi",
         "user=multi-org b2b member"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-603373F7",
+      "path": "entries/KB-603373F7.md",
+      "subject": "The ProductSubscription storefront plugin registers its account-menu Purchasing row with icon \"refresh\", which has no outline asset or alias in vc-frontend, so VcIcon falls back to the legacy solid 20x20 glyph while sibling rows render Lucide outline",
+      "question": "Why does the Subscriptions row icon in the account menu look bolder (filled) than the other menu icons?",
+      "questions": [
+        "Which icon does the product-subscriptions plugin use for its account menu item?",
+        "Does the icon name refresh resolve to an outline or a solid glyph in vc-frontend?",
+        "Which account menu icons fall back to the solid icon set?"
+      ],
+      "anchors": [
+        "/account/dashboard",
+        "/account/subscriptions"
+      ],
+      "scope": [
+        "frontend=2.64.0-pr-2701",
+        "plugin=product-subscription@1.23.6",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
