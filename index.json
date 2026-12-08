@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T16:10:16.799Z",
-  "count": 2603,
+  "generated": "2026-12-08T16:20:14.748Z",
+  "count": 2604,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -53612,6 +53612,29 @@
       "trust": 4,
       "disputed": 0,
       "resolved": 1
+    },
+    {
+      "id": "KB-E92941F4",
+      "path": "entries/KB-E92941F4.md",
+      "subject": "On the vc-frontend preferences-menu build (unmerged PR 2701) the desktop Preferences panel drops the Currency group and the pill drops the currency on every /loyalty-catalog route, and both come back as soon as the buyer leaves it",
+      "question": "Does the desktop preferences menu hide the currency group on the loyalty catalog route?",
+      "questions": [
+        "What does the preferences pill read on /loyalty-catalog?",
+        "Is the currency selector available on the loyalty catalog page of the storefront?",
+        "Does the currency group come back after navigating from /loyalty-catalog to /catalog?"
+      ],
+      "anchors": [
+        "/loyalty-catalog"
+      ],
+      "scope": [
+        "frontend=2.64.0-pr-2701",
+        "surface=storefront-ui",
+        "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-E9471929",
