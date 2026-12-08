@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T12:48:01.237Z",
-  "count": 2588,
+  "generated": "2026-12-08T13:57:53.526Z",
+  "count": 2589,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -13776,6 +13776,24 @@
       ],
       "scope": [
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-3CE92072",
+      "path": "entries/KB-3CE92072.md",
+      "subject": "Query.products reports an inventory-untracked product as isInStock true with availableQuantity 0, while REST inventory has no stock for it",
+      "question": "What does xAPI Query.products availabilityData return for a product with trackInventory false and no inventory record?",
+      "anchors": [
+        "Query.products",
+        "POST /api/inventory/search",
+        "POST /api/catalog/products/plenty"
+      ],
+      "scope": [
+        "surface=xapi"
       ],
       "plane": "experiential",
       "status": "active",
