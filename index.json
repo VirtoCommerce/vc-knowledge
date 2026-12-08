@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T20:54:40.769Z",
-  "count": 2630,
+  "generated": "2026-12-08T20:55:13.769Z",
+  "count": 2631,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -41203,6 +41203,22 @@
         "module=salesrep",
         "role=sales-rep",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-B047DABC",
+      "path": "entries/KB-B047DABC.md",
+      "subject": "builderPage on file pages: which ids are read",
+      "question": "Which file page ids does Query.builderPage read on a store whose VirtoPages.Enable is unset?",
+      "anchors": [
+        "Query.builderPage"
+      ],
+      "scope": [
+        "surface=graphql"
       ],
       "plane": "experiential",
       "status": "active",
