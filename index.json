@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-07T13:34:22.414Z",
-  "count": 2586,
+  "generated": "2026-12-08T08:08:47.729Z",
+  "count": 2588,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -10721,6 +10721,27 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-2FDB315A",
+      "path": "entries/KB-2FDB315A.md",
+      "subject": "A user with only platform:security:roles:create/update can add platform:security:update and update:administrator to its own role via PUT roles, then make itself administrator",
+      "question": "Does PUT /api/platform/security/roles check which permissions a role editor adds to a role?",
+      "questions": [
+        "Can a role editor escalate to administrator by editing its own role's permissions?",
+        "Can platform:security:roles:update grant update:administrator to any role?"
+      ],
+      "anchors": [
+        "PUT /api/platform/security/roles",
+        "PUT /api/platform/security/users"
+      ],
+      "scope": [
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -45123,6 +45144,26 @@
       "scope": [
         "surface=storefront-ui",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-C4D05F06",
+      "path": "entries/KB-C4D05F06.md",
+      "subject": "AngularJS admin user blade: picking another Account type changes nothing — Save stays disabled and the PUT carries the old userType",
+      "question": "Does changing Account type on the AngularJS admin user blade reach PUT /api/platform/security/users?",
+      "questions": [
+        "Why is Save disabled after changing account type in the AngularJS admin?",
+        "Account type not saved in the AngularJS security user blade"
+      ],
+      "anchors": [
+        "PUT /api/platform/security/users"
+      ],
+      "scope": [
+        "surface=admin-ui"
       ],
       "plane": "experiential",
       "status": "active",
