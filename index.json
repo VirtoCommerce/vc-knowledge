@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T16:04:50.800Z",
-  "count": 2599,
+  "generated": "2026-12-08T16:10:16.799Z",
+  "count": 2603,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -6569,6 +6569,24 @@
         "feature=sales-rep-hub-plugin",
         "layer=cdn",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-1BFFC7EB",
+      "path": "entries/KB-1BFFC7EB.md",
+      "subject": "In vc-frontend dev the spacing additions (4.5, 17, 18, 19), screens and the shape and type scales live in client-app/ui-kit/tailwind-preset.ts; the root tailwind.config.ts only lists the preset and extends maxHeight",
+      "question": "Where does vc-frontend define its Tailwind spacing scale additions, breakpoints and design-token scales now?",
+      "anchors": [
+        "/client-app/ui-kit/tailwind-preset.ts",
+        "/client-app/ui-kit/presets/index.ts"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend"
       ],
       "plane": "experiential",
       "status": "active",
@@ -14080,6 +14098,22 @@
       "trust": 2,
       "disputed": 1,
       "contested": 2
+    },
+    {
+      "id": "KB-3D9443F6",
+      "path": "entries/KB-3D9443F6.md",
+      "subject": "The Admin Shell Account popover holds License, Language, Appearance (Match the system / Light / Dark) and Theme rows, Help / Open classic admin / Profile / Sign out, and a Build line; the Language list offers Arabic and Hebrew but not Persian or Urdu",
+      "question": "What does the Admin Shell Account popover contain, and which right-to-left languages can be picked?",
+      "anchors": [
+        "/apps/admin-shell"
+      ],
+      "scope": [
+        "surface=admin-shell"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-3DCCDC7A",
@@ -27436,6 +27470,24 @@
       "disputed": 0
     },
     {
+      "id": "KB-773552A0",
+      "path": "entries/KB-773552A0.md",
+      "subject": "On theme 2.64.0-pr-2701 the signed-in mobile header notifications button is named 'Alerts' and measures 24x24 at 375 px",
+      "question": "What is the accessible name and size of the storefront mobile header notifications button on the VCST-6235 build?",
+      "anchors": [
+        "/account/notifications"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=2.64.0-pr-2701",
+        "viewport=mobile"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-774F1094",
       "path": "entries/KB-774F1094.md",
       "subject": "From VirtoCommerce.OTP 3.1003.0 OtpSignIn.Enabled is a global-only setting (default true); per-store OTP is the OTP row of the store authentication schemes",
@@ -35972,6 +36024,23 @@
       "disputed": 0
     },
     {
+      "id": "KB-9B9E38B4",
+      "path": "entries/KB-9B9E38B4.md",
+      "subject": "The vc-frontend Storybook offers Design (Classic, Soft), Theme preset (8 stock presets) and color mode (Light, Dark) toolbars; its index lists about 920 entries under Components (Atoms, Molecules, Organisms, Templates) and Shared",
+      "question": "Which global toolbars and how many stories does the deployed vc-frontend Storybook have?",
+      "anchors": [
+        "/index.json"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "tool=storybook"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-9B9FAF0F",
       "path": "entries/KB-9B9FAF0F.md",
       "subject": "submitting a return raises one registered-return email notification and one push message whose topic is the return number",
@@ -44456,7 +44525,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
