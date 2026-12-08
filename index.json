@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T21:56:20.937Z",
-  "count": 2635,
+  "generated": "2026-12-08T22:00:55.960Z",
+  "count": 2636,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -17114,6 +17114,28 @@
       "scope": [
         "surface=admin-api",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-4915EB9B",
+      "path": "entries/KB-4915EB9B.md",
+      "subject": "Site Builder designer New template dialog: an all-non-Latin name disables Create with a reason; the key keeps only Latin letters/digits and is cut at a word boundary within 64 characters",
+      "question": "What does the Site Builder designer's New template dialog do with a non-Latin or a very long template name?",
+      "questions": [
+        "How is a Site Builder template file key derived from its typed name?",
+        "Can a Site Builder template be named in Cyrillic?",
+        "Why is Create disabled in the Site Builder New template dialog?"
+      ],
+      "anchors": [
+        "/apps/site-builder-shell#/site-builder-designer",
+        "POST /api/site-builder/designer/save"
+      ],
+      "scope": [
+        "surface=admin-ui"
       ],
       "plane": "experiential",
       "status": "active",
