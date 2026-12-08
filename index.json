@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T17:14:50.999Z",
-  "count": 2621,
+  "generated": "2026-12-08T17:41:11.653Z",
+  "count": 2622,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -51140,6 +51140,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-DCA38A6F",
+      "path": "entries/KB-DCA38A6F.md",
+      "subject": "On the VCST-6235 build, Appearance 'System' applies html.dark when the OS scheme is dark but html.dark stays after the OS scheme switches back to light without a reload",
+      "question": "Does the Preferences menu Appearance 'System' mode follow a live OS colour-scheme change on the storefront?",
+      "questions": [
+        "Why does the storefront stay dark after the OS switches to light with System selected?",
+        "Does html.dark follow prefers-color-scheme changes live?"
+      ],
+      "anchors": [
+        "Query.pageContext"
+      ],
+      "scope": [
+        "frontend=2.64.0-pr-2701",
+        "surface=storefront-ui",
+        "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {

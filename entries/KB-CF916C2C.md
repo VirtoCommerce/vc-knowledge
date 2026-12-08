@@ -46,5 +46,14 @@ evidence:
     bodyHash: 4688e37c2b74
     who: Lenajava1
     note: "2026-12-08 via the new Preferences pill (unmerged PR build), signed in: USD cart with QA-MULTICUR-001 + 7PLSH835 -> EUR re-priced every line in place (QA-MULTICUR-001 $24.99 -> EUR22.49; 7PLSH835 has no EUR price -> EUR0.00 'no longer available'), one ChangeCartCurrency then a full page reload."
+  - method: observation
+    deployment: vcst_qa
+    build: 6e3632c0a532ab7c
+    conditions: theme=2.64.0-pr-2701-be3f-be3fba7d; browser=chrome; role=signed-in personal buyer
+    at: 2026-12-08T17:36:34.542Z
+    by: session:ef677d4e
+    bodyHash: 4688e37c2b74
+    who: Lenajava1
+    note: "Chrome, personal buyer, Preferences pill on /cart: one ChangeCartCurrency then a page reload; QA-MULTICUR-001 $24.99 -> EUR22.49, a USD-only line EUR0.00 'no longer available'; USD pick restores. The shipping address selection is also cleared by the EUR pick."
 ---
 Anonymous, B2B-store, theme 2.62.0. With a USD cart, switching the header currency to EUR re-prices every line in EUR (no separate group); adding a product while in EUR and switching back to USD turns it into a USD line too, so the UI alone never produces a mixed-currency cart. Sending xAPI Mutation.addItem on the same anonymous USD cart (storeId, userId, currencyCode USD) with itemCurrencyCode "EUR" creates a line whose LineItemType.currencyCode is EUR while cart.currency stays USD; /cart then renders it in a separate "Products in EUR" section after the vendor groups, with its own select-all and an EUR subtotal. The product's own min/max quantity still applies (Epson WorkForce WF-3640 needed qty 11; qty 1 returned PRODUCT_MIN_MAX_QTY and no line).
