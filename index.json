@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T15:51:46.058Z",
-  "count": 2598,
+  "generated": "2026-12-08T15:58:18.716Z",
+  "count": 2599,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -13800,6 +13800,30 @@
       ],
       "scope": [
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-3CE1F389",
+      "path": "entries/KB-3CE1F389.md",
+      "subject": "On vc-frontend 2.64.0-pr-2701 (VCST-6235) the desktop header has no language selector, currency selector or dark-mode toggle; a 'USD · EN' preferences pill in the bottom header opens a Preferences dialog with Currency, Appearance (Light/Dark/System) and Language groups, while the mobile drawer keeps the old controls",
+      "question": "Where are the language, currency and dark-mode controls in the vc-frontend desktop header on the VCST-6235 preferences-menu build, and what does the preferences pill open?",
+      "questions": [
+        "Does data-test-id currency-selector-button or dark-mode-toggle still exist at desktop width on theme 2.64.0-pr-2701?",
+        "What does data-test-id preferences-menu-button open on the vc-frontend 2.x storefront?",
+        "How does a shopper switch currency, language and theme on desktop after VCST-6235?",
+        "Is the mobile drawer theme toggle and language selector changed by the preferences menu PR?"
+      ],
+      "anchors": [
+        "/Dark/System"
+      ],
+      "scope": [
+        "frontend=2.64.0-pr-2701",
+        "surface=storefront-ui",
+        "viewport=desktop"
       ],
       "plane": "experiential",
       "status": "active",
