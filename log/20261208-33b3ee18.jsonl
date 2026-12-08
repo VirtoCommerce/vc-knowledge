@@ -1,0 +1,9 @@
+{"at":"2026-12-08T13:39:29.834Z","kind":"show","id":"KB-EF629135","state":"answer","verify":true,"via":"mcp","call":"toolu_013NPsrZSd7EFQ1LcdreBUYk","topic":"MFA lockout-disabled widget","who":"Lenajava1","agent":"main"}
+{"at":"2026-12-08T13:39:30.167Z","kind":"show","id":"KB-204C83EA","state":"answer","verify":true,"via":"mcp","call":"toolu_01MGYaaW1FkLA5KaxX6CgxJ7","topic":"MFA lockout-disabled widget","who":"Lenajava1","agent":"main"}
+{"at":"2026-12-08T13:39:30.433Z","kind":"show","id":"KB-407E93C0","state":"answer","verify":true,"via":"mcp","call":"toolu_01MgzYRh4cCueuoDYJPHfgXq","topic":"MFA lockout-disabled widget","who":"Lenajava1","agent":"main"}
+{"at":"2026-12-08T14:00:04.807Z","kind":"restart","why":"transcript-moved","priorTools":60,"who":"Lenajava1"}
+{"at":"2026-12-08T14:15:57.238Z","kind":"restart","why":"transcript-moved","priorTools":52,"who":"Lenajava1"}
+{"at":"2026-12-08T14:20:09.217Z","kind":"restart","why":"transcript-moved","priorTools":41,"who":"Lenajava1"}
+{"at":"2026-12-08T14:31:16.909Z","kind":"restart","why":"transcript-moved","priorTools":30,"who":"Lenajava1"}
+{"at":"2026-12-08T14:48:19.960Z","kind":"restart","why":"transcript-moved","priorTools":70,"who":"Lenajava1"}
+{"at":"2026-12-08T15:12:47.472Z","kind":"session","session":"33b3ee18","tools":109,"turns":30,"touchAt":[],"agents":1,"agentTools":3,"agentTouches":0,"firstAt":"2026-12-08T13:34:56.912Z","lastAt":"2026-12-08T15:05:04.435Z","who":"Lenajava1"}
