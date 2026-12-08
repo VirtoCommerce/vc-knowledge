@@ -25,5 +25,27 @@ evidence:
     at: 2026-12-08T17:36:25.148Z
     by: session:ef677d4e
     who: Lenajava1
+  - method: observation
+    deployment: vcst_qa
+    build: 6e3632c0a532ab7c
+    conditions: browser=firefox; role=guest; viewport=1440x900; store=B2B-store
+    at: 2026-12-08T17:51:14.938Z
+    by: session:ef677d4e
+    bodyHash: 775b7feda124
+    who: Lenajava1
+    contradicts: true
+    contested: browser firefox vs chrome
+    note: "Firefox, guest, home page, vc-color-mode=system (System radio picked in the panel, no reload): emulating prefers-color-scheme dark added html.dark; emulating light afterwards removed html.dark within 3 s without a reload (matchMedia dark=false). The stuck-dark behaviour did not reproduce on Firefox (1/1), so it may be Chromium-specific or intermittent."
+  - method: observation
+    deployment: vcst_qa
+    build: 6e3632c0a532ab7c
+    conditions: theme=2.64.0-pr-2701-be3f-be3fba7d; browser=chromium-155.0.8059.12; role=guest; viewport=1440x900
+    at: 2026-12-08T17:54:27.048Z
+    by: session:ef677d4e
+    bodyHash: 775b7feda124
+    who: Lenajava1
+    contradicts: true
+    contested: browser chromium-155.0.8059.12 vs chrome
+    note: On Chromium 155 (Playwright lane, guest, 1440x900, home page) with vc-color-mode=system, emulating prefers-color-scheme dark added html.dark and emulating light afterwards removed it without a reload, 3/3 attempts (System picked by click twice, System restored from storage after a reload once). Together with the earlier Firefox non-repro, the stuck html.dark has not reproduced on the same build; the original Chrome observation may depend on a condition not captured.
 ---
 Guest, Chrome at 1440x900 on the home page (GetPageContext permalink /), vc-color-mode=system. Emulating prefers-color-scheme dark adds the 'dark' class to html; emulating light afterwards leaves the 'dark' class in place until the page is reloaded (reproduced twice). Dark and Light picks persist across a reload (vc-color-mode dark/light, html.dark follows). No doc statement was checked, so this is recorded as a suspected defect, not asserted as expected behaviour.

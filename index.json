@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T17:50:06.132Z",
-  "count": 2623,
+  "generated": "2026-12-08T17:55:32.665Z",
+  "count": 2624,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -29469,6 +29469,28 @@
       "disputed": 0
     },
     {
+      "id": "KB-7E572A92",
+      "path": "entries/KB-7E572A92.md",
+      "subject": "On vcst_qa the white-labelling favicons of test organization 'organization-double-quotes' (five sizes) return 404 when a buyer whose active organization is it loads the storefront",
+      "question": "Do the white-labelling favicon files of the multi-org test organization 'organization-double-quotes' load on the storefront?",
+      "questions": [
+        "Why does the console show 404 favicon_organization errors after the multi-org buyer signs in?",
+        "Are org favicon thumbnails missing for the Quoted Double Quotes organization?"
+      ],
+      "anchors": [
+        "/cms-content/assets/customization/favicons",
+        "Query.pageContext"
+      ],
+      "scope": [
+        "data=organization-double-quotes",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-7E6FDAD8",
       "path": "entries/KB-7E6FDAD8.md",
       "subject": "In the dark theme, the checked frame of a subscription period card has a contrast of 2.93:1 against the panel and 3.98:1 against the card; the light theme passes",
@@ -51183,7 +51205,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 2
     },
     {
       "id": "KB-DCE536F0",
