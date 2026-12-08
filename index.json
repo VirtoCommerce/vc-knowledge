@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T16:26:14.876Z",
-  "count": 2609,
+  "generated": "2026-12-08T16:29:42.495Z",
+  "count": 2613,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -8870,6 +8870,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-26C95D13",
+      "path": "entries/KB-26C95D13.md",
+      "subject": "The VCST-6235 Preferences panel keyboard model: Tab lands on the selected row of each group, Home/End and arrows move inside a list, arrows in Appearance select the mode, no type-ahead; focus leaving the panel leaves it open, and a route change or outside click closes it",
+      "question": "How does the desktop Preferences menu behave from the keyboard, and when does it close?",
+      "questions": [
+        "Does the Preferences panel close when focus tabs out of it?",
+        "Do Home, End and type-ahead work in the currency and language lists?",
+        "Where does focus go when the Preferences menu is opened with Enter?"
+      ],
+      "anchors": [
+        "Query.pageContext"
+      ],
+      "scope": [
+        "frontend=2.64.0-pr-2701",
+        "surface=storefront-ui",
+        "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-26DD905B",
       "path": "entries/KB-26DD905B.md",
       "subject": "In the Sales Rep Send a message popup, removing the last recipient or Clear all moves focus to the non-focusable VcSelect wrapper, not the Customers combobox",
@@ -12051,6 +12074,31 @@
       "disputed": 0
     },
     {
+      "id": "KB-3545E17B",
+      "path": "entries/KB-3545E17B.md",
+      "subject": "On the storefront a signed-in shopper's currency comes from the contact's profile default at every sign-in; a header currency pick lasts only until sign-out, which clears the stored currency",
+      "question": "Which wins on the storefront: the currency picked in the header or the profile Default currency, across a profile save, a sign-out and a new sign-in?",
+      "questions": [
+        "Does the header currency pick survive sign-out and sign-in?",
+        "When does the profile Default currency take effect on the storefront?",
+        "What does sign-out do to the stored storefront currency?"
+      ],
+      "anchors": [
+        "/account/profile",
+        "/sign-in",
+        "Mutation.changeCartCurrency"
+      ],
+      "scope": [
+        "role=personal customer",
+        "surface=storefront-ui",
+        "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-356A2FB9",
       "path": "entries/KB-356A2FB9.md",
       "subject": "organization.contactRoles includes roles from OrganizationMembership rows whose user's contact is not linked to the org, so the /company/members Role facet can offer a role the contacts list can never return",
@@ -12954,6 +13002,31 @@
         "layout=pr-33",
         "module=sales-rep",
         "role=sales-rep",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-3896FE97",
+      "path": "entries/KB-3896FE97.md",
+      "subject": "Switching the storefront currency back to a currency whose cart holds lines, from an empty cart in another currency, empties that cart: changeCartCurrency replaces the target cart's items with the empty source",
+      "question": "Can a storefront currency switch delete line items from the shopper's cart in the target currency?",
+      "questions": [
+        "Why is my cart empty after signing in and switching back to the currency I shopped in?",
+        "What does changeCartCurrency do when the source cart is empty and the target currency cart has items?",
+        "Does the profile default currency hide a cart in another currency after sign-in?"
+      ],
+      "anchors": [
+        "Mutation.changeCartCurrency",
+        "/cart",
+        "Query.carts"
+      ],
+      "scope": [
+        "role=personal customer",
+        "store=b2b-store",
         "surface=storefront-ui"
       ],
       "plane": "experiential",
@@ -26559,6 +26632,29 @@
       "scope": [
         "member-type=employee",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-72E4EA77",
+      "path": "entries/KB-72E4EA77.md",
+      "subject": "When the classic desktop header pins on scroll, an open All products mega-menu force-closes with focus kept on its trigger, while an open Preferences panel stays open and moves with the pinned header",
+      "question": "What happens to open header popovers (All products mega-menu, Preferences panel) when the storefront header pins on scroll?",
+      "questions": [
+        "Does the mega-menu close when the sticky header pins?",
+        "Does the Preferences menu stay open on scroll?",
+        "Can the mega-menu and the Preferences panel be open at the same time?"
+      ],
+      "anchors": [
+        "Query.pageContext"
+      ],
+      "scope": [
+        "design=classic",
+        "surface=storefront-ui",
+        "viewport=desktop"
       ],
       "plane": "experiential",
       "status": "active",
