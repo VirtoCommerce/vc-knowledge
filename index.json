@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T20:54:06.502Z",
-  "count": 2627,
+  "generated": "2026-12-08T20:54:40.769Z",
+  "count": 2630,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -20970,7 +20970,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-574C0AD2",
@@ -26524,7 +26525,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-72058794",
@@ -46567,6 +46569,22 @@
       "disputed": 0
     },
     {
+      "id": "KB-C888DD05",
+      "path": "entries/KB-C888DD05.md",
+      "subject": "Storefront /graphql proxy ignores a Bearer header",
+      "question": "Does the storefront host's /graphql endpoint honour an Authorization Bearer header?",
+      "anchors": [
+        "/graphql"
+      ],
+      "scope": [
+        "surface=graphql"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-C8D613FA",
       "path": "entries/KB-C8D613FA.md",
       "subject": "POST /api/sales-rep ignores the sent fullName and derives it from firstName + lastName",
@@ -52089,6 +52107,22 @@
       "disputed": 0
     },
     {
+      "id": "KB-E00DFB95",
+      "path": "entries/KB-E00DFB95.md",
+      "subject": "Site Builder signed preview link: POST page-link rules",
+      "question": "What does POST /api/site-builder/preview-auth/page-link require and return, and how long does the signed link work?",
+      "anchors": [
+        "/api/site-builder/preview-auth/page-link"
+      ],
+      "scope": [
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-E01A9F11",
       "path": "entries/KB-E01A9F11.md",
       "subject": "the promotion blade's required-field warnings are not a save gate",
@@ -55488,6 +55522,22 @@
       "plane": "experiential",
       "status": "active",
       "trust": 4,
+      "disputed": 0
+    },
+    {
+      "id": "KB-EDA2CC1B",
+      "path": "entries/KB-EDA2CC1B.md",
+      "subject": "Site Builder grouped page PUT refuses a permalink conflict",
+      "question": "What does PUT /api/site-builder-pages/grouped do when a published page is moved onto another published page's permalink?",
+      "anchors": [
+        "/api/site-builder-pages/grouped"
+      ],
+      "scope": [
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
