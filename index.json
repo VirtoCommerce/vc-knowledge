@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T16:22:17.317Z",
-  "count": 2605,
+  "generated": "2026-12-08T16:26:14.876Z",
+  "count": 2609,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -2334,6 +2334,29 @@
       ],
       "scope": [
         "module=loyalty",
+        "store=b2b-store",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-0A8F736C",
+      "path": "entries/KB-0A8F736C.md",
+      "subject": "Mutation.changeCartCurrency keeps one default cart per currency: switching returns a different cart id, the source-currency cart stays behind, and line items are re-created with new ids on every switch",
+      "question": "Does changing the cart currency create a separate cart per currency, and is the old-currency cart deleted?",
+      "questions": [
+        "Why does a user have several default carts in different currencies?",
+        "Do line item ids survive a storefront currency switch?",
+        "Is the USD cart removed after switching to EUR?"
+      ],
+      "anchors": [
+        "Mutation.changeCartCurrency",
+        "Query.carts"
+      ],
+      "scope": [
         "store=b2b-store",
         "surface=xapi"
       ],
@@ -14939,6 +14962,28 @@
       "disputed": 0
     },
     {
+      "id": "KB-4006CDD8",
+      "path": "entries/KB-4006CDD8.md",
+      "subject": "On the storefront a language pick changes the URL culture prefix: a region-default language uses its two-letter prefix (/de/cart for de-DE) while a non-default region keeps the full culture (/en-GB/); the store default en-US has no prefix",
+      "question": "After changing the storefront language, what culture prefix does the URL get (e.g. /de/ or /de-DE/)?",
+      "questions": [
+        "Does picking Deutsch put /de-DE/ or /de/ in the storefront URL?",
+        "Which URL does the storefront use for en-GB vs en-US?",
+        "Is the store default language prefixed in the storefront URL?"
+      ],
+      "anchors": [
+        "/cart"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-400C576B",
       "path": "entries/KB-400C576B.md",
       "subject": "Admin Shell login: the passkey and Google provider buttons show only a 15% amber box-shadow on keyboard focus (about 1.3:1), no outline",
@@ -27055,7 +27100,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -44465,7 +44510,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -47718,7 +47763,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -51615,6 +51660,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-DFD57AFB",
+      "path": "entries/KB-DFD57AFB.md",
+      "subject": "On vc-frontend PR 2701 a currency pick in one tab updates the Preferences pill in another open tab without a reload, but that tab's cart keeps showing the old currency",
+      "question": "When the storefront currency is changed in one tab, what does an already open second tab show?",
+      "questions": [
+        "Does a second storefront tab follow a currency change made in another tab?",
+        "Cross-tab currency sync on /cart"
+      ],
+      "anchors": [
+        "/cart",
+        "Mutation.changeCartCurrency"
+      ],
+      "scope": [
+        "frontend=2.64.0-pr-2701",
+        "surface=storefront-ui",
+        "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-DFD8AB55",
       "path": "entries/KB-DFD8AB55.md",
       "subject": "Adding a product to a NEW list from the PDP Add to list dialog sends GA4 add_to_wishlist twice for one Save",
@@ -53650,6 +53718,29 @@
       ],
       "anchors": [
         "/loyalty-catalog"
+      ],
+      "scope": [
+        "frontend=2.64.0-pr-2701",
+        "surface=storefront-ui",
+        "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-E93739D7",
+      "path": "entries/KB-E93739D7.md",
+      "subject": "On vc-frontend PR 2701 the desktop Preferences panel closes on Escape and outside click, but stays open when keyboard focus Tabs out of it and when the route changes by browser Back",
+      "question": "Does the desktop Preferences popover close when focus leaves it or when the route changes?",
+      "questions": [
+        "Preferences menu stays open after Tab out",
+        "Does the header preferences panel close on browser back navigation?",
+        "Which actions close the preferences-menu-panel?"
+      ],
+      "anchors": [
+        "/cart"
       ],
       "scope": [
         "frontend=2.64.0-pr-2701",
