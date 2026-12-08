@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T15:15:20.695Z",
-  "count": 2596,
+  "generated": "2026-12-08T15:23:38.310Z",
+  "count": 2597,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -5383,6 +5383,30 @@
       "scope": [
         "environment=production",
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-16C51B10",
+      "path": "entries/KB-16C51B10.md",
+      "subject": "On the product page, a keyboard pick on the \"Get it every\" period cards drops focus to BODY when the product is already in the cart, because the plugin makes the picker inert while SetCartItemSubscription is saved",
+      "question": "What happens to keyboard focus after you select a subscription period card on /product/{id} when the product is already in the cart?",
+      "questions": [
+        "Why does the keyboard lose focus after choosing a subscription frequency card?",
+        "Does the Get it every picker become inert while the cart line is saved?",
+        "Where does the subscription frequency picker live: module plugin or vc-frontend ui-kit?"
+      ],
+      "anchors": [
+        "/product/{id}",
+        "Mutation.setCartItemSubscription"
+      ],
+      "scope": [
+        "input=keyboard",
+        "role=customer with subscribed cart line",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
