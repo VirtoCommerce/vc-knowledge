@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-08T17:02:33.144Z",
-  "count": 2615,
+  "generated": "2026-12-08T17:07:08.732Z",
+  "count": 2617,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -29490,6 +29490,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-7EA4AC91",
+      "path": "entries/KB-7EA4AC91.md",
+      "subject": "On 2.64.0-pr-2701 the signed-in desktop header lists Orders, Alerts, Cart, Preferences, Account menu avatar and, for a multi-org buyer only, Organizations last; the account-menu dialog holds head, two columns of account sections and a Logout footer",
+      "question": "In what order do the desktop bottom-header controls render after the account menu moved there, and what does the account menu panel contain?",
+      "questions": [
+        "where is the Organizations control relative to Cart and the account button",
+        "what is the last item of the right icon group for a single-organization buyer",
+        "does the account menu still hold only name and Logout"
+      ],
+      "anchors": [
+        "/account/dashboard"
+      ],
+      "scope": [
+        "frontend=2.64.0-pr-2701",
+        "surface=storefront-ui",
+        "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-7EF11A51",
       "path": "entries/KB-7EF11A51.md",
       "subject": "Storefront account profile Email field is always disabled in vc-frontend; email cannot be changed from /account/profile",
@@ -41744,7 +41767,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -44278,6 +44301,25 @@
         "/company/members"
       ],
       "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-BEC26F1C",
+      "path": "entries/KB-BEC26F1C.md",
+      "subject": "An Organization maintainer operator opening /account/impersonate/{userId} for a same-organization member gets POST /connect/token 403 and lands on /403 Access denied",
+      "question": "What happens when an org-scoped Organization maintainer operator starts Login on behalf from the storefront silent flow on the current build?",
+      "anchors": [
+        "/account/impersonate/{id}",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "grant=impersonate",
+        "role=organization-maintainer-operator",
         "surface=storefront-ui"
       ],
       "plane": "experiential",
