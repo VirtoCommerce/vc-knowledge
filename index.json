@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T12:05:36.255Z",
-  "count": 2639,
+  "generated": "2026-12-09T12:11:10.900Z",
+  "count": 2641,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -9851,6 +9851,33 @@
       "plane": "experiential",
       "status": "active",
       "trust": 5,
+      "disputed": 0
+    },
+    {
+      "id": "KB-2B98C6EC",
+      "path": "entries/KB-2B98C6EC.md",
+      "subject": "Mutation.setCartItemSubscription refusing a line whose product is in the cart more than once returns only extensions.code SUBSCRIPTION_ERROR (no reason code), and the storefront PDP shows the generic \"Something went wrong. Please try again.\"",
+      "question": "What does the storefront show when Subscribe & Save is refused because the product is in the cart more than once?",
+      "questions": [
+        "Does setCartItemSubscription send PRODUCT_IN_CART_MORE_THAN_ONCE in its error extensions?",
+        "Why does the PDP say Something went wrong when subscribing a configured line?",
+        "Is the subscription refusal reason translated on the storefront?"
+      ],
+      "concepts": [
+        "cart-line-item",
+        "product-page"
+      ],
+      "anchors": [
+        "Mutation.setCartItemSubscription",
+        "/product/{id}"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -42339,6 +42366,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 6,
+      "disputed": 0
+    },
+    {
+      "id": "KB-B43A209C",
+      "path": "entries/KB-B43A209C.md",
+      "subject": "The PDP opened for a configured cart line (?lineItemId=) shows the product's default configuration instead of the line's, and Update cart overwrites the line with it via changeCartConfiguredItem",
+      "question": "Does the PDP restore a configured cart line's options when opened from the cart for editing?",
+      "questions": [
+        "Why did my configured cart line lose its chosen options after Update cart?",
+        "What configuration does Mutation.changeCartConfiguredItem send from the PDP edit mode?"
+      ],
+      "anchors": [
+        "/product/{id}",
+        "Mutation.changeCartConfiguredItem"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
