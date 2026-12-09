@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T15:50:36.372Z",
-  "count": 2657,
+  "generated": "2026-12-09T15:52:55.119Z",
+  "count": 2659,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -24306,6 +24306,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-66512E15",
+      "path": "entries/KB-66512E15.md",
+      "subject": "Guest cart merged into an EUR account: a product with no EUR price stays as a line at 0.00 with CART_PRODUCT_UNAVAILABLE 'The product is no longer available for purchase'",
+      "question": "What does /cart show after sign-in when a guest USD line has no price in the account's EUR currency?",
+      "concepts": [
+        "cart",
+        "cart-line-item"
+      ],
+      "anchors": [
+        "/cart",
+        "Mutation.mergeCart",
+        "Query.cart"
+      ],
+      "scope": [
+        "currency=eur",
+        "store=b2b-store",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-6693247D",
       "path": "entries/KB-6693247D.md",
       "subject": "A call created with an explicit UTC dueDate reads back the exact instant on /graphql/sales-rep and /graphql, and /company/tasks shows it at the browser-local time on the browser-local day",
@@ -29041,7 +29065,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -32329,7 +32353,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 6,
+      "trust": 7,
       "disputed": 0
     },
     {
@@ -34771,8 +34795,9 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
-      "disputed": 0
+      "trust": 4,
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-931CC1C4",
@@ -48696,6 +48721,30 @@
       "plane": "experiential",
       "status": "active",
       "trust": 5,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D023E5AD",
+      "path": "entries/KB-D023E5AD.md",
+      "subject": "Sign-in cart merge: a line whose product is in both carts keeps the account line's selected state; guest-only lines keep their own; all-unselected on both sides stays unselected",
+      "question": "After the sign-in merge, which selectedForCheckout state do the guest and account lines have?",
+      "concepts": [
+        "cart",
+        "cart-line-item"
+      ],
+      "anchors": [
+        "/cart",
+        "Mutation.mergeCart",
+        "XPurchase.IsSelectedForCheckout"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=storefront-ui",
+        "topic=line-selection-state"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
