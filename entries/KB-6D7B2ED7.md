@@ -117,6 +117,15 @@ evidence:
     bodyHash: e517fd4d18a1
     who: Lenajava1
     note: "2026-10-28: vcptcore_qa now carries the OTP module and routes the storefront /api/otp (POST answers 200 application/json). With OtpSignIn.Enabled on, /sign-in opened on the code view at the first load after the setting PUT (no cache lag), Continue moved to 'Check your email' with a masked address and six code cells, the OtpSignInEmailNotification was journaled ~3s later, and typing the code auto-submitted and signed in (sign-in log signInType OTP, succeeded)."
+  - method: observation
+    deployment: vcst_qa
+    build: a4c1e489d2208b6b
+    conditions: platform=3.1111.0; theme=2.64.0-alpha.2728; setting:OtpSignIn.Enabled=true; ingress:/api/otp=routed
+    at: 2026-12-09T15:11:23.567Z
+    by: session:6411e93b
+    bodyHash: e517fd4d18a1
+    who: Lenajava1
+    note: "2026-12-09: /sign-in opened on the one-time-code view; Continue with a registered customer's email journaled an OtpSignInEmailNotification with status Sent (route present). The journal redacts the body on this stand, so the code was not readable (npm run email exit 3)."
 ---
 With OtpSignIn.Enabled on the store, /sign-in opens on the one-time-code view ("We'll email you a code. No password needed.", Email, Continue, "Sign in with a password instead"). Continue validates the email client-side - empty: "This field is required"; "john@" or an address with a space: "Enter a valid email address, e.g. johndoe@gmail.com" - and sends nothing until it is valid. Then it POSTs /api/otp/request RELATIVE TO THE STOREFRONT ORIGIN, so it only reaches the platform if the storefront's ingress routes /api/otp to it.
 
