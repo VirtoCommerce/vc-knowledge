@@ -42,5 +42,13 @@ evidence:
     note: "Re-observed on theme 2.59.0-pr-2501-3a82: barcode heading accessible name 'Your search for barcode <v> returned the following3results'."
     build: 7b7404aab478a7c7
     buildFrom: deploy-history
+  - method: observation
+    deployment: vcst_qa
+    build: 9ca7cb25b2cd03a6
+    conditions: theme=2.64.0-alpha.2728; browser=firefox; viewport=1920x1080; role=signed-in
+    at: 2026-12-09T20:45:46.566Z
+    by: session:f2cbfdc9
+    bodyHash: 068710d0045b
+    who: Lenajava1
 ---
 On /search?q=<term> with 3 hits the level-1 heading's accessible name was "Your search for <term> returned the following3results": the superscript count node reads "3results". The visual gaps come only from CSS margins (me-1 on the count). The same heading markup serves /search?barcode= lists. Observed on a vc-frontend 2.59 build; the template is unchanged from dev.

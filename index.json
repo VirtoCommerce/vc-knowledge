@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T20:36:35.490Z",
+  "generated": "2026-12-09T20:50:24.684Z",
   "count": 2678,
   "entries": [
     {
@@ -13908,7 +13908,7 @@
       "status": "active",
       "trust": 2,
       "disputed": 0,
-      "contested": 1
+      "contested": 2
     },
     {
       "id": "KB-3BFAF6CC",
@@ -17429,7 +17429,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0,
       "resolved": 1
     },
@@ -32256,7 +32256,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -32866,7 +32866,7 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 1
+      "disputed": 2
     },
     {
       "id": "KB-8AD383A4",
@@ -43365,7 +43365,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -43677,7 +43677,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -52677,7 +52677,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0
     },
     {
@@ -58476,7 +58476,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 5,
+      "trust": 6,
       "disputed": 0
     },
     {
