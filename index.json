@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T18:26:02.822Z",
-  "count": 2667,
+  "generated": "2026-12-09T19:46:31.548Z",
+  "count": 2668,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -52845,6 +52845,28 @@
       "scope": [
         "event=add_to_wishlist",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-E006D3D2",
+      "path": "entries/KB-E006D3D2.md",
+      "subject": "Query.products without currencyCode that selects price/availabilityData fails INVALID_OPERATION \"Sequence contains no matching element\" unless the shopper has a default cart in the store",
+      "question": "Why does Query.products sometimes return INVALID_OPERATION \"Sequence contains no matching element\" from PromotionPolicyBase.EvaluatePromotionAsync?",
+      "questions": [
+        "Is currencyCode required on Query.products when price fields are selected?",
+        "Does Query.products fall back to the store default currency for promotion evaluation?",
+        "Why does a products query without currencyCode work for one shopper and fail for another?",
+        "What does Query.products return when no currencyCode is passed and the shopper has no cart?"
+      ],
+      "anchors": [
+        "Query.products"
+      ],
+      "scope": [
+        "surface=xapi"
       ],
       "plane": "experiential",
       "status": "active",
