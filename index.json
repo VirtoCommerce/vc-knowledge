@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T20:01:12.818Z",
-  "count": 2671,
+  "generated": "2026-12-09T20:06:35.266Z",
+  "count": 2674,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -152,7 +152,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -1809,6 +1809,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-07960D14",
+      "path": "entries/KB-07960D14.md",
+      "subject": "Clicking a struck-through (unavailable) value in the storefront variant picker is allowed and silently switches the other groups to the variation that holds that value",
+      "question": "What happens when a buyer clicks a variant-picker value that is marked unavailable for the current selection on a variation master PDP?",
+      "questions": [
+        "Does the variant picker block selecting an unavailable option combination?",
+        "After choosing a size, can the buyer still pick a color that does not exist in that size?",
+        "Why did the size change by itself after picking a color on the product page?"
+      ],
+      "anchors": [
+        "/products-with-options/shirts-jeans-and-more/mens-flannel-shirts-lightweight-cotton-button-down-long-sleeve-shirt-casual-plaid-pocket-shirts-outdoor-work-blue-cotton-l-b2c"
+      ],
+      "scope": [
+        "component=vcvariantpicker",
+        "store-type=b2b",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-07A9E6AE",
       "path": "entries/KB-07A9E6AE.md",
       "subject": "On /account/coupons a long coupon code wraps inside its copy button at 375, 1024, 1280 and 1920, but at 1024 the button is squeezed to about 99 px so a 45-character code breaks over ten lines",
@@ -3018,7 +3041,7 @@
       "status": "active",
       "trust": 1,
       "disputed": 0,
-      "contested": 1
+      "contested": 2
     },
     {
       "id": "KB-0C1CA988",
@@ -3514,7 +3537,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -16265,7 +16288,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 5,
+      "trust": 6,
       "disputed": 0
     },
     {
@@ -19687,6 +19710,27 @@
       "scope": [
         "actor=anonymous",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-515AF6FF",
+      "path": "entries/KB-515AF6FF.md",
+      "subject": "The storefront listing sort (sort= in the URL) survives applying and removing a facet chip",
+      "question": "Does the selected sort on a storefront category listing persist after applying a facet filter and after removing that filter chip?",
+      "questions": [
+        "Does picking a facet reset the Sort by combobox to Featured?",
+        "After removing a filter chip, is ?sort=price-descending kept?"
+      ],
+      "anchors": [
+        "/search",
+        "Query.products"
+      ],
+      "scope": [
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -23491,7 +23535,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -53139,6 +53183,27 @@
       "disputed": 0
     },
     {
+      "id": "KB-E0CF1D5A",
+      "path": "entries/KB-E0CF1D5A.md",
+      "subject": "On a storefront category listing, a term-facet value's count equals the result total after that value is applied",
+      "question": "Does the count shown next to a facet value on a storefront category or search listing match the number of results after applying that value?",
+      "questions": [
+        "After clicking a Brand facet value with count N on a category page, does the heading show N results?",
+        "Do facet counts on /search agree with the filtered totalCount?"
+      ],
+      "anchors": [
+        "/search",
+        "Query.products"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-E0D6EA2B",
       "path": "entries/KB-E0D6EA2B.md",
       "subject": "Storefront /account/profile and the /account/addresses dialog show a rejected name or address field inline on its input (theme 2.61.0-pr-2597); the header Ship-to \"Add new\" dialog shows only a toast",
@@ -55200,7 +55265,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-E9C7F5A3",
