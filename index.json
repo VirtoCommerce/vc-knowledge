@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T14:46:23.395Z",
-  "count": 2644,
+  "generated": "2026-12-09T14:46:33.604Z",
+  "count": 2646,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -14196,6 +14196,29 @@
       ],
       "scope": [
         "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-3D3E74D2",
+      "path": "entries/KB-3D3E74D2.md",
+      "subject": "store:read + store:update restricted by StoreSelectedScope to one store allow GET/PATCH /api/stores/{id} on that store (200/204) and return 403 on any other store",
+      "question": "Does a StoreSelectedScope on store:read and store:update limit GET and PATCH /api/stores/{id} to the selected store?",
+      "questions": [
+        "What does PATCH /api/stores/{id} return for a store outside the user's store scope?",
+        "Is the store scope enforced on the Store REST API per store id?",
+        "Can a store-scoped admin read a foreign store via REST?"
+      ],
+      "anchors": [
+        "GET /api/stores/{id}",
+        "PATCH /api/stores/{id}"
+      ],
+      "scope": [
+        "actor=back-office-manager",
+        "surface=platform-rest"
       ],
       "plane": "experiential",
       "status": "active",
@@ -35433,6 +35456,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-966496CB",
+      "path": "entries/KB-966496CB.md",
+      "subject": "On an XOrder build without VCST-7107, xAPI changeOrderStatus is Forbidden for a non-admin with order:read+order:update on an order it does not own, and succeeds for any status on an order it owns",
+      "question": "Who can call the xAPI changeOrderStatus mutation on a given order, and do order permissions matter?",
+      "questions": [
+        "Does order:update let a back-office user change order status through GraphQL changeOrderStatus?",
+        "Why does changeOrderStatus return Forbidden for an order manager?",
+        "Can an order's own customer set any status with changeOrderStatus before VCST-7107?",
+        "Does OrderSelectedStoreScope affect changeOrderStatus?"
+      ],
+      "anchors": [
+        "Mutation.changeOrderStatus",
+        "Query.order"
+      ],
+      "scope": [
+        "actor=back-office-manager",
+        "surface=xapi-graphql"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-9678C667",
       "path": "entries/KB-9678C667.md",
       "subject": "Storefront sign-in OTP code boxes use border-neutral-300: 1.48:1 light, 1.88:1 dark, below the 3:1 floor",
@@ -36144,7 +36191,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
