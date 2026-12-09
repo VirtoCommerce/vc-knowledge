@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T15:11:32.958Z",
-  "count": 2646,
+  "generated": "2026-12-09T15:13:43.729Z",
+  "count": 2649,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -18072,6 +18072,30 @@
       "trust": 4,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-4C31A6A7",
+      "path": "entries/KB-4C31A6A7.md",
+      "subject": "A wrong-password storefront sign-in shows 'Login attempt failed. Check your credentials', stays on /sign-in, and leaves the guest cart intact",
+      "question": "What happens to the guest cart when a password sign-in on /sign-in fails?",
+      "concepts": [
+        "sign-in",
+        "cart"
+      ],
+      "anchors": [
+        "/sign-in",
+        "POST /connect/token",
+        "Mutation.mergeCart"
+      ],
+      "scope": [
+        "feature=password-sign-in",
+        "store=b2b-store",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-4C50CD96",
@@ -39707,6 +39731,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-A9694809",
+      "path": "entries/KB-A9694809.md",
+      "subject": "A free-gift line stays a separate line from a paid line of the same product when a guest cart merges into the account cart",
+      "question": "Does the sign-in merge fold a guest cart's gift line into the account cart's paid line of the same product?",
+      "concepts": [
+        "cart",
+        "promotion"
+      ],
+      "anchors": [
+        "/cart",
+        "Mutation.mergeCart"
+      ],
+      "scope": [
+        "feature=gift-reward",
+        "store=b2b-store",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-A98E467C",
       "path": "entries/KB-A98E467C.md",
       "subject": "sendCustomerCommunication caps the message at 1000 characters and pushes it verbatim",
@@ -55574,6 +55621,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-EC8A17A1",
+      "path": "entries/KB-EC8A17A1.md",
+      "subject": "A guest cart whose combined quantity with the account cart reaches a tier threshold merges into one line priced at the tier unit price for every unit",
+      "question": "When a guest cart and an account cart each hold a quantity of a tier-priced product below its tier threshold and the merged sum reaches it, what unit price and line total does /cart show?",
+      "concepts": [
+        "cart"
+      ],
+      "anchors": [
+        "/cart",
+        "Mutation.mergeCart"
+      ],
+      "scope": [
+        "feature=tier-pricing",
+        "store=b2b-store",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
