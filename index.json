@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T15:36:20.152Z",
-  "count": 2654,
+  "generated": "2026-12-09T15:41:06.372Z",
+  "count": 2655,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -51213,6 +51213,32 @@
       "scope": [
         "surface=admin-designer",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-DA40BCD2",
+      "path": "entries/KB-DA40BCD2.md",
+      "subject": "The vc-frontend organization switcher changes the current organization through a new POST /connect/token followed by a full page reload, not through a GraphQL mutation; the company pages then read data via GetOrganizations (me), GetOrganizationContacts / GetOrganizationContactRoles / GetAssignableCompanyRoles (organization) and GetCurrentOrganizationAddresses.",
+      "question": "What requests does the storefront send when a multi-organization user switches organization, and which GraphQL root fields do the company pages use?",
+      "questions": [
+        "Does the storefront organization switcher call any GraphQL mutation?",
+        "Does the storefront company members page use the root organizations or contacts queries?",
+        "Is the multi-company storefront flow affected by disabling admin-copy xProfile fields such as user, role, organizations, contacts?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "/company/members",
+        "/company/info",
+        "Query.organization",
+        "Query.me"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend"
       ],
       "plane": "experiential",
       "status": "active",
