@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T15:41:06.372Z",
-  "count": 2655,
+  "generated": "2026-12-09T15:50:23.322Z",
+  "count": 2656,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -31707,6 +31707,29 @@
       "trust": 2,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-870695F5",
+      "path": "entries/KB-870695F5.md",
+      "subject": "Setting a /cart line quantity to 0 or -1 removes the line: changeCartItemsQuantity returns the cart without it",
+      "question": "What happens on /cart when a line quantity is set to 0 or a negative number (pasted -1)?",
+      "questions": [
+        "Is a negative quantity stored on a cart line?",
+        "What does changeCartItemsQuantity do with quantity 0?"
+      ],
+      "anchors": [
+        "/cart",
+        "Mutation.changeCartItemsQuantity",
+        "Mutation.changeCartItemQuantity"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-872FB6EB",
