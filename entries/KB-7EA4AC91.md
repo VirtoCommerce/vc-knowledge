@@ -25,5 +25,16 @@ evidence:
     at: 2026-12-08T17:06:40.655Z
     by: session:ef677d4e
     who: Lenajava1
+  - method: observation
+    deployment: vcst_qa
+    build: 9ca7cb25b2cd03a6
+    conditions: theme=2.64.0-alpha.2728; platform=3.1111.0; store=B2B-store; role=Organization maintainer
+    at: 2026-12-09T18:25:06.661Z
+    by: session:f8a33924
+    bodyHash: 26a4bf285bd6
+    who: Lenajava1
+    contradicts: true
+    contested: theme 2.64.0-alpha.2728 vs 2.64.0-pr-2701-be3f-be3fba7d; platform 3.1111.0 vs 3.1109.0; theme 2.64.0-alpha.2728 vs 2.64.0-pr-2701-be3f-be3fba7d; virtocommerce.orders 3.1026.0 vs 3.1025.0-pr-516-4640; virtocommerce.profileexperienceapimodule 3.1031.0 vs 3.1030.0; …
+    note: "2026-12-09 theme 2.64.0-alpha.2728 (1440x900 and 1920x1080), single-org Organization maintainer: in menu 'Account sections' the FIRST column wrapper holds Purchasing (8 rows) AND Marketing (Coupons & promotions, Notifications), left edge x=882; the SECOND column holds only Corporate and User (x=1138). The header order part of the entry still held (Orders, Alerts, Cart, Preferences, avatar, Organizations last for multi-org only), only the column placement of Marketing differs."
 ---
 Signed in on vcst (theme 2.64.0-pr-2701-be3f-be3fba7d, 1920x1080, Edge lane): the main-menu list reads Orders, Alerts, Cart, Preferences, Account menu (round initials avatar, accessible name 'Account menu: <full name>'), then Organizations (button 'Organizations: <current org>', data-test-id organizations-button) only for a buyer with more than one approved organization; for a single-organization member the last item is the account avatar, not Cart. The top-header banner holds only Ship to, Call us and Contacts. Clicking the avatar opens dialog 'Account menu': a head link to /account/dashboard holding customer-name-label and organization-name-label, menu 'Account sections' with groups Purchasing in the first column and Marketing, Corporate, User in the second, and a Logout button (data-test-id sign-out-button). The Organizations dialog is separate and holds a listbox 'Organizations' with a search field when there are many organizations. A guest sees a Sign in link (data-test-id sign-in-link, href /sign-in).

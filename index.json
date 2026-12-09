@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T18:20:02.760Z",
-  "count": 2666,
+  "generated": "2026-12-09T18:26:02.822Z",
+  "count": 2667,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -5797,6 +5797,30 @@
         "feature=backup-restore",
         "module=platform-security",
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-17F07922",
+      "path": "entries/KB-17F07922.md",
+      "subject": "A multi-org contact whose membership in one organization is locked signs in normally: lands on / with the other organization active, and the Organizations switcher lists the locked organization as a disabled option",
+      "question": "What does a multi-organization buyer with one locked organization membership see after a password sign-in to the storefront?",
+      "questions": [
+        "Does locking one of two organization memberships send the buyer to a Forbidden page on sign-in?",
+        "How does the Organizations switcher show an organization whose membership is locked?",
+        "Which organization becomes active when a multi-org buyer with one locked membership signs in?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "POST /api/customer/organization-memberships/{id}/lock"
+      ],
+      "scope": [
+        "principal=multi-org-buyer",
+        "store=b2b-store",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -29844,7 +29868,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -29952,7 +29976,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-7EF11A51",
@@ -43073,7 +43098,7 @@
       "status": "active",
       "trust": 1,
       "disputed": 0,
-      "contested": 3
+      "contested": 4
     },
     {
       "id": "KB-B5DF20A1",
@@ -48261,7 +48286,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
-      "disputed": 1
+      "disputed": 1,
+      "contested": 1
     },
     {
       "id": "KB-CDC77925",
