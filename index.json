@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T19:51:59.130Z",
-  "count": 2668,
+  "generated": "2026-12-09T19:56:31.060Z",
+  "count": 2671,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -224,6 +224,29 @@
       ],
       "scope": [
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-00BFE435",
+      "path": "entries/KB-00BFE435.md",
+      "subject": "xAPI lockOrganizationContact by a maintainer of org A on a contact of another organization returns data null with errors[] Forbidden and leaves the target membership unlocked; the same token locks a member of org A",
+      "question": "What does Mutation.lockOrganizationContact return when an organization maintainer tries to lock a contact who belongs to a different organization?",
+      "questions": [
+        "Can an org maintainer lock a member of a foreign organization through xAPI?",
+        "Which error code does lockOrganizationContact give for a cross-organization memberId?",
+        "How do I prove the cross-org lock guard of lockOrganizationContact is org-scoped and not a blanket refusal?"
+      ],
+      "anchors": [
+        "Mutation.lockOrganizationContact",
+        "GET /api/customer/organization-memberships/{id}"
+      ],
+      "scope": [
+        "module=profile-experience-api",
+        "surface=xapi-graphql"
       ],
       "plane": "experiential",
       "status": "active",
@@ -18918,7 +18941,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0
     },
     {
@@ -25495,6 +25518,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-6B3FE163",
+      "path": "entries/KB-6B3FE163.md",
+      "subject": "POST /api/members/search lists one organization's contacts by memberId; an organizationId field in the body is ignored and returns contacts of every organization",
+      "question": "Which criteria field of POST /api/members/search lists the contacts of one organization?",
+      "questions": [
+        "Is organizationId a valid filter in POST /api/members/search?",
+        "How do I read an organization's roster of contacts over REST?",
+        "Why does members search with organizationId return contacts from other organizations?"
+      ],
+      "anchors": [
+        "POST /api/members/search",
+        "Query.organization"
+      ],
+      "scope": [
+        "module=customer",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-6B51CF3B",
       "path": "entries/KB-6B51CF3B.md",
       "subject": "The product-subscription storefront plugin still renders the period as a VcSelect dropdown in its compact layout (variation rows on the product page); the card picker is used in the full layout and in the purchase-options dialog",
@@ -26966,6 +27012,31 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-722DA351",
+      "path": "entries/KB-722DA351.md",
+      "subject": "Deleting a customer's security account removes all its OrganizationMembership rows, a locked row included; linking orgs on the contact creates no membership row",
+      "question": "Does DELETE /api/platform/security/users?names= cascade-delete the user's OrganizationMembership rows, including a locked one, and does contact.organizations create membership rows?",
+      "questions": [
+        "Do I have to delete organization memberships before deleting a test user?",
+        "Does adding an organization to a contact via PUT /api/members create an OrganizationMembership?",
+        "Is a locked membership row an obstacle to deleting the user?"
+      ],
+      "anchors": [
+        "DELETE /api/platform/security/users",
+        "POST /api/customer/organization-memberships/search",
+        "POST /api/customer/organization-memberships",
+        "PUT /api/members"
+      ],
+      "scope": [
+        "module=customer",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -43921,7 +43992,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 7,
+      "trust": 8,
       "disputed": 0
     },
     {
@@ -53879,7 +53950,7 @@
       "status": "active",
       "trust": 2,
       "disputed": 0,
-      "contested": 2
+      "contested": 3
     },
     {
       "id": "KB-E4D4D996",

@@ -58,5 +58,14 @@ evidence:
     bodyHash: d46a5065614f
     who: Lenajava1
     note: "2026-11-17: a contact created with POST /api/members carrying organizations:[orgId], then an account + Approved membership with a Purchasing agent role, got Query.me contact.organizationId = that organization on its first storeId password grant."
+  - method: observation
+    deployment: vcst_qa
+    build: 9ca7cb25b2cd03a6
+    conditions: platform=3.1111.0; store=B2B-store
+    at: 2026-12-09T19:56:29.479Z
+    by: session:d4333708
+    bodyHash: d46a5065614f
+    who: Lenajava1
+    note: "2026-12-09: contacts created with POST /api/members carrying organizations:[orgId] and status Approved, then an account and an Approved membership (Organization employee / maintainer), got Query.me contact.organizationId = that organization on their first storeId password grant (8 accounts, two organizations)."
 ---
 On a Customer module that has the OrganizationMembership entity (POST /api/customer/organization-memberships/search), a storefront user with an Approved, unlocked membership to an organization still got me.contact.organizationId = null and an empty me.contact.organizations list, because the contact's own organizations array (GET /api/members/{contactId}) was empty. A working organization account had the organization in both places. Adding the organization id to contact.organizations with PUT /api/members made xAPI resolve it as the current organization immediately. A locked membership (isLocked=true) with the organization in contact.organizations lists the organization but leaves organizationId null. Consequence: a seeder or test that creates only the membership leaves the user organization-less on the storefront, and org-scoped features (for example organization-mode loyalty balances, which read the ambient session organization) silently fall back to the personal scope.
