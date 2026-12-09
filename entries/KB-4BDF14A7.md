@@ -105,5 +105,14 @@ evidence:
     by: session:779b94fc
     bodyHash: 3c37fcb06d97
     note: "2026-11-26 REG-2026-11-26-1330-W1D SEC-AUTH-005, disposable org-member customer: three password fields + tips, Change disabled until filled, no pre-submit notice; after submit Mutation.changePassword returned succeeded:true errors:[] and the toast read 'Your password has been successfully changed. Changing your password will sign you out of all other devices and browsers.' The current browser session stayed signed in."
+  - method: observation
+    deployment: vcst_qa
+    build: 9ca7cb25b2cd03a6
+    conditions: platform=3.1111.0; theme=2.64.0-alpha.2728; store=B2B-store; role=disposable org member
+    at: 2026-12-09T17:59:02.341Z
+    by: session:f8a33924
+    bodyHash: 3c37fcb06d97
+    who: Lenajava1
+    note: "2026-12-09 AUTH-069: no pre-submit notice; after Change the toast reads the 'sign you out of all other devices and browsers' success text. The toast overlays the header account button until it auto-dismisses."
 ---
 As a signed-in B2B user, /account/change-password renders Current password, New password, Confirm new password, the "Tips for creating a strong password" box and a Change button. No informational notice about being signed out of other devices/browsers is present anywhere on the page (DOM search for 'other devices', 'sessions', 'sign you out' found nothing). Footer build Ver. 2.61.0-alpha.2605.

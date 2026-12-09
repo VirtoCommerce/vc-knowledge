@@ -60,5 +60,16 @@ evidence:
     bodyHash: baa9a82d4f77
     who: kutasinaelena
     note: "Signed-out /account/impersonate/{id} form: password grant -> 400 two_factor_required, code step shown; wrong code -> grant_type=mfa 400 invalid_code, 'That code didn't work.', no impersonate request. Correct-code leg not re-observed (code unreadable from journal: body redacted)."
+  - method: observation
+    deployment: vcst_qa
+    build: 9ca7cb25b2cd03a6
+    conditions: platform=3.1111.0; theme=2.64.0-alpha.2728; store=B2B-store; role=Organization maintainer (org membership only)
+    at: 2026-12-09T17:59:18.090Z
+    by: session:f8a33924
+    bodyHash: baa9a82d4f77
+    who: Lenajava1
+    contradicts: true
+    contested: platform 3.1111.0 vs 3.1101.0; theme 2.64.0-alpha.2728 vs 2.63.0-alpha.2681; role Organization maintainer (org membership only) vs Organization maintainer; platform 3.1111.0 vs 3.1101.0; virtocommerce.profileexperienceapimodule 3.1031.0 vs 3.1028.0; virtocommerce.xapi 3.1035.0 vs 3.1033.0; …
+    note: "2026-12-09 vcst_qa platform 3.1111.0, signed-in org maintainer (password only, loginOnBehalf only via org-membership role): the Cancel/OK dialog still appears and Cancel sends no request, but OK -> /connect/token grant_type=impersonate 403 insufficient_access -> /403 'Access denied'; no impersonation banner. The OK-leg of this entry (impersonate 200) did not hold for this operator on this build."
 ---
 On vcst_qa 2026-10-23 (B2B-store StoreMode=Enabled), an org maintainer signed in with password + emailed code (amr=mfa). On /company/members, Actions -> Login on behalf opened a confirm dialog with only Cancel/OK and no code field. Cancel closed it and sent no request. OK went to /account/impersonate/{targetUserId} ("Security verification"), which immediately POSTed grant_type=impersonate (200) and landed on / with the "<operator> logged in as <target>" banner; the token carried vc_operator_user_id and no amr. "Back to <operator>" restored the operator and went to /company/members. Signed out, opening /account/impersonate/{targetUserId} showed a "Security verification" form (operator email + password, Verify and continue / Cancel). Submitting it answered two_factor_required and showed the same 6-cell code step with a Cancel link. A wrong code showed "That code didn't work." and sent no impersonate request. Cancel went to / still signed out. The right code sent grant_type=mfa (200) then grant_type=impersonate (200) and showed the impersonation banner.

@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T17:54:10.883Z",
-  "count": 2663,
+  "generated": "2026-12-09T18:00:02.635Z",
+  "count": 2664,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -961,7 +961,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0,
       "resolved": 1
     },
@@ -1172,7 +1172,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -4256,7 +4256,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -11101,7 +11101,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -14388,7 +14388,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 4,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-3DD26D0A",
@@ -17408,7 +17409,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -18005,7 +18006,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 6,
+      "trust": 7,
       "disputed": 0
     },
     {
@@ -31645,7 +31646,7 @@
       "status": "active",
       "trust": 2,
       "disputed": 0,
-      "contested": 1
+      "contested": 2
     },
     {
       "id": "KB-8646D07D",
@@ -32133,7 +32134,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -32885,6 +32886,29 @@
         "module=salesrep",
         "role=sales-rep",
         "surface=graphql-xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-8B56E955",
+      "path": "entries/KB-8B56E955.md",
+      "subject": "The storefront password grant does not trim the password: a correct password with a leading and a trailing space is refused as login_failed",
+      "question": "Does storefront sign-in trim leading/trailing spaces from the password before checking it?",
+      "questions": [
+        "Is ' password ' accepted on /sign-in?",
+        "What does POST /connect/token answer for a space-padded correct password?",
+        "What happens when the password field holds only spaces on /sign-in?"
+      ],
+      "anchors": [
+        "/sign-in",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "flow=authentication",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -36411,7 +36435,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -40577,7 +40601,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -44094,7 +44118,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -56112,7 +56136,7 @@
       "status": "active",
       "trust": 1,
       "disputed": 0,
-      "contested": 1
+      "contested": 2
     },
     {
       "id": "KB-ED1C55C0",

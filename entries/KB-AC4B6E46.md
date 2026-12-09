@@ -39,5 +39,14 @@ evidence:
     bodyHash: 9756e759f882
     who: kutasinaelena
     note: "2026-11-26 (REG-2026-11-26-0300-W1): personal sign-up landed on /successful-registration 'check your mailbox'; password sign-in with the new credentials right away returned /connect/token 200 and showed the user in the header."
+  - method: observation
+    deployment: vcst_qa
+    build: 9ca7cb25b2cd03a6
+    conditions: platform=3.1111.0; theme=2.64.0-alpha.2728; setting:Stores.EmailVerificationEnabled=true; setting:Stores.EmailVerificationRequired=false
+    at: 2026-12-09T17:59:02.452Z
+    by: session:f8a33924
+    bodyHash: 9756e759f882
+    who: Lenajava1
+    note: "2026-12-09 AUTH-002: personal sign-up -> /successful-registration; password sign-in at once -> /connect/token 200, name in header."
 ---
 B2B-store with Stores.EmailVerificationEnabled=true and Stores.EmailVerificationRequired=false (read via GET /api/stores/B2B-store). A personal account registered on /sign-up lands on /successful-registration ('Registration completed ... check your mailbox to verify'). The security user reads back emailConfirmed=false, status Approved; its contact status is Approved (not Locked). Without confirming the email, signing in on /sign-in (password form) succeeds: POST /connect/token 200 and the header shows the user's name. So the verification mail is sent but sign-in is not gated on it.
