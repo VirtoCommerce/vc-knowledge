@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T21:01:35.937Z",
-  "count": 2679,
+  "generated": "2026-12-09T22:11:00.956Z",
+  "count": 2680,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -6307,6 +6307,29 @@
       "status": "active",
       "trust": 1,
       "disputed": 1
+    },
+    {
+      "id": "KB-19F3D66A",
+      "path": "entries/KB-19F3D66A.md",
+      "subject": "When the GetOrganizations query fails with HTTP 500, the storefront mobile menu Corporate > My organizations shows an empty list with 'You have reached the end of the list.' and the page raises an unhandled ApolloError",
+      "question": "What happens on the storefront mobile menu My organizations panel when the GetOrganizations GraphQL query fails?",
+      "questions": [
+        "Is a failing organization-list query handled gracefully in the mobile org switcher?",
+        "Does the mobile org list show an error message when GetOrganizations returns 500?"
+      ],
+      "anchors": [
+        "Query.me.contact.organizations",
+        "/account/dashboard"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "user=multi-organization-member",
+        "viewport=mobile"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-1A452441",
