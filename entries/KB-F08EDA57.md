@@ -41,5 +41,15 @@ evidence:
     defect: suspected
     who: Lenajava1
     note: "Re-seen by anonymous HTTP (no browser): 4 distinct review image files, GET /api/files/{id} 200 x12, GET /api/files/{id}_sm (and _md, _lg) 404 x36. Cause established: the storefront review card renders each image via VcImage size-suffix=\"sm\"; with thumbnails enabled it appends _sm to the extension-less /api/files/{id}, an id the file API (GET api/files/{id}, exact-id lookup) can never resolve, and no module generates size variants for uploaded files. Owning layer is the storefront (vc-frontend), not the backend. Not data drift: a real storefront upload (scope review-images) gets the same /api/files/{id} URL. Caveat on this entry's body: with image_thumbnails_original_fallback_enabled=true (deployed), VcImage falls back to the original after the 404, so the thumbnail likely shows the full-size image rather than a broken image — rendered state not verified in this pass."
+  - method: observation
+    deployment: vcst_qa
+    build: 9ca7cb25b2cd03a6
+    conditions: platform=3.1111.0; theme=2.64.0-alpha.2728; store=B2B-store; role=anonymous; setting:theme.image_thumbnails_enabled=true; setting:theme.image_thumbnails_original_fallback_enabled=true
+    at: 2026-12-09T22:53:53.459Z
+    by: session:f2cbfdc9
+    bodyHash: b3931954e917
+    who: Lenajava1
+    contradicts: true
+    note: "Rendered state observed live (anonymous, MF232W PDP): the 4 review images each request GET /api/files/{id}_sm -> 404 and then GET /api/files/{id} -> 200; all 10 review img elements end on the original URL, complete=true, naturalWidth 546-1500 (none 0), each drawn as a real picture in a 70x70 tile. So the thumbnails do NOT show as broken images; the theme falls back to the original (full-size 35 KB-1.47 MB loaded into the small tile). The 404 on _sm and its cause stand; only the \"broken images\" part of the body does not hold."
 ---
 Guest on a simple product PDP that has customer reviews with attached images (B2B-store, USD): the reviews block rendered, but each review image thumbnail requested GET /api/files/{id}_sm and the server answered 404 (4 of 4 thumbnails), so the thumbnails show as broken images. No console exception, the GraphQL calls are 200. Whether the thumbnail size variant was never generated or the URL pattern is wrong was not determined.
