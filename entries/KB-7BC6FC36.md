@@ -118,5 +118,14 @@ evidence:
     bodyHash: 7d17b2f3b058
     who: Lenajava1
     note: "Theme 2.64.0-pr-2701, Chrome, personal account: USD->EUR on the Canon MF232W PDP (EUR-priced) shows its EUR price-list value €78.00 (USD $189.00) with a working stepper; the 'Customers bought together' cards of USD-only products (Pepsi crate, Animal Crossing, AGENT-TEST headphones, Configurable Hat) show €0.00. Still present."
+  - method: observation
+    deployment: vcst_qa
+    build: 9ca7cb25b2cd03a6
+    conditions: theme=2.64.0-alpha.2728; store=B2B-store; role=personal account
+    at: 2026-12-09T20:51:41.115Z
+    by: session:f2cbfdc9
+    bodyHash: 7d17b2f3b058
+    who: Lenajava1
+    note: "Theme 2.64.0-alpha.2728, Chrome, personal account: USD->EUR on the USD-only PEPSI 201482 PDP shows Price €0.00, disabled stepper, In stock 906, no unavailability message; GetProduct EUR isAvailable=false, isBuyable=false. Still present."
 ---
 Signed-in buyer, store with USD+EUR. Product priced only in USD (xAPI EUR price.actual 0, isBuyable false). Header currency -> EUR: product page 'Price and delivery' reads 'Price: €0.00', quantity stepper and input disabled, in-stock badge still shown, no message that the product is unavailable in this currency. The cart (converted to EUR) shows that line at €0.00; catalog cards show '€0.00'. A product with an EUR price shows its EUR price-list value, not a conversion.

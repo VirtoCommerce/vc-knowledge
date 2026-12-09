@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T20:50:24.684Z",
-  "count": 2678,
+  "generated": "2026-12-09T20:55:49.067Z",
+  "count": 2679,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -4407,7 +4407,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0
     },
     {
@@ -26835,6 +26835,28 @@
       "disputed": 0
     },
     {
+      "id": "KB-70BA352C",
+      "path": "entries/KB-70BA352C.md",
+      "subject": "A low-stock product page shows only the 'In stock N' count badge with an enabled stepper; no 'Only X left' urgency label is rendered and no low-stock threshold setting exists",
+      "question": "Does the storefront product page show a low-stock urgency label ('Only X left') when a product has very few units in stock?",
+      "questions": [
+        "How is low stock indicated on the PDP?",
+        "Is there a store setting that turns on a low-stock warning on the product page?",
+        "What does Query.product availabilityData return for a product with 5 units?"
+      ],
+      "anchors": [
+        "Query.product",
+        "/seed-test-fixtures/agent-test-low-stock-fixture"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-70ED663D",
       "path": "entries/KB-70ED663D.md",
       "subject": "The AngularJS admin's shared .note text (#999 on #f9f9f9) has a contrast of about 2.7:1, below WCAG AA 4.5:1; the API key blade's \"The key is generated when you save.\" note inherits it",
@@ -29390,7 +29412,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 12,
+      "trust": 13,
       "disputed": 0
     },
     {
