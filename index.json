@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T12:31:39.664Z",
-  "count": 2642,
+  "generated": "2026-12-09T12:36:23.796Z",
+  "count": 2643,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -16134,6 +16134,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 5,
+      "disputed": 0
+    },
+    {
+      "id": "KB-44FAC06F",
+      "path": "entries/KB-44FAC06F.md",
+      "subject": "xAPI GraphQL errors never carry ExecutionError.Data: extensions.data is always absent, so a module must put extra error values in ExecutionError.Extensions",
+      "question": "Does an xAPI GraphQL error expose ExecutionError.Data as extensions.data?",
+      "questions": [
+        "Why is extensions.data missing from a GraphQL error on the storefront?",
+        "How should a module send a reason code with a GraphQL error so the storefront can read it?",
+        "Is ExposeData enabled in the Virto Commerce xAPI error info provider?"
+      ],
+      "anchors": [
+        "POST /graphql",
+        "Mutation.setCartItemSubscription"
+      ],
+      "scope": [
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
