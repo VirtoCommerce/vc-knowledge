@@ -30,5 +30,13 @@ evidence:
     by: session:779b94fc
     bodyHash: a6659e8377f7
     who: kutasinaelena
+  - method: observation
+    deployment: vcst_qa
+    build: 9ca7cb25b2cd03a6
+    conditions: platform=3.1111.0; store=B2B-store
+    at: 2026-12-09T18:09:55.729Z
+    by: session:f8a33924
+    bodyHash: a6659e8377f7
+    who: Lenajava1
 ---
 On vcptcore_regression, requests with Origin set to a foreign origin: OPTIONS /graphql answered 404 with no CORS headers on both the storefront and the platform host; OPTIONS /connect/token answered 400 invalid_request with no CORS headers; POST /graphql and GET /api/platform/security/currentuser on the platform host carried no Access-Control-Allow-Origin and no Access-Control-Allow-Credentials. Only the storefront host's SPA-shell fallback (text/html, including for /api/... paths that do not exist there) answered Access-Control-Allow-Origin *.
