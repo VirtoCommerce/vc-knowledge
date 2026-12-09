@@ -85,5 +85,14 @@ evidence:
     by: session:779b94fc
     bodyHash: 491c95939c80
     note: "Share to TechFlow with note 'AGENT-TEST-5707 notify': one SendCustomerCommunication organizationIds=[TechFlow], title 'A new list from your sales representative', message = note + blank line + link, no org name; succeeded/pushSent/emailSent true; recipient dropdown entry = note + link only."
+  - method: observation
+    deployment: vcst_qa
+    build: 9ca7cb25b2cd03a6
+    conditions: theme=2.64.0-alpha.2728; store=B2B-store; role=sales-rep
+    at: 2026-12-09T22:47:59.127Z
+    by: session:f2cbfdc9
+    bodyHash: 491c95939c80
+    who: Lenajava1
+    note: "theme 2.64.0-alpha.2728: share to one org with a typed note -> one sendCustomerCommunication organizationIds=[that org], title 'A new list from your sales representative', note + blank line + URL, no org name; Alerts popover entry = note + link."
 ---
 On theme 2.60.0-pr-2511-81f1 (vcst) and 2.60.0-pr-2522-6f90 (vcptcore), 2026-10-12, saving the Share dialog with newly added Customer targets issues ONE Mutation.sendCustomerCommunication per save, with organizationIds = the newly added organizations only (two added at once: one call carrying both ids), sendEmail and sendPush true, title 'A new list from your sales representative', and message either the rep's typed note or, when empty, 'Hi! I've just shared the list "<name>" with your organization. Take a look:', followed by a blank line and the /shared-list/<key> URL. Neither title nor message contains the organization name. Adding one organization later notifies only that organization; removing one, or a scope change other than to Specific customers, sends nothing. The recipient's Notifications dropdown shows the message and the link with a timestamp, without the title. The single organizationIds call has been the storefront rule since 2026-09-12 (vc-frontend wishlist-customer-sharing.vue notifyCustomers(addedIds), design decision 5 of VCST-5707).
