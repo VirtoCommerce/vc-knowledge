@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T15:50:23.322Z",
-  "count": 2656,
+  "generated": "2026-12-09T15:50:36.372Z",
+  "count": 2657,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -23891,6 +23891,24 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-64B6B1E9",
+      "path": "entries/KB-64B6B1E9.md",
+      "subject": "On the PDP a quantity above stock is blocked client-side: Increase disabled, 'Order from 1 to N item(s)', no cart mutation sent",
+      "question": "What does the PDP quantity control do when a quantity above available stock is typed?",
+      "anchors": [
+        "/product/{id}",
+        "Mutation.updateCartQuantity"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
