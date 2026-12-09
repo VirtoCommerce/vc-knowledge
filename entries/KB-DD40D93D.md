@@ -53,5 +53,14 @@ evidence:
     bodyHash: 12d35fca6d21
     who: kutasinaelena
     note: "REG-2026-12-01-2112: same as the 2026-11-26 note on another stand - Epson XP-820 PDP (ALCE0128 absent on qa1), 234 -> separate Backspace key actions -> 23 sent while empty+focused, in Cart 23 -> blur -> 2 sent, field/in Cart//cart all 2. Duplicate capture KB-A8636F04 made before this entry was seen."
+  - method: observation
+    deployment: vcst_qa
+    build: 9ca7cb25b2cd03a6
+    conditions: theme=2.64.0-alpha.2728; store=B2B-store
+    at: 2026-12-09T20:31:18.905Z
+    by: session:f2cbfdc9
+    bodyHash: 12d35fca6d21
+    who: Lenajava1
+    note: "Card stepper 345, then Backspace x3 to empty, then blur: field 3, header badge 3, UpdateShortCartItemQuantity quantity 3, cart line 3."
 ---
 On vcst_qa (B2B-store), with the stepper at 234 (anonymous on the PDP) or 345 (signed-in on the /search card), Backspace three times and a click outside leaves the field, the 'in Cart' indicator and the persisted cart quantity at the first digit (2, or 3 on the card), never 0 and never the pre-edit value, and sends UpdateShortCartItemQuantity (mutation updateCartQuantity) with that digit; /cart holds it after a reload. With the three presses issued back to back nothing is sent while the field is empty and focused, the commit happens on blur. With about 1.2 s between presses the partial values 23 and then 2 are each committed through UpdateShortCartItemQuantity before the blur (the PDP then also showed 'in Cart' 23 and 2 while editing). Selecting the whole content and pressing Backspace once, then blurring, instead put the old value back on /cart and sent nothing.

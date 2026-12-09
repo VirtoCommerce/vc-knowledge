@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T20:31:17.572Z",
-  "count": 2677,
+  "generated": "2026-12-09T20:36:35.490Z",
+  "count": 2678,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -3039,7 +3039,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0,
       "contested": 2
     },
@@ -14541,7 +14541,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -23730,6 +23730,27 @@
       ],
       "scope": [
         "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-630F0D22",
+      "path": "entries/KB-630F0D22.md",
+      "subject": "The storefront brands index links each brand to /brands/<Name>, a page listing only that brand's products",
+      "question": "What does the storefront brand page show when a brand is opened from the brands list?",
+      "questions": [
+        "How does /brands navigation work on the storefront?",
+        "Does the brand page filter products by brand?"
+      ],
+      "anchors": [
+        "/brands",
+        "/brands/{id}"
+      ],
+      "scope": [
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -34804,7 +34825,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -52257,7 +52278,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -60253,7 +60274,7 @@
       "status": "active",
       "trust": 1,
       "disputed": 0,
-      "contested": 1
+      "contested": 2
     },
     {
       "id": "KB-FBE1C7BC",
