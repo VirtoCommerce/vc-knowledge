@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T22:11:00.956Z",
-  "count": 2680,
+  "generated": "2026-12-09T22:20:19.127Z",
+  "count": 2682,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -5052,6 +5052,28 @@
       ],
       "scope": [
         "surface=admin-pagebuilder-designer"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-15361CB3",
+      "path": "entries/KB-15361CB3.md",
+      "subject": "GET /api/files/{id} serves an uploaded review image (200) but any size-suffixed form /api/files/{id}_sm, _md, _lg is 404: the file API has no thumbnail variants",
+      "question": "Does GET /api/files/{id}_sm (or _md, _lg) return a thumbnail of an uploaded customer-review image?",
+      "questions": [
+        "Are thumbnails generated for files uploaded through /api/files/{scope}?",
+        "Why does /api/files/{id}_sm return 404 when /api/files/{id} works?",
+        "Does Image Tools create size variants for customer review images?"
+      ],
+      "anchors": [
+        "GET /api/files/{id}"
+      ],
+      "scope": [
+        "component=file-upload",
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",
@@ -15228,6 +15250,26 @@
         "feature=product-videos",
         "module=catalog",
         "surface=admin-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-3FE8AF6B",
+      "path": "entries/KB-3FE8AF6B.md",
+      "subject": "Query.customerReviews returns each review image url as the relative, unsuffixed /api/files/{id}",
+      "question": "What URL form does Query.customerReviews return in images.url for a customer review image?",
+      "questions": [
+        "Does the xAPI customerReviews query return absolute or relative review image URLs?",
+        "Is the _sm thumbnail suffix in review image URLs added by the backend or by the storefront?"
+      ],
+      "anchors": [
+        "Query.customerReviews"
+      ],
+      "scope": [
+        "surface=xapi"
       ],
       "plane": "experiential",
       "status": "active",
