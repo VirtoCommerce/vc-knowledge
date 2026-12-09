@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T12:36:23.796Z",
-  "count": 2643,
+  "generated": "2026-12-09T14:46:23.395Z",
+  "count": 2644,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -28367,6 +28367,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-7924EC4E",
+      "path": "entries/KB-7924EC4E.md",
+      "subject": "A Manager whose only role grants order:read gets 403 on DELETE /api/order/payments and 200 on POST /api/order/customerOrders/search",
+      "question": "Can a back-office user with only order:read delete order payments through the REST API?",
+      "questions": [
+        "What does DELETE /api/order/payments return without order:delete?",
+        "Which permission does the order payments delete endpoint require?",
+        "Can a read-only order role search orders over REST?"
+      ],
+      "anchors": [
+        "DELETE /api/order/payments",
+        "POST /api/order/customerOrders/search"
+      ],
+      "scope": [
+        "actor=back-office-manager",
+        "surface=platform-rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
