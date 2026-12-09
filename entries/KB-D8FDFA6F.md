@@ -78,6 +78,15 @@ evidence:
     by: session:779b94fc
     bodyHash: e5c2b2ddb6cc
     note: "2026-11-26: wave persona contact (status null, name 'Emily Johnson S1') renders Name 'Invite sent' with the green Active badge; a contact that completed the invitation (status Approved) renders its real name."
+  - method: observation
+    deployment: vcst_qa
+    build: 9ca7cb25b2cd03a6
+    conditions: theme=2.64.0-alpha.2728; platform=3.1111.0; store=B2B-store; role=Organization maintainer
+    at: 2026-12-09T18:17:42.878Z
+    by: session:f8a33924
+    bodyHash: e5c2b2ddb6cc
+    who: Lenajava1
+    note: "2026-12-09 theme 2.64.0-alpha.2728: S1 wave persona org copy - both contacts (status null) render Name 'Invite sent' with the Active badge; the original contact (status Approved) is unaffected."
 ---
 The storefront roster replaces a contact's name with the literal "Invite sent" whenever the contact's status is empty OR Invited - the rule is convertToExtendedContact in vc-frontend (unchanged since #929, 2024). So a contact whose status is null renders "Invite sent" even though the API returns its name in name, firstName, lastName and fullName; a maintainer auditing the roster sees only the email for that row, and a test asserting the rendered name against the API name fails for this class of contact. Such a contact is usually one created over REST or by a seeder without a status, not a pending invitation (a real invitee's status is Invited, see KB-BBBC4225).
 
