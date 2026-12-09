@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T20:06:35.266Z",
-  "count": 2674,
+  "generated": "2026-12-09T20:13:23.214Z",
+  "count": 2675,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -984,7 +984,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 5,
+      "trust": 6,
       "disputed": 0,
       "resolved": 1
     },
@@ -1963,7 +1963,7 @@
       "status": "active",
       "trust": 1,
       "disputed": 0,
-      "contested": 1
+      "contested": 2
     },
     {
       "id": "KB-08ABE2CA",
@@ -39905,7 +39905,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -56658,7 +56658,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -57440,6 +57440,24 @@
       "scope": [
         "surface=storefront-ui",
         "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-F08EDA57",
+      "path": "entries/KB-F08EDA57.md",
+      "subject": "On a PDP with customer reviews that carry images, the review thumbnails request /api/files/{id}_sm and get 404 while the review text renders",
+      "question": "Do customer-review image thumbnails load on the product page?",
+      "anchors": [
+        "GET /api/files/{id}"
+      ],
+      "scope": [
+        "component=customer-reviews",
+        "page=product-detail",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",

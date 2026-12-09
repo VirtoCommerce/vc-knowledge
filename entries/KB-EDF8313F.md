@@ -30,5 +30,14 @@ evidence:
     bodyHash: 84b308cafd34
     who: kutasinaelena
     note: "Guest half re-observed on theme 2.63.0-alpha.2681: after 3 PDPs, guest /cart (empty) shows no Recently browsed block."
+  - method: observation
+    deployment: vcst_qa
+    build: 9ca7cb25b2cd03a6
+    conditions: platform=3.1111.0; theme=2.64.0-alpha.2728; store=B2B-store
+    at: 2026-12-09T20:10:57.197Z
+    by: session:f2cbfdc9
+    bodyHash: 84b308cafd34
+    who: Lenajava1
+    note: "2026-12-09: guest after 2 PDPs -> empty /cart, no Recently browsed even after End; signed-in personal buyer after the same 2 PDPs -> /cart 'Recently browsed' lists both (last visited first); clicking an item opened its PDP in a new tab."
 ---
 On vcst as a guest I opened several PDPs and then /cart (scrolled to the end): no 'Recently browsed' block. Signed in as a B2B buyer, after opening two PDPs /cart rendered a 'Recently browsed' block with those products first (image, name, price, quantity stepper) and clicking an item opened its PDP in a new tab. vc-frontend cart.vue loads it only when isAuthenticated && the xRecommend module is enabled (and the block is not hidden).
