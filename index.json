@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T22:26:36.613Z",
-  "count": 2682,
+  "generated": "2026-12-09T22:36:36.689Z",
+  "count": 2684,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -20989,6 +20989,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-55448C88",
+      "path": "entries/KB-55448C88.md",
+      "subject": "A password sign-in of a multi-organization buyer with no default, current or last-used organization shows no organization prompt and lands in the first organization of the contact's list",
+      "question": "Does the storefront ask a multi-organization buyer with no default organization to choose an organization at sign-in?",
+      "questions": [
+        "Which organization is active after the first sign-in of a buyer with two organizations and no DefaultOrganizationId?",
+        "Is there an organization selector after sign-in on the storefront?",
+        "Does POST /connect/token without organization_id pick an organization for a multi-org contact?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "/sign-in"
+      ],
+      "scope": [
+        "persona=multi-org",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-55587DA9",
       "path": "entries/KB-55587DA9.md",
       "subject": "On /cart, Clear cart opens a Yes/No confirmation dialog and Yes empties every line with a single clearCart mutation",
@@ -39342,6 +39365,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-A5541ACC",
+      "path": "entries/KB-A5541ACC.md",
+      "subject": "A multi-org contact with global Status=Locked and no per-membership status still signs in and gets the header Organizations control, but the control's list is empty (\"No results found\")",
+      "question": "What does the header Organizations switcher show for a multi-organization buyer whose contact-level status is Locked while its memberships carry no status?",
+      "questions": [
+        "Does GetOrganizations with statuses Approved drop every organization when the contact status is Locked?",
+        "Is the Organizations control rendered with an empty list for a contact with a blocking global status?",
+        "Does a contact-level Locked status block storefront password sign-in?"
+      ],
+      "anchors": [
+        "Query.me",
+        "POST /connect/token",
+        "PUT /api/members"
+      ],
+      "scope": [
+        "persona=multi-org",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-A588334E",
       "path": "entries/KB-A588334E.md",
       "subject": "Admin SPA Add new return Line items blade: a row click only highlights the line; only its 13 px checkbox selects it and enables Make return",
@@ -44136,7 +44183,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
