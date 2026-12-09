@@ -1,0 +1,5 @@
+{"at":"2026-12-09T10:10:35.923Z","kind":"ask","q":"what does POST /revoke/token on the storefront do when called with an empty form body and no authorization header","verdict":"ambiguous","p":0.29,"f":{"idfCoverage":0.36,"sentenceStrength":0.24,"sentenceMargin":0.08,"margin":0.39},"shown":["KB-7564A9BF","KB-2B93579A","KB-36E4D466"],"state":"ambiguous","ms":1952,"rank":"verdict-1","via":"mcp","call":"toolu_018KMMSrAaNXwqbt8ZnC3jsJ","topic":"load test harness sign-out","agent":"main","who":"Dan-BV"}
+{"at":"2026-12-09T10:10:37.473Z","kind":"show","id":"KB-7564A9BF","state":"answer","after":"2026-12-09T10:10:35.923Z","via":"mcp","call":"toolu_013JFnkGSGGy1atb1rTYzqjL","topic":"load test harness sign-out","agent":"main","who":"Dan-BV"}
+{"at":"2026-12-09T11:43:22.306Z","kind":"restart","why":"state-dropped","who":"Dan-BV"}
+{"at":"2026-12-09T13:47:29.045Z","kind":"restart","why":"state-dropped","who":"Dan-BV"}
+{"at":"2026-12-09T14:43:22.486Z","kind":"session","session":"038a6a2e","tools":98,"turns":2,"touchAt":[30,31],"agents":3,"agentTools":117,"agentTouches":0,"firstAt":"2026-12-09T10:07:03.595Z","lastAt":"2026-12-09T13:51:38.995Z"}

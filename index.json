@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T15:13:43.729Z",
-  "count": 2649,
+  "generated": "2026-12-09T15:16:48.598Z",
+  "count": 2653,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -13169,6 +13169,24 @@
       "disputed": 0
     },
     {
+      "id": "KB-38EBF91E",
+      "path": "entries/KB-38EBF91E.md",
+      "subject": "xAPI cart itemsQuantity is the sum of the cart's line item quantities; itemsCount is the stored line items count",
+      "question": "xAPI cart (GetFullCart / GetShortCart): does itemsQuantity equal the sum of lineItems quantity, and itemsCount the number of line items?",
+      "anchors": [
+        "Query.cart",
+        "CartType.itemsQuantity",
+        "CartType.itemsCount"
+      ],
+      "scope": [
+        "surface=xapi-graphql"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-3909BAB5",
       "path": "entries/KB-3909BAB5.md",
       "subject": "Every mission card's open control on /account/missions has the same accessible name 'Open mission' (static i18n aria-label, no mission context)",
@@ -21798,6 +21816,30 @@
       "supersededBy": [
         "KB-26B8BE64"
       ],
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-5A525811",
+      "path": "entries/KB-5A525811.md",
+      "subject": "With xProfile 3.1032.0 (PR #169) 12 admin-copy GraphQL fields return NOT_SUPPORTED for every caller and updateMemberDynamicProperties accepts only the caller's own member",
+      "question": "What do xProfile updateRole, createUser, user, role and the other admin-copy GraphQL fields return after VCST-7252?",
+      "questions": [
+        "Can a user with platform:security:update change a role through GraphQL updateRole?",
+        "Which xProfile GraphQL fields were turned off and what error do they return?",
+        "Can updateMemberDynamicProperties change another member's dynamic properties?"
+      ],
+      "anchors": [
+        "Mutations.updateRole",
+        "Mutations.updateMemberDynamicProperties",
+        "Query.user",
+        "PUT /api/platform/security/roles"
+      ],
+      "scope": [
+        "surface=graphql-xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
       "trust": 1,
       "disputed": 0
     },
@@ -50305,6 +50347,28 @@
       "disputed": 0
     },
     {
+      "id": "KB-D7F451E1",
+      "path": "entries/KB-D7F451E1.md",
+      "subject": "The storefront asks Query.menu for catalog-menu and pinned-links on every page; for a name the store does not define it answers menu null with no errors[]",
+      "question": "What does Query.menu answer for a link list name the store does not have?",
+      "questions": [
+        "Is menu: null from GetMenu an error?",
+        "Why does GetMenu return null for pinned-links?",
+        "Which menus does the storefront request on each page?"
+      ],
+      "anchors": [
+        "Query.menu"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-D80C8A22",
       "path": "entries/KB-D80C8A22.md",
       "subject": "On PostgreSQL, task search results for type or keyword are cached under a lower-cased key, so every letter-case variant of a term returns whatever the first-searched variant returned",
@@ -54584,6 +54648,30 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-E9645D28",
+      "path": "entries/KB-E9645D28.md",
+      "subject": "An xAPI cart with no line items answers validationErrors ALL_LINE_ITEMS_UNSELECTED (ShoppingCart); the error disappears once the cart has a line",
+      "question": "Does Query.cart return a validation error for an empty cart?",
+      "questions": [
+        "Why does GetShortCart carry ALL_LINE_ITEMS_UNSELECTED before anything was added?",
+        "Is ALL_LINE_ITEMS_UNSELECTED after clearCart a failure of the call?",
+        "What validationErrors does an empty B2B cart return?"
+      ],
+      "anchors": [
+        "Query.cart",
+        "Mutation.clearCart",
+        "Mutation.addOrUpdateCartShipment"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
