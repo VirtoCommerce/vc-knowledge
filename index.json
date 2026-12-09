@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T17:37:51.989Z",
-  "count": 2660,
+  "generated": "2026-12-09T17:49:42.729Z",
+  "count": 2661,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -59401,6 +59401,31 @@
       "trust": 2,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-F9BC9970",
+      "path": "entries/KB-F9BC9970.md",
+      "subject": "Since AuthorizeNetPayment 3.1006.0, Mutation.authorizePayment refuses every card-vault proxy transaction (e.g. Skyflow) with \"The card transaction proxy is not allowed...\" unless Payments:AuthorizeNet:AllowedProxyEndpoints and AllowedProxyHttpClientNames list the proxy; both default to empty.",
+      "question": "Why does authorizePayment with a Skyflow card return isSuccess false \"The card transaction proxy is not allowed\"?",
+      "questions": [
+        "Which appsettings keys must be set for Skyflow payments to reach Authorize.Net?",
+        "What are the defaults of Payments:AuthorizeNet:AllowedProxyEndpoints and AllowedProxyHttpClientNames?",
+        "Does upgrading the Authorize.Net module break Skyflow card payments?",
+        "Is the card transaction proxy not allowed error a configuration problem or a bug?"
+      ],
+      "anchors": [
+        "Mutation.authorizePayment"
+      ],
+      "scope": [
+        "config=appsettings",
+        "payment-method=authorize-net",
+        "payment-method=skyflow",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-F9C6F549",
