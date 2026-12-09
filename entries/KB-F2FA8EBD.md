@@ -76,5 +76,14 @@ evidence:
     bodyHash: 12de7e3105b4
     build: c55c1a124b302d3b
     buildFrom: deploy-history
+  - method: observation
+    deployment: vcst_qa
+    build: 9ca7cb25b2cd03a6
+    conditions: theme=2.64.0-alpha.2728
+    at: 2026-12-09T22:47:35.520Z
+    by: session:f2cbfdc9
+    bodyHash: 12de7e3105b4
+    who: Lenajava1
+    note: "Regression run: Stop sharing gives the former recipient 404, re-share reuses the same key, a removed recipient gets /403, the recipient's own /account/lists never lists shared lists."
 ---
 On theme 2.60.0-pr-2511-81f1 (vcst, 2026-10-12): Specific customers -> Private shows 'Stop sharing this list?' with Cancel / Stop sharing. A scope change that may narrow access, and removing a recipient inside Specific customers, show 'Change who can access?' with 'The link stays the same. Some users may lose access.'; the earlier copy 'Everyone the list is shared with now will lose access.' is gone, and Specific customers -> Anyone with link saves with no confirmation (full matrix: KB-91DF8883). No confirmation on a first share or on adding a recipient. After Stop sharing, a former recipient opening /shared-list/<key> stays on that URL and gets the 404 'Page not found' page. After re-sharing to a different customer the same sharing key is reused, and a former recipient opening it is redirected to /403 'Access denied'. The recipient's own /account/lists never lists lists shared with them. Share stays disabled until something changes. On the earlier PR build 2.59.0-pr-2476 (2026-09-29) the swap copy read 'Everyone the list is shared with now will lose access.' and the widening swap was confirmed.

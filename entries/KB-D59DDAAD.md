@@ -48,5 +48,15 @@ evidence:
     defect: suspected
     who: kutasinaelena
     note: "2026-11-26 B2C-ORG-078: panel opened, admin locked org B membership, pick of the still-enabled B -> POST /connect/token 400 invalid_grant ID2018; page reloaded as a guest with no notice. localStorage not read (real-user rule)."
+  - method: observation
+    deployment: vcst_qa
+    build: 9ca7cb25b2cd03a6
+    conditions: platform=3.1111.0; theme=2.64.0-alpha.2728; store=B2B-store
+    at: 2026-12-09T22:42:51.575Z
+    by: session:f2cbfdc9
+    bodyHash: 36f92d4433b6
+    defect: suspected
+    who: Lenajava1
+    note: "2026-12-09 theme 2.64.0-alpha.2728: localStorage organization-id-<user> was absent before the refused switch and equalled the refused target orgB id afterwards (read-only evaluate); buyer signed out to guest with no message."
 ---
 On vcptcore_qa1 a buyer in orgs A and B was signed in to A with the account menu open. Org B's membership was then locked by REST, so the menu still listed B as enabled. Clicking B sent POST /connect/token grant_type=refresh_token organization_id=B, which returned 400 invalid_grant "The specified refresh token is no longer valid." (membership writes revoke tokens). The storefront signed the buyer out with no message. The next code sign-in carried organization_id=B, so B had been stored as last-used even though the switch failed. The same happened for a switch into an org removed from the contact mid-session: the next sign-in sent that org. In theme source, useUser.switchOrganization awaits useAuth.refresh(), which catches the error, resets tokens and emits unauthorized without rethrowing. switchOrganization then writes localStorage organization-id-<userName> = target unless authErrors is set. Server-side fallback (VCST-6132) makes the next sign-in land on an accessible org anyway.

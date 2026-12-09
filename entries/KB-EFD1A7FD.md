@@ -72,5 +72,13 @@ evidence:
     by: session:779b94fc
     bodyHash: 984e05b1ff27
     note: "Message-only edit on a 1-org share: one ChangeWishlist (addSharedWithIds [], new message), zero SendCustomerCommunication, toast 'List saved. Now shared with 1 customer.'; the recipient's /shared-list page shows no rep message."
+  - method: observation
+    deployment: vcst_qa
+    build: 9ca7cb25b2cd03a6
+    conditions: theme=2.64.0-alpha.2728
+    at: 2026-12-09T22:47:36.328Z
+    by: session:f2cbfdc9
+    bodyHash: 984e05b1ff27
+    who: Lenajava1
 ---
 On save of a Specific-customers share the storefront sends one Mutation.sendCustomerCommunication whose organizationIds are only the orgs added in that save (existing recipients are not re-notified); a save that only changes the message sends no communication. Title is the fixed string 'A new list from your sales representative'; message is the note (or a default 'Hi! I've just shared the list ... with your organization.') plus the /shared-list/<key> link. Neither title nor body names the organization. The reader's push (pushMessages.shortMessage / header bell) is note + link only.
