@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T18:10:10.092Z",
-  "count": 2664,
+  "generated": "2026-12-09T18:11:08.084Z",
+  "count": 2666,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -18630,7 +18630,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -32789,6 +32789,28 @@
       "disputed": 0
     },
     {
+      "id": "KB-8B2D587F",
+      "path": "entries/KB-8B2D587F.md",
+      "subject": "GET /api/platform/localization answers every traversal or wildcard lang value with the byte-identical English dictionary (200), never file content or a 500",
+      "question": "Does GET /api/platform/localization with a path-traversal or wildcard lang value return file content, merge other languages, or 500?",
+      "questions": [
+        "Is the VCST-7069 localization lang traversal fixed on the platform?",
+        "What does /api/platform/localization?lang=* return anonymously?",
+        "Does lang=../../appsettings leak configuration keys from the localization endpoint?"
+      ],
+      "anchors": [
+        "GET /api/platform/localization"
+      ],
+      "scope": [
+        "flow=input-validation",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-8B32607E",
       "path": "entries/KB-8B32607E.md",
       "subject": "A storefront passkey sign-in on an account whose password is expired is sent to /change-password and its session gets errors[].code PasswordExpired, exactly like the password sign-in",
@@ -36518,6 +36540,33 @@
       "plane": "experiential",
       "status": "active",
       "trust": 4,
+      "disputed": 0
+    },
+    {
+      "id": "KB-99890B09",
+      "path": "entries/KB-99890B09.md",
+      "subject": "On /cart, Place order with a saved Skyflow card plus CVV (Authorize.Net target, proxy allowed) authorizes in one step and lands on /checkout/completed; the order goes Payment required → Processing with the payment Paid.",
+      "question": "What happens after Place order on /cart with a saved Skyflow card when the Authorize.Net proxy allow-lists are configured?",
+      "questions": [
+        "Does a saved Skyflow card payment on the cart page reach the order confirmation page?",
+        "What does authorizePayment return for a saved Skyflow card on vcst_qa?",
+        "Which calls does the storefront send when Place order is clicked with a saved Skyflow card?",
+        "What status does an order paid with a saved Skyflow card end up in?"
+      ],
+      "anchors": [
+        "/cart",
+        "/checkout/completed",
+        "Mutation.authorizePayment",
+        "Mutation.createOrderFromCart"
+      ],
+      "scope": [
+        "checkout=cart-inline-payment",
+        "payment-method=skyflow",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -53958,7 +54007,7 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 1
     },
     {
       "id": "KB-E58CB6BE",
