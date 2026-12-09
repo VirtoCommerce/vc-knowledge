@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T12:11:10.900Z",
-  "count": 2641,
+  "generated": "2026-12-09T12:31:39.664Z",
+  "count": 2642,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -16072,7 +16072,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -31052,6 +31052,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-847590EB",
+      "path": "entries/KB-847590EB.md",
+      "subject": "Mutation.setCartItemSubscription accepts the last one-time line of a product whose other cart lines are all subscribed; the \"in your cart more than once\" refusal fires only when another line of that product would stay one-time",
+      "question": "Is Subscribe & Save refused for a configurable cart line when another line of the same product is already subscribed?",
+      "questions": [
+        "When does setCartItemSubscription return 'This product is in your cart more than once'?",
+        "Can a buyer subscribe the second line of a configurable product from the cart Subscribe button?",
+        "Does adding the same configuration of a configurable product from a fresh PDP merge into the existing cart line?"
+      ],
+      "anchors": [
+        "Mutation.setCartItemSubscription",
+        "Mutation.addItem",
+        "/cart"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-847622A8",
       "path": "entries/KB-847622A8.md",
       "subject": "With module_federation_enabled the storefront loads the Sales Rep Hub from /modules/$(VirtoCommerce.SalesRep)/plugins/vc-frontend/ on its own origin; a storefront host without a /modules -> platform route returns 404 for the whole hub",
@@ -42388,7 +42412,7 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 1
     },
     {
       "id": "KB-B4490B0B",
