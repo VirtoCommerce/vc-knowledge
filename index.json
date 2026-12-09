@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T17:35:26.952Z",
-  "count": 2659,
+  "generated": "2026-12-09T17:37:51.989Z",
+  "count": 2660,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -9364,7 +9364,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -14049,7 +14049,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -21080,7 +21080,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 5,
+      "trust": 6,
       "disputed": 0
     },
     {
@@ -53867,6 +53867,25 @@
       "trust": 1,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-E57CAA9C",
+      "path": "entries/KB-E57CAA9C.md",
+      "subject": "On /cart, Place order with a saved Skyflow card (Bank card (Skyflow), CVV entered) stays on /checkout/payment because authorizePayment returns isSuccess=false \"The card transaction proxy is not allowed\"",
+      "question": "What happens after Place order on /cart with a saved Skyflow card and CVV?",
+      "anchors": [
+        "/cart",
+        "/checkout/payment",
+        "Mutation.authorizePayment"
+      ],
+      "scope": [
+        "payment-method=skyflow",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-E58CB6BE",
