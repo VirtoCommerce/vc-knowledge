@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T17:49:42.729Z",
-  "count": 2661,
+  "generated": "2026-12-09T17:51:19.891Z",
+  "count": 2662,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -49083,6 +49083,30 @@
       ],
       "scope": [
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D1389CF3",
+      "path": "entries/KB-D1389CF3.md",
+      "subject": "On /cart, when the cart-inline card payment's Mutation.authorizePayment answers isSuccess false, the storefront drops errorMessage, shows no message and replaces the route with /checkout/payment; a toast appears only if the payment call throws.",
+      "question": "What does the buyer see on /cart when Place order creates the order but authorizePayment returns isSuccess false?",
+      "questions": [
+        "Is the authorizePayment errorMessage shown to the buyer after Place order on /cart?",
+        "Why does a failed cart card payment land on /checkout/payment with no error?",
+        "When does the cart show 'payment processing error' after Place order?"
+      ],
+      "anchors": [
+        "/cart",
+        "/checkout/payment",
+        "Mutation.authorizePayment"
+      ],
+      "scope": [
+        "checkout=cart-inline-payment",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
