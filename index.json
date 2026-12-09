@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T17:51:19.891Z",
-  "count": 2662,
+  "generated": "2026-12-09T17:54:10.883Z",
+  "count": 2663,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -3867,6 +3867,30 @@
         "store=b2b-store",
         "surface=xapi",
         "user=anonymous"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-10CA57B4",
+      "path": "entries/KB-10CA57B4.md",
+      "subject": "xAPI answers a revoked access token with HTTP 200 as Anonymous (me) and errors[] code Unauthorized on protected fields, never HTTP 401",
+      "question": "What HTTP status does POST /graphql return for a revoked access token after logout or /revoke/token?",
+      "questions": [
+        "Does the storefront /graphql return 401 for a token revoked by Logout?",
+        "How do I detect on xAPI that an access token was revoked?",
+        "Is a replayed access token after sign-out rejected with 401 on /graphql?"
+      ],
+      "anchors": [
+        "POST /graphql",
+        "Query.me",
+        "Query.orders",
+        "POST /revoke/token"
+      ],
+      "scope": [
+        "surface=xapi"
       ],
       "plane": "experiential",
       "status": "active",
@@ -27662,7 +27686,7 @@
       "status": "active",
       "trust": 6,
       "disputed": 1,
-      "contested": 1
+      "contested": 2
     },
     {
       "id": "KB-7568B90C",
@@ -29678,7 +29702,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 1
+      "disputed": 1,
+      "contested": 1
     },
     {
       "id": "KB-7DB10B1F",
@@ -37279,7 +37304,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -38934,7 +38959,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -51439,7 +51464,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
