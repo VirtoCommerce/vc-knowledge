@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T15:17:27.388Z",
-  "count": 2653,
+  "generated": "2026-12-09T15:34:07.475Z",
+  "count": 2654,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -8774,6 +8774,25 @@
       "trust": 1,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-25B28628",
+      "path": "entries/KB-25B28628.md",
+      "subject": "On vcst_qa the OtpSignInEmailNotification journal row is found but its body is redacted, so the sign-in code cannot be read (npm run email exits 3)",
+      "question": "Can the OTP sign-in code be read from the notification journal on vcst_qa for a disposable customer?",
+      "anchors": [
+        "POST /api/otp/request",
+        "POST /api/notifications/journal",
+        "/sign-in"
+      ],
+      "scope": [
+        "feature=otp-sign-in",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-25C32184",
