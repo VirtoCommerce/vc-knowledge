@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T22:53:56.996Z",
-  "count": 2684,
+  "generated": "2026-12-09T23:16:38.873Z",
+  "count": 2685,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -36897,6 +36897,28 @@
       "scope": [
         "surface=storefront-ui",
         "viewport=mobile"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-99AA124D",
+      "path": "entries/KB-99AA124D.md",
+      "subject": "Site Builder designer: concurrent saves of different sections auto-merge; overlapping sections open a per-section merge dialog",
+      "question": "Site Builder designer save conflict: two editors save the same page — are different sections auto-merged, and what happens when they changed the same sections?",
+      "questions": [
+        "What does Site Builder do when two users edit the same page at once?",
+        "Does a Site Builder save overwrite another editor's changes?",
+        "What choices does the Site Builder merge dialog offer?"
+      ],
+      "anchors": [
+        "/api/site-builder"
+      ],
+      "scope": [
+        "module=site-builder",
+        "surface=admin-ui"
       ],
       "plane": "experiential",
       "status": "active",
