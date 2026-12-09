@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T20:13:23.214Z",
-  "count": 2675,
+  "generated": "2026-12-09T20:25:35.423Z",
+  "count": 2677,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -2964,7 +2964,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -8559,6 +8559,26 @@
       "scope": [
         "endpoint=/graphql/sales-rep",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-2472BB96",
+      "path": "entries/KB-2472BB96.md",
+      "subject": "Browser Back on a category listing removes only the most recently applied facet and Forward restores it; chips and the facets URL parameter stay in sync",
+      "question": "What do browser Back and Forward do to facet filters on a storefront category listing?",
+      "questions": [
+        "Does pressing Back after applying two facets remove all filters or only the last one?",
+        "Is each facet click a separate browser history entry on a category page?"
+      ],
+      "anchors": [
+        "Query.products"
+      ],
+      "scope": [
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -32173,6 +32193,27 @@
       "scope": [
         "module=taskmanagement",
         "surface=platform-rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-8816D232",
+      "path": "entries/KB-8816D232.md",
+      "subject": "On a storefront category listing, Reset filters clears every facet and the price range from the URL and also unticks the default Show in stock checkbox",
+      "question": "What does the Reset filters button on a storefront category listing clear?",
+      "questions": [
+        "Does Reset filters on a category page remove the Show in stock filter too?",
+        "After Reset filters, does the category URL keep any facets parameter?",
+        "Why does a category show more results after Reset filters than on first load?"
+      ],
+      "anchors": [
+        "Query.products"
+      ],
+      "scope": [
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
