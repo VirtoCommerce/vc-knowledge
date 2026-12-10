@@ -7,7 +7,8 @@ questions:
   - text: Why does 'Some of the addresses are not valid' appear after Place order?
   - text: Does a failed save of the cart address to the address book block order creation?
   - text: Which characters does UpdateMemberAddresses reject in First Name?
-status: active
+status: superseded
+supersededBy: KB-1D490FB3
 appliesTo:
   - axis: store
     value: b2b-store

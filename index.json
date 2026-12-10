@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated": "2026-12-10T04:13:07.266Z",
+  "generated": "2026-12-10T04:34:19.713Z",
   "count": 2696,
   "entries": [
     {
@@ -6936,9 +6936,16 @@
       "path": "entries/KB-1D490FB3.md",
       "subject": "Place order from /cart as a personal user triggers UpdateMemberAddresses that returns 200 with a VALIDATION error while the order still completes",
       "question": "Does the storefront Place order flow call UpdateMemberAddresses, and can it fail without blocking the order?",
+      "questions": [
+        "Why does 'Some of the addresses are not valid' appear after Place order?",
+        "Does a failed save of the cart address to the address book block order creation?",
+        "Which characters does UpdateMemberAddresses reject in First Name?",
+        "What happens on Place order when the cart's new shipping address fails the profile (member) address validation?"
+      ],
       "anchors": [
         "/cart",
-        "Mutation.updateMemberAddresses"
+        "Mutation.updateMemberAddresses",
+        "Mutation.createOrderFromCart"
       ],
       "scope": [
         "surface=storefront-ui",
@@ -59121,7 +59128,10 @@
         "user=personal account"
       ],
       "plane": "experiential",
-      "status": "active",
+      "status": "superseded",
+      "supersededBy": [
+        "KB-1D490FB3"
+      ],
       "trust": 1,
       "disputed": 0
     },
@@ -59807,7 +59817,10 @@
         "surface=storefront-ui"
       ],
       "plane": "experiential",
-      "status": "active",
+      "status": "superseded",
+      "supersededBy": [
+        "KB-24540CAC"
+      ],
       "trust": 1,
       "disputed": 0
     },
