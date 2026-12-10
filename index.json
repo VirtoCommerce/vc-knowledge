@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-10T12:41:57.105Z",
-  "count": 2702,
+  "generated": "2026-12-10T12:48:58.499Z",
+  "count": 2705,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -7534,6 +7534,27 @@
       "disputed": 0
     },
     {
+      "id": "KB-1F36FF32",
+      "path": "entries/KB-1F36FF32.md",
+      "subject": "The storefront Invite members button on /company/members is gated by the permission xapi:my_organization:user:invite, not by storefront:user:invite or xapi:my_organization:edit",
+      "question": "Why is the Invite members button missing on /company/members for an Organization maintainer?",
+      "questions": [
+        "Which permission shows the Invite members button on the company members page?",
+        "Organization maintainer has storefront:user:invite but no Invite button - why?"
+      ],
+      "anchors": [
+        "/company/members",
+        "Query.pageContext"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-1F808A3D",
       "path": "entries/KB-1F808A3D.md",
       "subject": "With Store 3.1010.0-pr-186 (VCST-6324 fix), deleting an SEO row in the still-open store SEO list after a store Save marks the store blade dirty and the deletion persists on the next Save",
@@ -12706,6 +12727,28 @@
       "anchors": [
         "/account/purchase-requests",
         "Mutation.createPurchaseRequestFromDocuments"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-35F9B016",
+      "path": "entries/KB-35F9B016.md",
+      "subject": "On /company/members both the search box (searchPhrase) and the Role filter of Query.organization.contacts return 0 rows when the Member search index is stale, while the unfiltered roster lists every member",
+      "question": "Why does every search or role filter on /company/members return 'There are no results found'?",
+      "questions": [
+        "organization.contacts searchPhrase returns totalCount 0 but the unfiltered list has members",
+        "Company members role facet filter shows no results for a role members hold"
+      ],
+      "anchors": [
+        "/company/members",
+        "Query.organization.contacts"
       ],
       "scope": [
         "surface=storefront-ui",
@@ -56829,6 +56872,28 @@
       "scope": [
         "feature=product-configuration",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-ED059268",
+      "path": "entries/KB-ED059268.md",
+      "subject": "On vcptcore_stable, changeOrganizationContactRole with roleIds ['org-maintainer'] fails 'Role not found' because the platform Organization maintainer role there has a GUID id, so the storefront Change role dialog cannot grant Organization maintainer",
+      "question": "Why does Change role to Organization maintainer on /company/members fail with Role 'org-maintainer' not found?",
+      "questions": [
+        "ChangeOrganizationContactRole returns succeeded false Role not found",
+        "Storefront edit role cannot set Organization maintainer"
+      ],
+      "anchors": [
+        "/company/members",
+        "Mutation.changeOrganizationContactRole"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "surface=xapi"
       ],
       "plane": "experiential",
       "status": "active",
