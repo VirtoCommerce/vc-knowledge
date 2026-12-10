@@ -185,5 +185,11 @@ evidence:
     bodyHash: 9e8fee29dd1b
     who: Lenajava1
     note: "Lock leg only: a refresh token minted before POST /api/customer/organization-memberships/{id}/lock got 400 invalid_grant ID2018 'no longer valid', code-less, on the storefront switch to the locked org."
+  - method: observation
+    deployment: vcptcore_qa1
+    build: 18395f69047b73f5
+    at: 2026-12-07T20:53:04.624Z
+    by: session:8700d066
+    bodyHash: 9e8fee29dd1b
 ---
 On vcptcore_qa1 running VirtoCommerce.Customer 3.1030.0-pr-321-c54f (PR build of vc-module-customer#321), a disposable buyer with memberships in org A and org B signed in with organization_id=A on every call. For the otp_email grant (fresh code per scenario from POST /api/otp/request) and the password grant, results were identical. Both active: 200 with claim A. Removed from A: 200 with claim B. Locked in A: 200 with claim B. Membership Invited, Rejected or Deleted in A: 200 with claim B. Locked in both: 200 with no organization_id claim. Rejected in both: 400 invalid_grant, code user_is_rejected_in_organization. grant_type=refresh_token with organization_id=A while locked in A: 400 invalid_grant, code user_is_locked_in_organization, so an explicit switch still gets no fallback. Before the fix (3.1029.0) the removed-from-A otp_email case returned 400 invalid_grant; see KB-ED213173.

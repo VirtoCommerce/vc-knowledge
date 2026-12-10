@@ -1,0 +1,6 @@
+{"at":"2026-12-09T07:31:02.166Z","kind":"flush","ok":false,"attempts":1,"reason":"unreachable","code":"unreachable","who":"kutasinaelena"}
+{"at":"2026-12-09T07:31:40.477Z","kind":"flush","ok":false,"attempts":1,"reason":"denied","code":"bad-credentials","who":"kutasinaelena"}
+{"at":"2026-12-09T14:41:13.170Z","kind":"ask","q":"addOrUpdateCartShipment returns VALIDATION error when ClientAmountPolicy=Reject and the storefront sends shipment price (even equal to server price, even 0 for pickup)","verdict":"ambiguous","p":0.65,"f":{"idfCoverage":0.47,"sentenceStrength":0.17,"sentenceMargin":0.35,"margin":0.29},"shown":["KB-51601066","KB-CF3FAD18","KB-6AA0D7FB"],"state":"ambiguous","ms":2888,"rank":"verdict-1","via":"mcp","call":"toolu_0133VKjNkuHpmiQB5zFJsRcZ","topic":"cart client amount policy","deployment":"vcptcore_qa1","agent":"qa-frontend-expert","who":"kutasinaelena"}
+{"at":"2026-12-09T14:41:21.308Z","kind":"show","id":"KB-51601066","state":"answer","after":"2026-12-09T14:41:13.170Z","via":"mcp","call":"toolu_01VvD4zNCsNs7Lc3u71ffG6B","topic":"cart client amount policy","agent":"qa-frontend-expert","who":"kutasinaelena"}
+{"at":"2026-12-09T16:40:47.881Z","kind":"restart","why":"state-dropped","who":"kutasinaelena"}
+{"at":"2026-12-09T21:03:43.322Z","kind":"restart","why":"state-dropped","who":"kutasinaelena"}

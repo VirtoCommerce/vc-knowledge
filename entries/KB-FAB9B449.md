@@ -56,5 +56,13 @@ evidence:
     by: session:9b516c10
     bodyHash: f03fadf7cd33
     note: Picked the first listed location (620 Atlantic Ave) and pressed 'Pick up here'; Pickup point row shows the address only, no name. AddOrUpdateCartShipment sent pickupLocationId; response shipments[0].pickupLocation carries the name; Shipping cost $0.00. Switching to Pickup first set a server-default pickup point before any choice.
+  - method: observation
+    deployment: vcptcore_qa1
+    build: 18395f69047b73f5
+    conditions: theme=2.64.0-pr-2741-7d21-7d2118f1; role=personal customer
+    at: 2026-12-07T21:17:45.339Z
+    by: session:8700d066
+    bodyHash: f03fadf7cd33
+    note: Pickup point row showed '20 W 34th St, New York, 10082, United States' with no name; a keyword search showed the selected location first plus the match ('Showing 1 of 1').
 ---
 Signed-in personal user, B2B-store, ALCOE2300 in cart, Pickup selected, map-mode Pick points modal (Load more, 50 per page, 100 after one Load more). After choosing Chelsea Market from the second batch and pressing Pick up here, the Pickup point row reads '75 9th Ave, New York, New York, 10005, United States of America' - the name Chelsea Market is not shown anywhere on the cart. Shipping cost stays $0.00. Reopening the modal lists Chelsea Market first with its radio checked (51 radios: the selected one prepended to the first 50), the search box empty and no chips; typing a term that matches nothing (AGENT-TEST-Westside Mall) leaves only the selected location in the list, and the field's Clear button restores the 51 entries with no Reset search button.

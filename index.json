@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-10T04:13:07.266Z",
-  "count": 2696,
+  "generated": "2026-12-10T04:55:24.221Z",
+  "count": 2700,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -1172,6 +1172,29 @@
       "scope": [
         "module=virtocommerce.backuprestore",
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-05149674",
+      "path": "entries/KB-05149674.md",
+      "subject": "On vcptcore_stable the B2B-store cart offers only the manual 'Test payment method'; Authorize.Net is not available on /cart even though the AuthorizeNetPayment module is installed",
+      "question": "Which payment methods does the B2B-store cart offer on vcptcore_stable, and can Authorize.Net card payment be tested there?",
+      "questions": [
+        "Is Bank card (Authorize.Net) offered on /cart on vcptcore_stable?",
+        "Can the Authorize.Net inline card form be reproduced on the stable theme 2.51.4 stand?",
+        "What does availablePaymentMethods return for B2B-store on vcptcore_stable?"
+      ],
+      "anchors": [
+        "/cart",
+        "Query.cart"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -5860,7 +5883,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 6,
+      "trust": 7,
       "disputed": 0,
       "contested": 1
     },
@@ -7934,6 +7957,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-20DAD219",
+      "path": "entries/KB-20DAD219.md",
+      "subject": "With Stores.EmailVerificationRequired=true, a company registered via /sign-up is created locked until its email is verified, so the password grant answers 400 user_is_locked_out",
+      "question": "Can a user who just registered a company on /sign-up sign in immediately when the store requires email verification?",
+      "questions": [
+        "Why does a freshly registered storefront user get 'You have been blocked' on sign-in?",
+        "Does EmailVerificationRequired lock new registrants until they confirm their email?",
+        "What does POST /connect/token return for an unverified new registrant?"
+      ],
+      "anchors": [
+        "/sign-up",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "setting=stores.emailverificationrequired=true",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-20F8350F",
       "path": "entries/KB-20F8350F.md",
       "subject": "sendCustomerCommunication to a served org whose only member is the sending rep returns succeeded:false, pushSent:false, emailSent:false, warnings[0]=NoRecipients, errors[] empty",
@@ -9567,7 +9613,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -10965,7 +11011,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -13108,7 +13154,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -14194,7 +14240,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 9,
+      "trust": 10,
       "disputed": 0,
       "contested": 1
     },
@@ -20369,7 +20415,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -25245,7 +25291,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 11,
+      "trust": 12,
       "disputed": 0
     },
     {
@@ -28043,7 +28089,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 6,
+      "trust": 7,
       "disputed": 1,
       "contested": 2
     },
@@ -30632,7 +30678,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -34168,7 +34214,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -37329,7 +37375,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -42179,7 +42225,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -44740,7 +44786,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -51101,6 +51147,31 @@
       "disputed": 0
     },
     {
+      "id": "KB-D8157E8B",
+      "path": "entries/KB-D8157E8B.md",
+      "subject": "Datatrans Lightbox payment: \"Your transaction was declined: Invalid Datatrans response\" means Datatrans returned the transaction as failed; on the sandbox that comes from wrong test data, and a documented test card pays the order",
+      "question": "Why does authorizePayment for Datatrans return \"Your transaction was declined: Invalid Datatrans response\" after the Lightbox returns to the storefront?",
+      "questions": [
+        "Which test card works for Datatrans sandbox payments on the storefront?",
+        "What code does the Datatrans 3-D Secure challenge simulator accept?",
+        "Datatrans payment failed after Lightbox redirect, order stays New"
+      ],
+      "anchors": [
+        "/account/orders/{id}/payment",
+        "Mutation.authorizePayment"
+      ],
+      "scope": [
+        "environment=sandbox",
+        "mode=lightbox",
+        "payment-method=datatranspaymentmethod",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-D8185F8B",
       "path": "entries/KB-D8185F8B.md",
       "subject": "A client API key value already held by any key gets 400 \"This API key cannot be used…\" (no 500), concurrent saves of one value leave exactly one row, and the answer is identical for own vs another user's key",
@@ -51724,6 +51795,30 @@
       "scope": [
         "layer=deployment",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D9ED3F7A",
+      "path": "entries/KB-D9ED3F7A.md",
+      "subject": "A pickup location saved onto a cart whose shipment is still FixedRate stores the location id in customer preference CartShipmentLastAddress.FixedRate, after which every addOrUpdateCartShipment of that user fails with JSON_READER and /cart never finishes loading",
+      "question": "Why does Mutation.addOrUpdateCartShipment fail with errors[] code JSON_READER and /cart hang on a spinner?",
+      "questions": [
+        "What does JSON_READER on addOrUpdateCartShipment mean?",
+        "Why is /cart stuck loading after choosing a pickup point?",
+        "What is in CartShipmentLastAddress.FixedRate when cart shipment saves fail?"
+      ],
+      "anchors": [
+        "Mutation.addOrUpdateCartShipment",
+        "POST /api/customer-preferences/search",
+        "/cart"
+      ],
+      "scope": [
+        "feature=bopis",
+        "surface=xapi"
       ],
       "plane": "experiential",
       "status": "active",
@@ -53727,7 +53822,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0
     },
     {
@@ -60276,7 +60371,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -60475,7 +60570,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0
     },
     {
