@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated": "2026-12-10T04:18:31.924Z",
+  "generated": "2026-12-10T04:34:19.713Z",
   "count": 2696,
   "entries": [
     {
@@ -6939,7 +6939,8 @@
       "questions": [
         "Why does 'Some of the addresses are not valid' appear after Place order?",
         "Does a failed save of the cart address to the address book block order creation?",
-        "Which characters does UpdateMemberAddresses reject in First Name?"
+        "Which characters does UpdateMemberAddresses reject in First Name?",
+        "What happens on Place order when the cart's new shipping address fails the profile (member) address validation?"
       ],
       "anchors": [
         "/cart",
