@@ -48,5 +48,14 @@ evidence:
     bodyHash: 9756e759f882
     who: Lenajava1
     note: "2026-12-09 AUTH-002: personal sign-up -> /successful-registration; password sign-in at once -> /connect/token 200, name in header."
+  - method: observation
+    deployment: vcptcore_stable
+    build: 141e86395e4125fc
+    conditions: platform=3.1039.24; module:VirtoCommerce.ProfileExperienceApiModule=3.1009.7; store=B2B-store
+    at: 2026-12-10T12:56:22.009Z
+    by: session:6cb0e3fd
+    bodyHash: 9756e759f882
+    who: Dan-BV
+    note: "2026-12-10: personal sign-up -> /successful-registration 'check your mailbox'; password sign-in at once -> /connect/token 200, header shows name. Store setting not read on this stand."
 ---
 B2B-store with Stores.EmailVerificationEnabled=true and Stores.EmailVerificationRequired=false (read via GET /api/stores/B2B-store). A personal account registered on /sign-up lands on /successful-registration ('Registration completed ... check your mailbox to verify'). The security user reads back emailConfirmed=false, status Approved; its contact status is Approved (not Locked). Without confirming the email, signing in on /sign-in (password form) succeeds: POST /connect/token 200 and the header shows the user's name. So the verification mail is sent but sign-in is not gated on it.

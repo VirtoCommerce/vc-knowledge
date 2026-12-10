@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-10T12:48:58.499Z",
-  "count": 2705,
+  "generated": "2026-12-10T12:58:11.670Z",
+  "count": 2707,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -793,6 +793,27 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-035AE31B",
+      "path": "entries/KB-035AE31B.md",
+      "subject": "On customer module 3.1011.x (bundle v15), an organization member's 5th failed /sign-in gets POST /connect/token user_is_locked_out and the permanent 'You have been blocked' banner instead of the temporary-lockout message",
+      "question": "What does an organization member see on /sign-in after 5 failed password attempts on a stand without the VCST-5374 fix?",
+      "questions": [
+        "Which /connect/token code does an org user get on temporary lockout on bundle v15?",
+        "Is VCST-5374 fixed on the 3.1011 support line of vc-module-customer?"
+      ],
+      "anchors": [
+        "/sign-in",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -17740,6 +17761,27 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-49AFE642",
+      "path": "entries/KB-49AFE642.md",
+      "subject": "Storefront registration (Mutation.requestRegistration) on B2B-store accepts a password without a digit; the enforced policy is length 8, lowercase, uppercase, one unique char",
+      "question": "Does /sign-up registration require a digit in the password?",
+      "questions": [
+        "Which password rules does requestRegistration enforce?",
+        "Is 'NoNumber!' accepted as a password on /sign-up?"
+      ],
+      "anchors": [
+        "/sign-up",
+        "Mutation.requestRegistration"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -41231,7 +41273,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
