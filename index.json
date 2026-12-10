@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-10T12:37:36.520Z",
-  "count": 2700,
+  "generated": "2026-12-10T12:41:57.105Z",
+  "count": 2702,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -40529,6 +40529,23 @@
       "disputed": 0
     },
     {
+      "id": "KB-A9E04565",
+      "path": "entries/KB-A9E04565.md",
+      "subject": "With the VCST-7252 xProfile hotfix (3.1009.7, bundle v15) the storefront company members page and dashboard still render for a single-organization maintainer",
+      "question": "Does the storefront /company/members page still work after the VCST-7252 hotfix makes xProfile root organizations/contacts queries NOT_SUPPORTED?",
+      "anchors": [
+        "/company/members",
+        "/account/dashboard"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-A9F4CF19",
       "path": "entries/KB-A9F4CF19.md",
       "subject": "On /admin/mcp, answering the reset_platform_cache input_required question with action accept runs the reset once and audits one Succeeded row; the question round is not audited",
@@ -60731,6 +60748,29 @@
       "status": "active",
       "trust": 1,
       "disputed": 1
+    },
+    {
+      "id": "KB-FBC549B3",
+      "path": "entries/KB-FBC549B3.md",
+      "subject": "Customer module 3.1011.4 (bundle v15) registers no Customer.OrganizationRolesWhitelist / Customer.MembershipRolesWhitelist settings and has no Customer > Roles settings group",
+      "question": "Are the Customer organization/membership roles whitelist settings available on bundle v15 (Customer 3.1011.4)?",
+      "questions": [
+        "Does Admin Settings > Customer show a Roles group on stable bundle v15?",
+        "Is VCST-5239 roles whitelist deployed on vcptcore stable?"
+      ],
+      "anchors": [
+        "GET /api/platform/settings/modules/VirtoCommerce.Customer",
+        "GET /api/platform/settings/{id}"
+      ],
+      "scope": [
+        "auth=admin",
+        "surface=admin-spa",
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-FBDCC7A5",
