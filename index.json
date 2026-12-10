@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-09T23:16:38.873Z",
-  "count": 2685,
+  "generated": "2026-12-10T04:13:07.266Z",
+  "count": 2696,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -3613,6 +3613,26 @@
       "disputed": 0
     },
     {
+      "id": "KB-0EABB292",
+      "path": "entries/KB-0EABB292.md",
+      "subject": "On /cart each line's 'In stock' chip renders an inline svg with id=\"icon\", so the page holds duplicate ids (one per cart line)",
+      "question": "Are element ids unique on the storefront /cart page?",
+      "questions": [
+        "Does the cart page have duplicate id attributes?",
+        "Why does the unique-id check fail on /cart?"
+      ],
+      "anchors": [
+        "/cart"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-0ECE802D",
       "path": "entries/KB-0ECE802D.md",
       "subject": "Every order email (created, cancelled, status/payment/shipment changed, paid, sent) goes To the first non-empty order address email; the customer's contact/account email is only the fallback",
@@ -4827,7 +4847,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0
     },
     {
@@ -6926,7 +6946,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -7612,7 +7632,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -8604,6 +8624,30 @@
       "scope": [
         "endpoint=/graphql/sales-rep",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-24540CAC",
+      "path": "entries/KB-24540CAC.md",
+      "subject": "With Authorize.Net on /cart, a Luhn-invalid card number shows no error; Place order creates an unpaid order and routes silently to /checkout/payment",
+      "question": "What happens when a buyer enters an invalid (Luhn-failing) card number in the Authorize.Net form on /cart and clicks Place order?",
+      "questions": [
+        "Does the Authorize.Net card form validate the card number checksum before Place order?",
+        "Is an order created when the Authorize.Net card number is invalid?",
+        "Does the storefront show an error for an invalid Authorize.Net card number?"
+      ],
+      "anchors": [
+        "/cart",
+        "Mutation.createOrderFromCart",
+        "/checkout/payment"
+      ],
+      "scope": [
+        "payment=authorize-net",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -13556,7 +13600,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -21118,7 +21162,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -21304,7 +21348,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 6,
+      "trust": 7,
       "disputed": 0
     },
     {
@@ -23074,6 +23118,30 @@
       "scope": [
         "feature=oauth-refresh-token",
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-5F6C0FB9",
+      "path": "entries/KB-5F6C0FB9.md",
+      "subject": "With the storefront in fr or de, the Datatrans sandbox lightbox renders its own labels in that language, but its footer 'Secure payment by Datatrans' and the embedded PayPal button ('Debit or Credit Card', 'Pay Later') stay English.",
+      "question": "Is every label in the Datatrans lightbox translated when the storefront locale is French or German?",
+      "questions": [
+        "Does the Datatrans payment window follow the storefront language?",
+        "Which strings stay English in the Datatrans lightbox under fr/de?"
+      ],
+      "anchors": [
+        "/account/orders/{id}/payment",
+        "/checkout/payment"
+      ],
+      "scope": [
+        "environment=sandbox",
+        "locale=fr,de",
+        "payment=datatrans",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -26066,7 +26134,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -28670,7 +28738,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -32040,7 +32108,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -34819,6 +34887,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-915F0E99",
+      "path": "entries/KB-915F0E99.md",
+      "subject": "POST /api/sql-queries rejects a connectionStringName that is omitted or not listed by database-information with HTTP 400",
+      "question": "What does POST /api/sql-queries return when connectionStringName is omitted or is not one of the names GET /api/sql-queries/database-information lists?",
+      "questions": [
+        "Which connection names can a SQL query be saved with?",
+        "Does creating a SQL query without connectionStringName return 500 or 400?",
+        "Does POST /api/sql-queries with an existing id overwrite the record?"
+      ],
+      "anchors": [
+        "POST /api/sql-queries",
+        "PUT /api/sql-queries",
+        "POST /api/sql-queries/execute-preview",
+        "GET /api/sql-queries/database-information"
+      ],
+      "scope": [
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-916191D9",
       "path": "entries/KB-916191D9.md",
       "subject": "Schedule call on a sales rep's customer page opens a Schedule call popup prefilled with Title Call, that customer, no due date and 9:00 AM, and saves a Call task linked to the customer",
@@ -35178,7 +35270,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0,
       "contested": 1
     },
@@ -35340,7 +35432,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-93DF5113",
@@ -37342,7 +37435,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -37379,7 +37472,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 6,
+      "trust": 7,
       "disputed": 0
     },
     {
@@ -37824,7 +37917,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -38867,7 +38960,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -39275,6 +39368,29 @@
       "scope": [
         "principal=admin",
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-A5079FD3",
+      "path": "entries/KB-A5079FD3.md",
+      "subject": "On /checkout/payment, Datatrans Pay now opens a sandbox lightbox iframe (datatransPaymentFrame) that can take ~50 s to render; a frictionless Mastercard then returns automatically to /account/orders/{id}/payment?datatransTrxId=… with Payment successful and status Processing.",
+      "question": "What happens after Pay now with Bank card (Datatrans) on /checkout/payment?",
+      "questions": [
+        "Where does Datatrans return the buyer after payment?",
+        "Is the Datatrans lightbox visible in the Playwright accessibility snapshot?"
+      ],
+      "anchors": [
+        "/checkout/payment",
+        "/account/orders/{id}/payment"
+      ],
+      "scope": [
+        "environment=sandbox",
+        "payment=datatrans",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -42520,7 +42636,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -47731,7 +47847,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -49568,7 +49684,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -55506,6 +55622,22 @@
       "disputed": 0
     },
     {
+      "id": "KB-E9DB430F",
+      "path": "entries/KB-E9DB430F.md",
+      "subject": "A back-office Manager user with no contact lands on /403 after storefront password sign-in",
+      "question": "What happens on the storefront when a back-office Manager user (not administrator, no contact, no store) signs in with email and password, and which GraphQL operation returns Forbidden?",
+      "anchors": [
+        "/403"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-E9DE91F6",
       "path": "entries/KB-E9DE91F6.md",
       "subject": "The storefront sales-rep customer profile fires two identical SalesRepCustomer queries per page mount",
@@ -55807,6 +55939,33 @@
       "trust": 2,
       "disputed": 0,
       "resolved": 1
+    },
+    {
+      "id": "KB-EAAA5702",
+      "path": "entries/KB-EAAA5702.md",
+      "subject": "POST /api/otp/request refuses a Manager user that has no contact (memberId) with user_cannot_login_in_store, whatever its StoreId; a Manager with a contact gets the code",
+      "question": "Can a back-office Manager with no contact request a one-time sign-in code on the storefront?",
+      "questions": [
+        "Why does the storefront OTP form say Access denied. You cannot sign in to the current store for a Manager",
+        "Does OTP sign-in need the user to have a contact",
+        "OTP request user_cannot_login_in_store for a user without a member"
+      ],
+      "concepts": [
+        "otp",
+        "sign-in"
+      ],
+      "anchors": [
+        "POST /api/otp/request",
+        "/sign-in"
+      ],
+      "scope": [
+        "surface=rest",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-EACB5F0A",
@@ -58564,6 +58723,28 @@
       "disputed": 0
     },
     {
+      "id": "KB-F38C0631",
+      "path": "entries/KB-F38C0631.md",
+      "subject": "On the vcst_qa Datatrans sandbox, Mastercard 5123456789012346 (12/29, CVV 100) authorizes frictionless with no 3-D Secure OTP prompt, so it cannot drive OTP-challenge cases.",
+      "question": "Does Datatrans test card 5123456789012346 trigger an OTP challenge on the storefront payment page?",
+      "questions": [
+        "Which Datatrans sandbox card triggers the 3DS OTP prompt?",
+        "Why does the Datatrans OTP case never see an OTP field?"
+      ],
+      "anchors": [
+        "/account/orders/{id}/payment"
+      ],
+      "scope": [
+        "environment=sandbox",
+        "payment=datatrans",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-F39ECA1A",
       "path": "entries/KB-F39ECA1A.md",
       "subject": "Locking the platform account does not lock the user's organization membership; the two lock flags are independent",
@@ -58920,6 +59101,31 @@
       "disputed": 0
     },
     {
+      "id": "KB-F54CAFCD",
+      "path": "entries/KB-F54CAFCD.md",
+      "subject": "Place order on /cart calls UpdateMemberAddresses to save a new cart address to the profile; if the member-address validator rejects the first name, a 'Some of the addresses are not valid' toast shows but createOrderFromCart still runs and the order is created",
+      "question": "What happens on Place order when the cart's new shipping address fails the profile (member) address validation?",
+      "questions": [
+        "Why does 'Some of the addresses are not valid' appear after Place order?",
+        "Does a failed save of the cart address to the address book block order creation?",
+        "Which characters does UpdateMemberAddresses reject in First Name?"
+      ],
+      "anchors": [
+        "/cart",
+        "Mutation.updateMemberAddresses",
+        "Mutation.createOrderFromCart"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=storefront-ui",
+        "user=personal account"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-F57D86E8",
       "path": "entries/KB-F57D86E8.md",
       "subject": "The emailed MFA code stays valid at least 8.5 minutes and is refused as invalid_code by about 9 minutes, before the 10-minute two-factor ticket expires",
@@ -58979,7 +59185,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0,
       "contested": 1
     },
@@ -59586,6 +59792,23 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-F85BE381",
+      "path": "entries/KB-F85BE381.md",
+      "subject": "The Authorize.Net inline card form on /cart does not reject a Luhn-invalid card number: no inline error and Place order enables",
+      "question": "/cart Bank card (Authorize.Net) inline form: is a Luhn-invalid card number rejected client-side with an inline error before Place order?",
+      "anchors": [
+        "/cart"
+      ],
+      "scope": [
+        "payment=authorize-net",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -60584,6 +60807,28 @@
         "grant=mfa",
         "kind=wrong-code-limit",
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-FD08AA02",
+      "path": "entries/KB-FD08AA02.md",
+      "subject": "On /checkout/payment, retrying a declined Skyflow saved-card payment within ~2 minutes fails as a gateway duplicate transaction (11); the same retry after ~2 minutes succeeds on the same order.",
+      "question": "Can a buyer retry a declined Skyflow card payment on /checkout/payment immediately?",
+      "questions": [
+        "Why does Skyflow retry after decline go to /checkout/payment/failure?",
+        "What does authorizePayment return when a Skyflow payment is retried right after a decline?"
+      ],
+      "anchors": [
+        "/checkout/payment",
+        "Mutation.authorizePayment"
+      ],
+      "scope": [
+        "payment=skyflow",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
