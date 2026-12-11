@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-11T16:29:35.419Z",
-  "count": 2716,
+  "generated": "2026-12-11T16:51:26.016Z",
+  "count": 2717,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -21747,7 +21747,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-588D169F",
@@ -61277,6 +61278,28 @@
       ],
       "scope": [
         "payment=skyflow",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-FD2278A3",
+      "path": "entries/KB-FD2278A3.md",
+      "subject": "Storefront password sign-in with MFA: a code entered after its 5-minute lifetime returns the buyer to Sign in with \"The code has expired. Request a new one.\" and does not count as a failed attempt",
+      "question": "What does the storefront show when an MFA code older than 5 minutes is entered after a password sign-in, and is it counted as a wrong attempt?",
+      "questions": [
+        "storefront MFA code_expired message",
+        "does an expired MFA code use one of the three attempts",
+        "what happens on /sign-in when the emailed MFA code has expired"
+      ],
+      "anchors": [
+        "/sign-in",
+        "POST /connect/token"
+      ],
+      "scope": [
         "surface=storefront-ui"
       ],
       "plane": "experiential",
