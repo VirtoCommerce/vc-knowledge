@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-11T14:21:19.232Z",
-  "count": 2714,
+  "generated": "2026-12-11T14:43:14.940Z",
+  "count": 2715,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -59586,6 +59586,27 @@
       ],
       "scope": [
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-F5A49BF0",
+      "path": "entries/KB-F5A49BF0.md",
+      "subject": "Admin SPA code screen: an expired code shows \"That code has expired. Request a new one.\" and keeps the screen with Resend; the 3rd wrong code shows \"Too many incorrect codes. Wait a few minutes and sign in again.\" and removes the code field",
+      "question": "What does the Admin SPA #!/sign-in-code screen show for an expired MFA code and after the third wrong code?",
+      "questions": [
+        "How does the Backoffice sign-in code screen handle code_expired?",
+        "What does the Admin sign-in show when the MFA wrong-code limit is reached?",
+        "Does the Backoffice show the remaining wait after too many wrong codes?"
+      ],
+      "anchors": [
+        "POST /connect/token"
+      ],
+      "scope": [
+        "surface=admin-ui"
       ],
       "plane": "experiential",
       "status": "active",
