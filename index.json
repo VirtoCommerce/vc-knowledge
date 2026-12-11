@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-10T12:58:11.670Z",
-  "count": 2707,
+  "generated": "2026-12-11T06:40:32.695Z",
+  "count": 2708,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -13711,6 +13711,27 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-3A46A2C8",
+      "path": "entries/KB-3A46A2C8.md",
+      "subject": "Admin Shell role permissions grid shows an unscoped scopable permission as \"Not limited (click to add scopes)\"; classic role details shows \"not limited (applies to everything)\"",
+      "question": "Admin Shell /security/role permissions grid Scopes column text for an unscoped platform:security:update:role permission — what does it read, and does it match the classic admin?",
+      "questions": [
+        "What does the Admin Shell role details Scopes cell say when a permission has no assigned scopes?",
+        "Do classic admin and Admin Shell word an empty permission scope the same way in role details?"
+      ],
+      "anchors": [
+        "/security/role",
+        "GET /api/platform/security/roles"
+      ],
+      "scope": [
+        "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
