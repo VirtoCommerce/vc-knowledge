@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-11T13:07:43.452Z",
-  "count": 2711,
+  "generated": "2026-12-11T14:21:19.232Z",
+  "count": 2714,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -13663,6 +13663,32 @@
       "scope": [
         "module=sales-rep",
         "role=sales-rep",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-3A057F26",
+      "path": "entries/KB-3A057F26.md",
+      "subject": "The 3rd wrong MFA code already answers code_attempts_exceeded with lockoutSecondsRemaining ≈600, counted per user across tickets; every MFA step is refused until the wait ends, and a correct code before that clears the count",
+      "question": "What does POST /connect/token grant_type=mfa answer on the third wrong code, and what happens until the wait ends?",
+      "questions": [
+        "How many wrong MFA codes before code_attempts_exceeded?",
+        "Does code_attempts_exceeded say how long to wait?",
+        "Are wrong MFA codes counted per two-factor token or per user?",
+        "Can a correct MFA code sign in during the wrong-code wait?",
+        "Can parallel wrong MFA codes get past the attempt limit?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "Mutation.updateMfaOrganizationMode",
+        "Mutation.requestMfaChangeCode"
+      ],
+      "scope": [
+        "surface=rest",
         "surface=xapi"
       ],
       "plane": "experiential",
@@ -28768,6 +28794,31 @@
       "disputed": 0
     },
     {
+      "id": "KB-780BAC96",
+      "path": "entries/KB-780BAC96.md",
+      "subject": "An MFA email code is accepted for 5 minutes; after that the mfa grant and xAPI updateMfaOrganizationMode answer code_expired, which costs no wrong-code attempt and is logged as CodeExpired",
+      "question": "What does POST /connect/token grant_type=mfa answer for a code older than CodeLifetime, and does it count as a wrong attempt?",
+      "questions": [
+        "How long is an MFA sign-in code valid?",
+        "Does an expired MFA code spend one of the wrong-code attempts?",
+        "What error does updateMfaOrganizationMode return for an expired change code?",
+        "What sign-in log reason is recorded for an expired MFA code?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "Mutation.updateMfaOrganizationMode",
+        "POST /api/platform/security/sign-in-log/search"
+      ],
+      "scope": [
+        "surface=rest",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-78188952",
       "path": "entries/KB-78188952.md",
       "subject": "When every organization membership of a multi-org contact is locked, a fresh password sign-in lands with no organization in context and /account/dashboard renders normally, with no /403; both switcher options are disabled and neither is selected",
@@ -39349,6 +39400,28 @@
         "component=select-address-modal",
         "role=organization member",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-A451ED9B",
+      "path": "entries/KB-A451ED9B.md",
+      "subject": "Store-level MultiFactorAuthentication.StoreMode=Enabled alone (global off) makes the admin's REST password grant answer lockout_disabled when the admin has lockout disabled, while the Admin SPA cookie sign-in still works",
+      "question": "Does enabling MFA on one store (not globally) affect the back-office admin's POST /connect/token password grant?",
+      "questions": [
+        "Can a store MFA mode lock the admin out of the REST API?",
+        "Is the Admin SPA sign-in affected by a store StoreMode=Enabled?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "PUT /api/stores"
+      ],
+      "scope": [
+        "surface=admin-ui",
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
