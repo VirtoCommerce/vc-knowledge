@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-11T06:40:32.695Z",
-  "count": 2708,
+  "generated": "2026-12-11T06:52:25.431Z",
+  "count": 2709,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -48373,6 +48373,32 @@
       "trust": 1,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-CBC0CBE9",
+      "path": "entries/KB-CBC0CBE9.md",
+      "subject": "A role permission scope saved over REST without a type is stored as type \"PermissionScope\"; both admins' scope editors read it as \"all\" and an unchanged OK/Apply + Save drops it",
+      "question": "PUT /api/platform/security/roles platform:security:update:role assignedScope without type — what is it stored as, and how do the admin scope editors treat it?",
+      "questions": [
+        "What happens to a permission scope with no type when the role is opened in the admin scope editor and saved?",
+        "Does the admin UI keep an untyped assigned scope on a role permission?"
+      ],
+      "concepts": [
+        "permission",
+        "platform-role"
+      ],
+      "anchors": [
+        "PUT /api/platform/security/roles",
+        "/security/role"
+      ],
+      "scope": [
+        "surface=admin-ui",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-CBC27C31",
