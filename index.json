@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-11T14:43:14.940Z",
-  "count": 2715,
+  "generated": "2026-12-11T16:29:35.419Z",
+  "count": 2716,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -23735,6 +23735,27 @@
       ],
       "scope": [
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-618441AB",
+      "path": "entries/KB-618441AB.md",
+      "subject": "A Backoffice Manager with Identity twoFactorEnabled=true gets the #!/sign-in-code screen after the password on #!/login even with global MultiFactorAuthentication.Enabled off",
+      "question": "Does a Manager with twoFactorEnabled=true get the Backoffice sign-in code screen when global MultiFactorAuthentication.Enabled is off?",
+      "questions": [
+        "Can per-user 2FA trigger the Backoffice MFA code step without enabling global MFA?",
+        "How do I reach the Backoffice #!/sign-in-code screen without changing the global MFA setting?"
+      ],
+      "anchors": [
+        "POST /connect/token"
+      ],
+      "scope": [
+        "surface=admin-ui",
+        "user-flag=twofactorenabled"
       ],
       "plane": "experiential",
       "status": "active",
