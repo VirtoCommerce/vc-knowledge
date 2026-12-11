@@ -1,1 +1,2 @@
 {"at":"2026-12-10T09:13:44.677Z","kind":"flush","entries":0,"lines":7,"swept":["7407763f.jsonl"],"retries":0,"ok":true,"convertedToConfirm":0,"who":"Dan-BV"}
+{"at":"2026-12-10T13:06:41.794Z","kind":"restart","why":"state-dropped","who":"Dan-BV"}
