@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-11T07:07:43.154Z",
-  "count": 2709,
+  "generated": "2026-12-11T07:13:09.812Z",
+  "count": 2710,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -29505,6 +29505,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-7B074C28",
+      "path": "entries/KB-7B074C28.md",
+      "subject": "A platform:security:update:role scope stored with type \"PermissionScope\" (sent without a type) limits nothing: its holder can assign any role",
+      "question": "Does the server enforce a platform:security:update:role assignedScope of type PermissionScope (saved without a type) when the holder assigns roles via PUT /api/platform/security/users?",
+      "questions": [
+        "Is an untyped role scope on update:role enforced?",
+        "PermissionScope type scope on platform:security:update:role — does the holder behave as unscoped?",
+        "Why can a user with a scoped update:role still assign roles outside the scope?"
+      ],
+      "anchors": [
+        "PUT /api/platform/security/users",
+        "PUT /api/platform/security/roles"
+      ],
+      "scope": [
+        "permission=platform:security:update:role",
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
