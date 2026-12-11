@@ -1,0 +1,2 @@
+{"at":"2026-12-11T07:02:47.571Z","kind":"restart","why":"state-dropped","who":"Lenajava1"}
+{"at":"2026-12-11T07:02:47.708Z","kind":"flush","entries":0,"lines":3,"swept":["cffb17e1.jsonl"],"retries":0,"ok":true,"convertedToConfirm":0,"who":"Lenajava1"}
