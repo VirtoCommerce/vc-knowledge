@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-11T07:13:09.812Z",
-  "count": 2710,
+  "generated": "2026-12-11T13:07:43.452Z",
+  "count": 2711,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -61099,6 +61099,27 @@
       "scope": [
         "module=site-builder",
         "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-FCFB8E27",
+      "path": "entries/KB-FCFB8E27.md",
+      "subject": "On Notifications 3.1026.0 a fresh MfaSignInEmailNotification journal row is redacted at once, so a test cannot read the MFA sign-in code from the journal",
+      "question": "How can a test read the emailed MFA sign-in code when the notification journal body is redacted?",
+      "questions": [
+        "Can readLatestMfaCode still find the MFA code in POST /api/notifications/journal after content isolation?",
+        "Is a MfaSignInEmailNotification body readable in the journal within the sensitive retention window?"
+      ],
+      "anchors": [
+        "POST /api/notifications/journal",
+        "GET /api/notifications/journal/{id}"
+      ],
+      "scope": [
+        "surface=rest"
       ],
       "plane": "experiential",
       "status": "active",
