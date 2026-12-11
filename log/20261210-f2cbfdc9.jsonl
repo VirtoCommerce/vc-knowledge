@@ -8,3 +8,6 @@
 {"at":"2026-12-10T07:31:00.556Z","kind":"show","id":"KB-19F3D66A","state":"answer","verify":true,"via":"mcp","call":"toolu_01PYr63RHi3k7iXAYQrJnkhQ","topic":"mobile organizations menu error handling","who":"Lenajava1","agent":"main"}
 {"at":"2026-12-10T07:31:10.103Z","kind":"dispute","id":"KB-19F3D66A","deployment":"vcst_qa","build":"9ca7cb25b2cd03a6","client":"d4f5ea18","via":"mcp","call":"toolu_01BcEss1H5ujo7PDXGKL3tio","topic":"mobile organizations menu error handling","who":"Lenajava1","agent":"main"}
 {"at":"2026-12-10T07:31:29.977Z","kind":"flush","entries":0,"lines":7,"swept":[],"retries":1,"ok":true,"convertedToConfirm":0,"who":"Lenajava1"}
+{"at":"2026-12-10T07:34:36.150Z","kind":"show","id":"KB-24469A0C","state":"answer","verify":true,"via":"mcp","call":"toolu_0198foVCtrZEa7nYsBmuJJrj","topic":"org switch refused grant sign-out","who":"Lenajava1","agent":"other"}
+{"at":"2026-12-10T07:34:36.369Z","kind":"show","id":"KB-D59DDAAD","state":"answer","verify":true,"via":"mcp","call":"toolu_01Cg6Cp7Vaxb186ZgWYMUrXD","topic":"org switch refused grant sign-out","who":"Lenajava1","agent":"other"}
+{"at":"2026-12-10T07:34:36.624Z","kind":"show","id":"KB-3CBA0D5F","state":"answer","verify":true,"via":"mcp","call":"toolu_01G7qJdfmkH6qAnorDENvDCc","topic":"org switch refused grant sign-out","who":"Lenajava1","agent":"other"}
