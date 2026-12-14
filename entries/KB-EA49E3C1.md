@@ -26,5 +26,14 @@ evidence:
     at: 2026-12-14T11:16:32.693Z
     by: session:c66a22dd
     who: ivan-kalachikov
+  - method: observation
+    deployment: vcst_dev
+    build: 09e2e382c8a08210
+    conditions: theme=3.5.0-pr-55-e04d-e04d5986; store=B2B-store; auth=guest; browser=edge
+    at: 2026-12-14T14:06:03.746Z
+    by: session:c66a22dd
+    bodyHash: 94c73c365679
+    who: ivan-kalachikov
+    note: "Still on the e04d5986 redeploy: every guest load of / and /printers logs a 404 for mf-manifest.json?v=8DF4FAF162FC400 on the storefront origin."
 ---
 GetStorePlugins for B2B-store returns one plugin, sales-rep 3.1031.0, entry path /modules/$(VirtoCommerce.SalesRep)/plugins/vc-frontend/remoteEntry.js with hash 8DF4FAF162FC400 (no sections in its contributions: routes, a header menu item, a slot). On every load the storefront requests GET <storefront origin>/modules/$(VirtoCommerce.SalesRep)/plugins/vc-frontend/mf-manifest.json?v=8DF4FAF162FC400 and gets the storefront web server's 404 page; remoteEntry.js is never requested, no app-level console message. The same paths answer 200 on the platform host (mf-manifest.json 6277 bytes, remoteEntry.js 21378 bytes) and 404 on the storefront host with and without ?v=; other storefront-host paths such as /connect/token are proxied. The loader only accepts same-origin entries. Proxying /modules/* to the platform host in this browser only, the storefront loaded mf-manifest.json?v=8DF4FAF162FC400, then remoteEntry.js?v=8DF4FAF162FC400 and the plugin's chunks, all 200, no console errors.

@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-14T14:05:53.389Z",
-  "count": 2739,
+  "generated": "2026-12-14T14:07:22.379Z",
+  "count": 2740,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -28166,6 +28166,31 @@
         "component=vcstatwidget",
         "surface=storefront-ui",
         "viewport=375"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-74203721",
+      "path": "entries/KB-74203721.md",
+      "subject": "The vc-frontend-next load-time footer shift is not introduced by the upstream 2.64.0 merge: pre-merge Next scores 0.226-0.240 on the home page at 1440x900, the merged build 0.199-0.203",
+      "question": "Did the vc-frontend-next merge of upstream 2.64.0 (3.5.0-pr-55) introduce or grow the footer layout shift on initial load?",
+      "questions": [
+        "Is the vc-frontend-next home page CLS from the footer a regression of 3.5.0?",
+        "What CLS does a pre-merge vc-frontend-next build score on the home page at 1440x900?",
+        "Why is the footer layout shift on vc-frontend-next exactly 0.19?"
+      ],
+      "anchors": [
+        "/pages/matcher/matcher.vue",
+        "/shared/layout/components/main-layout/main-layout.vue"
+      ],
+      "scope": [
+        "auth=guest",
+        "surface=storefront-ui",
+        "theme=vc-frontend-next",
+        "viewport=1440x900"
       ],
       "plane": "experiential",
       "status": "active",
