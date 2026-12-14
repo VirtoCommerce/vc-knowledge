@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-14T14:04:22.736Z",
-  "count": 2738,
+  "generated": "2026-12-14T14:05:53.389Z",
+  "count": 2739,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -46128,7 +46128,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -57916,6 +57916,34 @@
       "trust": 1,
       "disputed": 0,
       "contested": 2
+    },
+    {
+      "id": "KB-EDFF73A1",
+      "path": "entries/KB-EDFF73A1.md",
+      "subject": "On platform builds with vc-platform#3191, an operator whose loginOnBehalf comes only from an organization-scoped role is refused by the impersonate grant for every target, own-organization members included; this is the documented scoped-permission rule, not an organization check",
+      "question": "Why does an organization maintainer get 403 insufficient_access from POST /connect/token grant_type=impersonate when logging in on behalf of a member of its own organization?",
+      "questions": [
+        "Is the 403 on Login on behalf from Company members for an org-scoped operator a bug or by design?",
+        "Does an org-scoped loginOnBehalf role allow impersonating colleagues of the same organization after the scoped login-on-behalf change?",
+        "Which loginOnBehalf scopes does the impersonate grant accept on the platform?",
+        "Why does Company members Login on behalf end on /403 Access denied?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "/company/members",
+        "/account/impersonate/{id}",
+        "GET /api/platform/security/permissions"
+      ],
+      "scope": [
+        "grant=impersonate",
+        "role=organization-scoped",
+        "surface=rest",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-EE07BAC6",
