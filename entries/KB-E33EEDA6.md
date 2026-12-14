@@ -1,0 +1,31 @@
+---
+id: KB-E33EEDA6
+subject: On vc-frontend-next 3.5.0 at 1440 a search with zero results re-sends SearchProducts in an endless loop (first=20 and first=16 alternating, ~7 per second) and USD never leaves the skeleton state
+plane: experiential
+question: What happens on /search when the query returns no products on vc-frontend-next at desktop width?
+questions:
+  - text: Does a zero-result search show an empty state on vc-frontend-next?
+  - text: Why does /search keep sending SearchProducts requests?
+  - text: Does the catalog page size 16/20 oscillate when there are no results?
+status: active
+appliesTo:
+  - axis: surface
+    value: storefront-ui
+  - axis: theme
+    value: vc-frontend-next
+  - axis: viewport
+    value: desktop
+anchors:
+  - coordinate: /search
+  - coordinate: Query.products
+evidence:
+  - method: observation
+    deployment: vcst_dev
+    build: f92bfc6a9b7754c3
+    conditions: theme=3.5.0-pr-55-8ba8-8ba81ecd (vc-frontend-next); platform=3.1112.0; store=B2B-store; viewport=1440x900
+    defect: suspected
+    at: 2026-12-14T11:22:14.125Z
+    by: session:c66a22dd
+    who: ivan-kalachikov
+---
+vcst_dev, theme 3.5.0-pr-55 (Next), Chromium 1440x900, signed-in buyer. /search?q=zzqqxxnothing (and q=xerox in EUR, where those items have no EUR price): Query.products (operation SearchProducts, filter 'category.subtree:<id> price.<CUR>:(0 TO) inStock_variations:true') returns totalCount 0 with no errors, and is re-sent continuously: 42-45 requests per 6-8 s, variables identical except first alternating 20/16. In USD the page stays on product skeletons with 'Your search for ... returned the following' and never shows the empty state; in EUR it showed 'Sorry, your search ... didn't return any results' while the loop continued. A search with results (q=printer, q=xerox USD) sends no repeat. Source: category.vue itemsPerPage = getRowAlignedPageSize(gridColumns, 16) from useCatalogGridColumns (listing width -> 4 cols=16, 5 cols=20), refetching when the page size changes.

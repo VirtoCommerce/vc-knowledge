@@ -36,5 +36,14 @@ evidence:
     contradicts: true
     contested: theme 2.64.0-alpha.2728 vs 2.64.0-pr-2701-be3f-be3fba7d; platform 3.1111.0 vs 3.1109.0; theme 2.64.0-alpha.2728 vs 2.64.0-pr-2701-be3f-be3fba7d; virtocommerce.orders 3.1026.0 vs 3.1025.0-pr-516-4640; virtocommerce.profileexperienceapimodule 3.1031.0 vs 3.1030.0; …
     note: "2026-12-09 theme 2.64.0-alpha.2728 (1440x900 and 1920x1080), single-org Organization maintainer: in menu 'Account sections' the FIRST column wrapper holds Purchasing (8 rows) AND Marketing (Coupons & promotions, Notifications), left edge x=882; the SECOND column holds only Corporate and User (x=1138). The header order part of the entry still held (Orders, Alerts, Cart, Preferences, avatar, Organizations last for multi-org only), only the column placement of Marketing differs."
+  - method: observation
+    deployment: vcst_dev
+    build: f92bfc6a9b7754c3
+    conditions: theme=3.5.0-pr-55-8ba8-8ba81ecd (vc-frontend-next); platform=3.1112.0; store=B2B-store
+    at: 2026-12-14T11:21:41.545Z
+    by: session:c66a22dd
+    bodyHash: 26a4bf285bd6
+    who: ivan-kalachikov
+    note: "Held on vc-frontend-next 3.5.0-pr-55 (upstream 2.64.0 merged), 1440: bottom header Bulk order, Lists, Orders, Alerts, Cart, Preferences pill, account avatar, then organizations-button only for a 2-org buyer. Account menu dialog: head link to /account/dashboard with name + current org, Purchasing and Marketing in the first column, Corporate and User in the second, Logout (sign-out-button). Guest sees Sign in link at row end."
 ---
 Signed in on vcst (theme 2.64.0-pr-2701-be3f-be3fba7d, 1920x1080, Edge lane): the main-menu list reads Orders, Alerts, Cart, Preferences, Account menu (round initials avatar, accessible name 'Account menu: <full name>'), then Organizations (button 'Organizations: <current org>', data-test-id organizations-button) only for a buyer with more than one approved organization; for a single-organization member the last item is the account avatar, not Cart. The top-header banner holds only Ship to, Call us and Contacts. Clicking the avatar opens dialog 'Account menu': a head link to /account/dashboard holding customer-name-label and organization-name-label, menu 'Account sections' with groups Purchasing in the first column and Marketing, Corporate, User in the second, and a Logout button (data-test-id sign-out-button). The Organizations dialog is separate and holds a listbox 'Organizations' with a search field when there are many organizations. A guest sees a Sign in link (data-test-id sign-in-link, href /sign-in).

@@ -71,5 +71,16 @@ evidence:
     contradicts: true
     contested: platform 3.1111.0 vs 3.1101.0; theme 2.64.0-alpha.2728 vs 2.63.0-alpha.2681; role Organization maintainer (org membership only) vs Organization maintainer; platform 3.1111.0 vs 3.1101.0; virtocommerce.profileexperienceapimodule 3.1031.0 vs 3.1028.0; virtocommerce.xapi 3.1035.0 vs 3.1033.0; …
     note: "2026-12-09 vcst_qa platform 3.1111.0, signed-in org maintainer (password only, loginOnBehalf only via org-membership role): the Cancel/OK dialog still appears and Cancel sends no request, but OK -> /connect/token grant_type=impersonate 403 insufficient_access -> /403 'Access denied'; no impersonation banner. The OK-leg of this entry (impersonate 200) did not hold for this operator on this build."
+  - method: observation
+    deployment: vcst_dev
+    build: f92bfc6a9b7754c3
+    conditions: theme=3.5.0-pr-55-8ba8-8ba81ecd (vc-frontend-next); platform=3.1112.0; store=B2B-store; role=Organization maintainer (org membership only)
+    at: 2026-12-14T11:21:48.558Z
+    by: session:c66a22dd
+    bodyHash: baa9a82d4f77
+    who: ivan-kalachikov
+    contradicts: true
+    contested: theme 3.5.0-pr-55-8ba8-8ba81ecd (vc-frontend-next) vs 2.63.0-alpha.2681; platform 3.1112.0 vs 3.1101.0; role Organization maintainer (org membership only) vs Organization maintainer; platform 3.1112.0 vs 3.1101.0; virtocommerce.profileexperienceapimodule 3.1032.0 vs 3.1028.0; …
+    note: Signed-in org maintainer (password only; token role __customer, permission claim includes platform:security:loginOnBehalf via org role) on /company/members -> Actions -> Login on behalf -> Cancel/OK dialog -> OK -> /account/impersonate/{id} -> POST /connect/token answered 403, WWW-Authenticate insufficient_access (ID2095) -> storefront shows /403 'Access denied'; operator stays signed in as itself, no impersonation. Target was a member of the operator's own organization.
 ---
 On vcst_qa 2026-10-23 (B2B-store StoreMode=Enabled), an org maintainer signed in with password + emailed code (amr=mfa). On /company/members, Actions -> Login on behalf opened a confirm dialog with only Cancel/OK and no code field. Cancel closed it and sent no request. OK went to /account/impersonate/{targetUserId} ("Security verification"), which immediately POSTed grant_type=impersonate (200) and landed on / with the "<operator> logged in as <target>" banner; the token carried vc_operator_user_id and no amr. "Back to <operator>" restored the operator and went to /company/members. Signed out, opening /account/impersonate/{targetUserId} showed a "Security verification" form (operator email + password, Verify and continue / Cancel). Submitting it answered two_factor_required and showed the same 6-cell code step with a Cancel link. A wrong code showed "That code didn't work." and sent no impersonate request. Cancel went to / still signed out. The right code sent grant_type=mfa (200) then grant_type=impersonate (200) and showed the impersonation banner.

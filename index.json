@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-14T11:20:35.447Z",
-  "count": 2725,
+  "generated": "2026-12-14T11:24:00.844Z",
+  "count": 2727,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -3216,7 +3216,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -14775,7 +14775,7 @@
       "status": "active",
       "trust": 4,
       "disputed": 0,
-      "contested": 1
+      "contested": 2
     },
     {
       "id": "KB-3DD26D0A",
@@ -30564,7 +30564,7 @@
       "status": "active",
       "trust": 1,
       "disputed": 0,
-      "contested": 1
+      "contested": 2
     },
     {
       "id": "KB-7E8F96BC",
@@ -30607,7 +30607,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0,
       "contested": 1
     },
@@ -45981,6 +45981,27 @@
       "disputed": 0
     },
     {
+      "id": "KB-BF0EFDD0",
+      "path": "entries/KB-BF0EFDD0.md",
+      "subject": "On vc-frontend-next 3.5.0 every page reload shifts the footer ~700 px after first paint, giving CLS 0.20-0.24 on the home page and a category page in light and dark mode",
+      "question": "What is the initial-render layout shift on vc-frontend-next home and category pages?",
+      "questions": [
+        "Does the footer jump on page load on vc-frontend-next?",
+        "What CLS does a category page measure on the Next theme?"
+      ],
+      "anchors": [
+        "/printers/multifunction-printers"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-BF12E9E2",
       "path": "entries/KB-BF12E9E2.md",
       "subject": "A numeric inline product property named Price indexes without error, and xAPI price sort and price range filter keep using the product's list price, not the property value",
@@ -54458,6 +54479,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-E33EEDA6",
+      "path": "entries/KB-E33EEDA6.md",
+      "subject": "On vc-frontend-next 3.5.0 at 1440 a search with zero results re-sends SearchProducts in an endless loop (first=20 and first=16 alternating, ~7 per second) and USD never leaves the skeleton state",
+      "question": "What happens on /search when the query returns no products on vc-frontend-next at desktop width?",
+      "questions": [
+        "Does a zero-result search show an empty state on vc-frontend-next?",
+        "Why does /search keep sending SearchProducts requests?",
+        "Does the catalog page size 16/20 oscillate when there are no results?"
+      ],
+      "anchors": [
+        "/search",
+        "Query.products"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next",
+        "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-E35490D3",
       "path": "entries/KB-E35490D3.md",
       "subject": "VcPopupSidebar's dialog width rule loses to VcDialog's own root width on the storefront but wins in Storybook, because the two bundles emit the kit CSS in opposite order",
@@ -60622,7 +60667,7 @@
       "status": "active",
       "trust": 1,
       "disputed": 0,
-      "contested": 1
+      "contested": 2
     },
     {
       "id": "KB-F975C347",
