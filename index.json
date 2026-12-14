@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-14T12:18:58.340Z",
-  "count": 2731,
+  "generated": "2026-12-14T12:20:32.970Z",
+  "count": 2735,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -1215,6 +1215,29 @@
       "scope": [
         "module=virtocommerce.backuprestore",
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-05074A83",
+      "path": "entries/KB-05074A83.md",
+      "subject": "On vc-frontend-next 3.5.0 a store with one currency, one language and a preset without a dark pair shows no preferences pill and leaves no gap in the desktop header row; the mobile drawer drops its theme and language controls too",
+      "question": "What does the storefront header show when the store has only one currency, one language and no dark mode?",
+      "questions": [
+        "When is the USD · EN preferences pill hidden?",
+        "Does dark-mode availability come from the store settings or from the preset?"
+      ],
+      "anchors": [
+        "Query.pageContext",
+        "Query.themeSnapshot"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "viewport=1440",
+        "viewport=375"
       ],
       "plane": "experiential",
       "status": "active",
@@ -15705,6 +15728,28 @@
       "disputed": 0
     },
     {
+      "id": "KB-4056C9A3",
+      "path": "entries/KB-4056C9A3.md",
+      "subject": "On vc-frontend-next 3.5.0 with white labeling enabled, the footer shows white-labeling's logo in light mode and its secondary logo in dark mode (paprika soft footer)",
+      "question": "Which logo does the storefront footer show when white labeling sets a logo and a secondary logo?",
+      "questions": [
+        "Where does the storefront footer logo come from?",
+        "Does the footer use the white-labeling secondary logo in dark mode?"
+      ],
+      "anchors": [
+        "Query.pageContext"
+      ],
+      "scope": [
+        "feature=white-labeling",
+        "surface=storefront-ui",
+        "viewport=1440"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-405D18BB",
       "path": "entries/KB-405D18BB.md",
       "subject": "Page Builder image URLs picked from the Asset Library are stored with a raw space in the 'Page Builder' folder segment but a percent-encoded file name",
@@ -16938,7 +16983,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -41267,6 +41312,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-AB1BFA11",
+      "path": "entries/KB-AB1BFA11.md",
+      "subject": "On vc-frontend-next 3.5.0 the Site Builder designer's Preview as a customer still shows a signed-out storefront header although the preview frame is authenticated as the customer",
+      "question": "Does the Site Builder designer preview header show the signed-in customer when previewing as a customer?",
+      "questions": [
+        "Why does Preview as a customer show Sign in in the designer preview header?"
+      ],
+      "anchors": [
+        "/designer-preview",
+        "POST /api/site-builder/preview-auth/code",
+        "Query.me"
+      ],
+      "scope": [
+        "module=sitebuilder",
+        "surface=storefront-ui",
+        "view=designer-preview"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-AB2A1125",
       "path": "entries/KB-AB2A1125.md",
       "subject": "When every SalesRepCustomerOrderStatistics comparison returns countChangePercent null, the /company/dashboard KPI cards render no change indicator at all (empty status slot, no NaN/Infinity/null text)",
@@ -53021,7 +53089,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -55820,6 +55888,28 @@
       ],
       "trust": 1,
       "disputed": 3
+    },
+    {
+      "id": "KB-E8678F6A",
+      "path": "entries/KB-E8678F6A.md",
+      "subject": "In the Site Builder designer preview of a draft page, a page-heading section and a breadcrumbs section each render exactly once on vc-frontend-next 3.5.0, anonymous and Preview as a customer",
+      "question": "Does a Site Builder draft page with a page-heading section and a breadcrumbs section show the heading and breadcrumbs once each in the designer preview?",
+      "questions": [
+        "Are breadcrumbs or the page heading duplicated in the Site Builder designer preview?",
+        "What does a new Site Builder landing page contain by default in the designer?"
+      ],
+      "anchors": [
+        "/designer-preview"
+      ],
+      "scope": [
+        "module=sitebuilder",
+        "surface=storefront-ui",
+        "view=designer-preview"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-E86A5FDE",
