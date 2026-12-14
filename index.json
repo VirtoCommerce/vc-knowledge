@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-14T11:58:12.737Z",
-  "count": 2728,
+  "generated": "2026-12-14T12:18:58.340Z",
+  "count": 2731,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -457,6 +457,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-01DB8499",
+      "path": "entries/KB-01DB8499.md",
+      "subject": "On vc-frontend-next 3.5.0 the Secure layout routes /cart/:cartId and /checkout/* render without the store header (SecureHeader: logo + 'Secure checkout' only); the logo link uses router replace, so Back skips the secure page",
+      "question": "Which storefront routes render without the main header, and what happens to the header when returning from one?",
+      "questions": [
+        "Is there a storefront page without the header on vc-frontend-next?",
+        "What does /cart/:cartId look like for a signed-in buyer?",
+        "Does the header stay pinned after coming back from checkout?"
+      ],
+      "anchors": [
+        "/cart/{id}"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -1914,6 +1936,28 @@
       "scope": [
         "role=sales-rep",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-08263FDF",
+      "path": "entries/KB-08263FDF.md",
+      "subject": "On vc-frontend-next 3.5.0 the tonal stock chips on catalog cards and PDP paint the -50 palette step (success #ebf5ef, danger #fff2f1) with neutral-800 text, 8.9-9.1:1",
+      "question": "What background do tonal chips use on the storefront after the release 64 merge, and is their text readable?",
+      "questions": [
+        "Where are tonal chips on the storefront?",
+        "Are filter chips on /account/orders and the catalog tonal or solid?"
+      ],
+      "anchors": [
+        "/printers/all-in-one",
+        "/account/orders"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next"
       ],
       "plane": "experiential",
       "status": "active",
@@ -21597,6 +21641,28 @@
       "disputed": 0
     },
     {
+      "id": "KB-57085EA1",
+      "path": "entries/KB-57085EA1.md",
+      "subject": "Storefront switches (VcSwitch) on vc-frontend-next 3.5.0 are button role=switch with aria-checked that flips on click and Space; the off state has a 1px neutral-500 border",
+      "question": "How do storefront switches expose their state to assistive technology, and does the off state have a visible border?",
+      "questions": [
+        "Does the Show unread only switch on /account/notifications announce on/off?",
+        "What does the off state of a storefront switch look like after the release 64 merge?"
+      ],
+      "anchors": [
+        "/account/notifications",
+        "/printers/all-in-one"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-57210674",
       "path": "entries/KB-57210674.md",
       "subject": "salesRepCustomerCartStatistics counts a rep's NAMED carts per organization; a line taken out of checkout with unSelectCartItems moves its quantity from selectedItemQuantity to unselectedItemQuantity at once",
@@ -28497,7 +28563,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
