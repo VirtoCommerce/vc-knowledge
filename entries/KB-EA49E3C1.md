@@ -1,0 +1,30 @@
+---
+id: KB-EA49E3C1
+subject: On vcst_dev the storefront host does not serve /modules/*, so the Sales Rep storefront plugin's same-origin mf-manifest.json?v=<entry hash> answers 404 and the plugin never loads; served from the platform host the loader requests remoteEntry.js with the same ?v= hash
+plane: experiential
+question: Do storefront plugin remoteEntry.js requests carry a version, and does the plugin load on vcst_dev?
+questions:
+  - text: Why does the storefront log a 404 for /modules/$(VirtoCommerce.SalesRep)/plugins/vc-frontend/mf-manifest.json?
+  - text: Which URL does vc-frontend-next request first for a store plugin entry?
+  - text: Is the plugin remoteEntry URL versioned on vc-frontend-next?
+status: active
+appliesTo:
+  - axis: layer
+    value: hosting
+  - axis: surface
+    value: storefront-ui
+anchors:
+  - coordinate: /modules/$(VirtoCommerce.SalesRep)/plugins/vc-frontend/mf-manifest.json
+  - coordinate: /modules/$(VirtoCommerce.SalesRep)/plugins/vc-frontend/remoteEntry.js
+  - coordinate: Query.store.plugins
+evidence:
+  - method: observation
+    deployment: vcst_dev
+    build: f92bfc6a9b7754c3
+    conditions: theme=3.5.0-pr-55-8ba8-8ba81ecd; platform=3.1112.0; store=B2B-store; module:VirtoCommerce.SalesRep=3.1031.0
+    defect: suspected
+    at: 2026-12-14T11:16:32.693Z
+    by: session:c66a22dd
+    who: ivan-kalachikov
+---
+GetStorePlugins for B2B-store returns one plugin, sales-rep 3.1031.0, entry path /modules/$(VirtoCommerce.SalesRep)/plugins/vc-frontend/remoteEntry.js with hash 8DF4FAF162FC400 (no sections in its contributions: routes, a header menu item, a slot). On every load the storefront requests GET <storefront origin>/modules/$(VirtoCommerce.SalesRep)/plugins/vc-frontend/mf-manifest.json?v=8DF4FAF162FC400 and gets the storefront web server's 404 page; remoteEntry.js is never requested, no app-level console message. The same paths answer 200 on the platform host (mf-manifest.json 6277 bytes, remoteEntry.js 21378 bytes) and 404 on the storefront host with and without ?v=; other storefront-host paths such as /connect/token are proxied. The loader only accepts same-origin entries. Proxying /modules/* to the platform host in this browser only, the storefront loaded mf-manifest.json?v=8DF4FAF162FC400, then remoteEntry.js?v=8DF4FAF162FC400 and the plugin's chunks, all 200, no console errors.

@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-14T11:16:32.142Z",
-  "count": 2717,
+  "generated": "2026-12-14T11:19:01.257Z",
+  "count": 2723,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -2652,6 +2652,31 @@
       "scope": [
         "surface=storefront-ui",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-0B01D80B",
+      "path": "entries/KB-0B01D80B.md",
+      "subject": "On vc-frontend-next 3.5.0 the desktop header plate pins after ~32 px of scroll (captions fold, category row collapses, an open All products panel closes) and unfolds only when the page is back at the top, not on upward scroll",
+      "question": "When does the vc-frontend-next desktop header plate pin and unpin on scroll, and what changes while it is pinned?",
+      "questions": [
+        "Does scrolling up restore the header captions on vc-frontend-next?",
+        "What happens to the open category (All products) panel when the Next header pins?",
+        "Does the Next header come back pinned after visiting /cart or /sign-in and going back?",
+        "Does the mobile header on vc-frontend-next stick on scroll?"
+      ],
+      "anchors": [
+        "/cart",
+        "/sign-in"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next",
+        "viewport=desktop"
       ],
       "plane": "experiential",
       "status": "active",
@@ -14409,7 +14434,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -31925,7 +31950,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 5,
+      "trust": 6,
       "disputed": 0
     },
     {
@@ -37322,6 +37347,29 @@
       "scope": [
         "module=x-catalog",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-99D61866",
+      "path": "entries/KB-99D61866.md",
+      "subject": "On vc-frontend-next 3.5.0 a site-header icons_menu that resolves to a theme menu replaces the built-in header links (Bulk order, Lists, Orders, Cart); Alerts, Preferences and the Account menu / Sign in stay; no icons_menu shows the built-in links",
+      "question": "With a Site Builder header icons menu set, which header controls does the storefront keep and which does it replace?",
+      "questions": [
+        "Does the theme icons menu remove the alerts bell, preferences or account menu from the header?",
+        "What does the header show when the icons menu is cleared?",
+        "Does a theme icons-menu link to a built-in route keep its built-in icon?"
+      ],
+      "anchors": [
+        "Query.themeSnapshot",
+        "Query.menus"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "viewport=1920"
       ],
       "plane": "experiential",
       "status": "active",
@@ -53059,6 +53107,24 @@
       "disputed": 0
     },
     {
+      "id": "KB-DD94FAA7",
+      "path": "entries/KB-DD94FAA7.md",
+      "subject": "B2B-store's published theme publication 20 on vcst_dev carries no palette and no styles in any culture's themeSnapshot content, so the storefront shows the pinned paprika colours and Inter/Geologica fonts",
+      "question": "Does the B2B-store published theme on vcst_dev publish a palette or style tokens to the storefront?",
+      "anchors": [
+        "Query.themeSnapshot",
+        "GET /api/site-builder/theme/status"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-DDC76079",
       "path": "entries/KB-DDC76079.md",
       "subject": "Security users and roles are deleted with DELETE ?names= and DELETE ?ids=, not POST delete",
@@ -53165,6 +53231,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-DE2F233F",
+      "path": "entries/KB-DE2F233F.md",
+      "subject": "On vc-frontend-next 3.5.0 a ThemeSnapshot answered null, with empty content, or with HTTP 400 leaves the storefront in the pinned paprika look with no error toast and no retry",
+      "question": "What does the storefront do when Query.themeSnapshot returns an empty publication or HTTP 400?",
+      "questions": [
+        "Does a failed ThemeSnapshot request blank the storefront or show an error toast?",
+        "Does the storefront retry ThemeSnapshot in a loop after a 400?",
+        "Which preset applies when no theme is published?"
+      ],
+      "anchors": [
+        "Query.themeSnapshot"
+      ],
+      "scope": [
+        "phase=boot",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -56162,6 +56250,30 @@
       "contested": 2
     },
     {
+      "id": "KB-EA49E3C1",
+      "path": "entries/KB-EA49E3C1.md",
+      "subject": "On vcst_dev the storefront host does not serve /modules/*, so the Sales Rep storefront plugin's same-origin mf-manifest.json?v=<entry hash> answers 404 and the plugin never loads; served from the platform host the loader requests remoteEntry.js with the same ?v= hash",
+      "question": "Do storefront plugin remoteEntry.js requests carry a version, and does the plugin load on vcst_dev?",
+      "questions": [
+        "Why does the storefront log a 404 for /modules/$(VirtoCommerce.SalesRep)/plugins/vc-frontend/mf-manifest.json?",
+        "Which URL does vc-frontend-next request first for a store plugin entry?",
+        "Is the plugin remoteEntry URL versioned on vc-frontend-next?"
+      ],
+      "anchors": [
+        "/modules/$(VirtoCommerce.SalesRep)/plugins/vc-frontend/mf-manifest.json",
+        "/modules/$(VirtoCommerce.SalesRep)/plugins/vc-frontend/remoteEntry.js",
+        "Query.store.plugins"
+      ],
+      "scope": [
+        "layer=hosting",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-EA4C1F30",
       "path": "entries/KB-EA4C1F30.md",
       "subject": "Dashboard layout reconcile and save always derive regions from the registry, and the dashboard registry now has a mainRight rail (tasks, plus documents for document-read reps), so the rail always renders and a save never emits mainRight: []",
@@ -57879,6 +57991,28 @@
       "disputed": 0
     },
     {
+      "id": "KB-EF83E04F",
+      "path": "entries/KB-EF83E04F.md",
+      "subject": "On vc-frontend-next 3.5.0 the store's White Labeling preset does not recolour the storefront: B2B-store's whiteLabelingSettings answers themePresetName coffee while the page keeps the pinned paprika preset",
+      "question": "Does the store's white-labeling theme preset change the storefront colours on vc-frontend-next 3.5.0?",
+      "questions": [
+        "Which preset does vc-frontend-next apply when whiteLabelingSettings names a preset?",
+        "Is the paprika preset pinned on vc-frontend-next?"
+      ],
+      "anchors": [
+        "Query.whiteLabelingSettings",
+        "Query.pageContext"
+      ],
+      "scope": [
+        "feature=white-labeling",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-EF8D387B",
       "path": "entries/KB-EF8D387B.md",
       "subject": "On vc-frontend-next 3.3.0 'Price ↑' (Query.products sort price-ascending) orders cards by each product's own price, while variation cards display the lower 'From' minVariationPrice, so the visible prices are not in ascending order",
@@ -58403,7 +58537,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
