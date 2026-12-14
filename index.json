@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-14T11:19:01.257Z",
-  "count": 2723,
+  "generated": "2026-12-14T11:20:35.447Z",
+  "count": 2725,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -14086,6 +14086,31 @@
       ],
       "scope": [
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-3B8D5DAF",
+      "path": "entries/KB-3B8D5DAF.md",
+      "subject": "On vc-frontend-next 3.5.0 the header search dropdown has a fixed 860 px min-width anchored at the search input, so at 1024-1114 px viewports it runs past the right edge and the document scrolls horizontally",
+      "question": "Does the vc-frontend-next header search dropdown fit the viewport at 1024 px?",
+      "questions": [
+        "Why does the storefront page scroll horizontally when the header search is focused at 1024 px?",
+        "How wide is the search suggestions dropdown on the vc-frontend-next soft header?"
+      ],
+      "concepts": [
+        "catalog"
+      ],
+      "anchors": [
+        "/loyalty-catalog"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next",
+        "viewport=desktop"
       ],
       "plane": "experiential",
       "status": "active",
@@ -32898,6 +32923,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-891C6963",
+      "path": "entries/KB-891C6963.md",
+      "subject": "On vc-frontend-next 3.5.0 at 1024 px in German the header icon captions squeeze the search field to ~100 px and the search button sticks out of the field",
+      "question": "Does the vc-frontend-next desktop header row fit at 1024 px with longer (German) captions?",
+      "questions": [
+        "How wide is the header search field at 1024 px in de-DE on the Next soft header?",
+        "Does the header plate keep a usable search box when captions are long?"
+      ],
+      "anchors": [
+        "/de/catalog"
+      ],
+      "scope": [
+        "locale=de-de",
+        "surface=storefront-ui",
+        "theme=vc-frontend-next",
+        "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
