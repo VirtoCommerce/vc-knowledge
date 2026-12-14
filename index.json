@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-14T12:20:32.970Z",
-  "count": 2735,
+  "generated": "2026-12-14T12:24:54.884Z",
+  "count": 2738,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -24693,6 +24693,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-651DC0E1",
+      "path": "entries/KB-651DC0E1.md",
+      "subject": "On vc-frontend-next 3.5.0 (soft design) storefront inputs are pill-shaped 44px md / 40px sm, keyboard focus and an open select draw a 2px solid outline on the field container, and the :autofill rule keeps the pill radius and dark text",
+      "question": "How do storefront form fields look on /sign-in and the checkout on vc-frontend-next 3.5.0: height, font, focus ring, open-select ring, autofill?",
+      "questions": [
+        "Does the focus ring show on keyboard focus of a storefront input?",
+        "Does an open VcSelect show a focus ring?",
+        "Do autofilled storefront inputs keep rounded corners and dark text?"
+      ],
+      "anchors": [
+        "/sign-in",
+        "/cart"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-653DE2DB",
       "path": "entries/KB-653DE2DB.md",
       "subject": "Page Builder asset endpoints split permissions: /search needs platform:asset:read, /references needs Page Builder read",
@@ -28833,6 +28856,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-777F42A0",
+      "path": "entries/KB-777F42A0.md",
+      "subject": "On vc-frontend-next 3.5.0 a ThemeSnapshot palette (light + dark) and style tokens (radius, button/input radius, shadow) apply, but the font tokens vc_base_font_family / vc_heading_font_family never reach body text or VcTypography headings",
+      "question": "Do published Site Builder theme styles (fonts, radius, shadow tokens) and palette change the vc-frontend-next storefront?",
+      "questions": [
+        "Does a Site Builder theme font change the storefront body and heading font on vc-frontend-next?",
+        "Does the dark palette of a published theme apply in dark mode on the storefront?",
+        "Why does the storefront keep Inter and Geologica after a theme sets fonts?"
+      ],
+      "anchors": [
+        "Query.themeSnapshot"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=storefront-ui",
+        "theme=vc-frontend-next"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-77A6C523",
       "path": "entries/KB-77A6C523.md",
       "subject": "slugInfo resolves a Multilanguage Page permalink of one language to the version in the requested cultureName, and pageDocument.alternates lists only published store-language versions, one per language",
@@ -31684,7 +31730,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0
     },
     {
@@ -56052,6 +56098,28 @@
       "scope": [
         "framework=admin-shell-angularjs",
         "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-E8EECAFA",
+      "path": "entries/KB-E8EECAFA.md",
+      "subject": "On vc-frontend-next 3.5.0 the /cart 'Complete all required information to proceed.' VcAlert is soft warning sm: 7px vertical padding, icon in the 500 step (#fc9e00) centred on the first text line",
+      "question": "How is the VcAlert on the /cart checkout drawn on vc-frontend-next 3.5.0 - icon alignment, icon colour, sm height?",
+      "questions": [
+        "Is the alert icon aligned to the first line of a wrapped alert on the storefront cart?",
+        "What colour step is the alert icon in light mode?",
+        "How tall is a small VcAlert after the upstream 2.64 alert update?"
+      ],
+      "anchors": [
+        "/cart"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend-next"
       ],
       "plane": "experiential",
       "status": "active",
