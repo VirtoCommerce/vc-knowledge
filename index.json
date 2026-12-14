@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-14T11:24:00.844Z",
-  "count": 2727,
+  "generated": "2026-12-14T11:32:11.616Z",
+  "count": 2728,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -38524,7 +38524,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -43089,6 +43089,24 @@
       "status": "active",
       "trust": 1,
       "disputed": 1
+    },
+    {
+      "id": "KB-B2882C25",
+      "path": "entries/KB-B2882C25.md",
+      "subject": "With design soft, a long unbreakable slash-joined product title makes the PDP h1 overflow its column and the document scroll horizontally at 375px (scrollWidth 401 vs 375)",
+      "question": "Does the product detail page scroll horizontally on mobile when the product name has a long slash-joined token?",
+      "anchors": [
+        "/printers/all-in-one/inkjet-color/epson-workforce-pro-wf-4630-all-in-one-color-black"
+      ],
+      "scope": [
+        "design=soft",
+        "surface=storefront-ui",
+        "viewport=375"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-B28C500C",
