@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-14T14:11:27.932Z",
-  "count": 2741,
+  "generated": "2026-12-16T10:45:25.624Z",
+  "count": 2742,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -48282,6 +48282,27 @@
       "scope": [
         "module=sales-rep",
         "surface=platform-rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-C8E28F26",
+      "path": "entries/KB-C8E28F26.md",
+      "subject": "Parallel POST /api/platform/security/users/create on a stock platform does not race: 180 of 180 creates at concurrency 20 returned 200 succeeded, no DbContext \"second operation\" 500",
+      "question": "Does POST /api/platform/security/users/create fail with 500 \"A second operation was started on this context instance\" when many users are created in parallel?",
+      "questions": [
+        "Is the platform's CustomUserManager safe for concurrent user creation?",
+        "Do parallel admin user creates produce a DbContext concurrency 500?",
+        "Can many Customer accounts be created at once through the security API?"
+      ],
+      "anchors": [
+        "POST /api/platform/security/users/create"
+      ],
+      "scope": [
+        "surface=platform-api"
       ],
       "plane": "experiential",
       "status": "active",
