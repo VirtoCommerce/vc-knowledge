@@ -1,0 +1,3 @@
+{"at":"2026-12-16T07:26:32.214Z","kind":"session","session":"1756c883","tools":90,"turns":18,"touchAt":[],"agents":12,"agentTools":64,"agentTouches":1,"firstAt":"2026-12-15T09:26:48.361Z","lastAt":"2026-12-15T10:16:04.621Z","who":"Lenajava1"}
+{"at":"2026-12-15T09:28:59.665Z","kind":"restart","why":"state-dropped","who":"Lenajava1"}
+{"at":"2026-12-15T09:56:57.520Z","kind":"restart","why":"transcript-moved","priorTools":36,"who":"Lenajava1"}
