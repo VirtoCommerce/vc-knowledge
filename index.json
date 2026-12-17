@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-17T17:14:08.654Z",
-  "count": 2750,
+  "generated": "2026-12-17T17:20:16.436Z",
+  "count": 2751,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -33805,7 +33805,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -47341,6 +47341,29 @@
         "/company/my-customers"
       ],
       "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-C36DDA16",
+      "path": "entries/KB-C36DDA16.md",
+      "subject": "On first paint of a redesigned configurable PDP, Add to cart renders disabled with no 'Before you add to cart' rows for ~0.8 s (~1.6 s on a slow network), with a one-frame red required row before the root required section is preselected; no disabled-button-next-to-all-green-list state occurs",
+      "question": "During first paint of a configurable product page, can Add to cart be disabled while the checklist shows no red row?",
+      "questions": [
+        "How long is Add to cart disabled after a configurable PDP loads?",
+        "Does the Before you add to cart list flicker on page load?",
+        "Is there a first-paint race between the configuration checklist and the Add to cart button?"
+      ],
+      "anchors": [
+        "/products-with-options/cfg-parents/agent-test-wedding-cake-cond",
+        "Query.productConfiguration"
+      ],
+      "scope": [
+        "product-type=configurable",
         "surface=storefront-ui"
       ],
       "plane": "experiential",
