@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-17T17:26:16.815Z",
-  "count": 2753,
+  "generated": "2026-12-17T17:30:51.328Z",
+  "count": 2754,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -19842,6 +19842,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-507D1436",
+      "path": "entries/KB-507D1436.md",
+      "subject": "On the storefront product page a configuration option with isDefault=true is preselected on load, also in a dependent section, and its price is in the total from the start",
+      "question": "Does a configurable Product section option marked isDefault come preselected on the storefront product page, including in a dependent section, and is its surcharge in the price?",
+      "questions": [
+        "Which option is selected when a configurable product page first loads?",
+        "Does the dependent section's default option apply when the parent section has a default?",
+        "Does an optional configuration section with no default start on None?"
+      ],
+      "anchors": [
+        "/products-with-options/cfg-parents",
+        "Query.productConfiguration",
+        "Mutation.addItem"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-50846709",
       "path": "entries/KB-50846709.md",
       "subject": "With SiteBuilder.Store.GitContentEnabled=true but no GitHub App connection, Site Builder page saves still return 200 and write to blob storage; git/site reports enabled:false and history setupRequired, and a disallowed GitContentRepository is not refused",
@@ -25781,7 +25804,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
