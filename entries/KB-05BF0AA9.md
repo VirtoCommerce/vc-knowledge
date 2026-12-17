@@ -1,0 +1,25 @@
+---
+id: KB-05BF0AA9
+subject: changeCartConfiguredItem rejects an unknown sectionId through validationErrors (CONFIGURATION_SECTION_NOT_FOUND + CONFIGURATION_SECTION_REQUIRED), but an unknown option productId throws an unhandled INVALID_OPERATION in errors[] with data null; the line is unchanged in both cases
+plane: experiential
+question: What does changeCartConfiguredItem return for an unknown sectionId, an unknown option productId, or an empty configurationSections list on a configured line with required sections?
+questions:
+  - text: "Does changeCartConfiguredItem with configurationSections: [] clear a configured line's required sections?"
+  - text: Is an invalid sectionId in changeCartConfiguredItem reported in GraphQL errors or in cart validationErrors?
+  - text: Why does changeCartConfiguredItem return Product with id not found as an exception?
+status: active
+appliesTo:
+  - axis: surface
+    value: xapi
+anchors:
+  - coordinate: Mutation.changeCartConfiguredItem
+  - coordinate: /cart
+evidence:
+  - method: observation
+    deployment: vcst_aifactoryilya
+    conditions: theme=2.65.0-pr-2780; role=personal buyer (no organization)
+    at: 2026-12-17T17:20:39.267Z
+    by: session:ca2dd75d
+    who: ivan-kalachikov
+---
+Personal buyer, configured line of a configurable laptop with two required Product sections (RAM, Storage) in the default cart. (1) changeCartConfiguredItem with configurationSections [{sectionId: 00000000-0000-0000-0000-000000000000, type: Product, option: {productId: "any-id", quantity: 1}}]: HTTP 200, data.changeCartConfiguredItem null, errors[0].extensions.code INVALID_OPERATION, details = System.InvalidOperationException "Product with id any-id not found" thrown from XCart CreateConfiguredLineItemHandler (unhandled, stack trace in the response). (2) Same sectionId 0000… with a real option productId of the laptop: HTTP 200, no errors, validationErrors [CONFIGURATION_SECTION_REQUIRED "Required sections are missing", CONFIGURATION_SECTION_NOT_FOUND "Configuration section with ID … not found"]. (3) configurationSections []: HTTP 200, no errors, validationErrors [CONFIGURATION_SECTION_REQUIRED]. In all three the line keeps both original configurationItems (follow-up cart query and the storefront /cart Components list agree). So the section check reports through validationErrors, while an unknown option product escapes as an unhandled exception — unlike addItem, which reports an unknown product as CART_PRODUCT_UNAVAILABLE. Note: the old selection `errors { code description }` on CartType no longer exists (400 FIELDS_ON_CORRECT_TYPE), and ConfigurationSectionInput takes `option`, not `value`.

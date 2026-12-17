@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-17T17:20:16.436Z",
-  "count": 2751,
+  "generated": "2026-12-17T17:26:16.815Z",
+  "count": 2753,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -1477,6 +1477,28 @@
       "scope": [
         "feature=white-labeling",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-05BF0AA9",
+      "path": "entries/KB-05BF0AA9.md",
+      "subject": "changeCartConfiguredItem rejects an unknown sectionId through validationErrors (CONFIGURATION_SECTION_NOT_FOUND + CONFIGURATION_SECTION_REQUIRED), but an unknown option productId throws an unhandled INVALID_OPERATION in errors[] with data null; the line is unchanged in both cases",
+      "question": "What does changeCartConfiguredItem return for an unknown sectionId, an unknown option productId, or an empty configurationSections list on a configured line with required sections?",
+      "questions": [
+        "Does changeCartConfiguredItem with configurationSections: [] clear a configured line's required sections?",
+        "Is an invalid sectionId in changeCartConfiguredItem reported in GraphQL errors or in cart validationErrors?",
+        "Why does changeCartConfiguredItem return Product with id not found as an exception?"
+      ],
+      "anchors": [
+        "Mutation.changeCartConfiguredItem",
+        "/cart"
+      ],
+      "scope": [
+        "surface=xapi"
       ],
       "plane": "experiential",
       "status": "active",
@@ -8436,6 +8458,30 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-222EB21B",
+      "path": "entries/KB-222EB21B.md",
+      "subject": "The /cart Components list numbers a configured line's rows in the order cart configurationItems come back from xAPI, not in the product's configuration section order",
+      "question": "In what order does the /cart Components list show the sections of a configured line?",
+      "questions": [
+        "Why does the cart Components list show Storage before RAM when the PDP shows RAM first?",
+        "Does the cart line Components list follow the configurator section order?"
+      ],
+      "concepts": [
+        "configured-line-item"
+      ],
+      "anchors": [
+        "/cart",
+        "Query.cart"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
