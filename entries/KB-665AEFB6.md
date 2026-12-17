@@ -1,0 +1,29 @@
+---
+id: KB-665AEFB6
+subject: A configuration section with 10+ options renders as a sortable table with search and Filters; the chosen option stays visible under any search or filter, and Reset filters clears filters and chips but not the search text
+plane: experiential
+question: "How does the long option list of a configurable PDP section behave: search, filter counts, chips, Reset, sorting, chosen option?"
+questions:
+  - text: Does Reset in the configurator options list clear the search box?
+  - text: Do the filter counts in the configurator Filters dialog include the chosen option?
+  - text: Is the selected option hidden when a filter excludes it?
+status: active
+appliesTo:
+  - axis: product-type
+    value: configurable
+  - axis: surface
+    value: storefront-ui
+  - axis: viewport
+    value: desktop
+anchors:
+  - coordinate: /product/{id}
+  - coordinate: Query.productConfiguration
+evidence:
+  - method: observation
+    deployment: vcst_aifactoryilya
+    conditions: theme=2.65.0-pr-2780-1e1d-1e1d5e6c; store=B2B-store; role=customer; viewport=1920x1080
+    at: 2026-12-17T16:14:01.401Z
+    by: session:ca2dd75d
+    who: ivan-kalachikov
+---
+20-option Product section (tyres): a table with Select, Image, Name, Brand, Rim, Size, Price columns; Name/Brand/Rim/Size/Price headers sort ascending then descending (aria-sort), natural numeric order for text, price numeric with 'Included' as 0, and sorting keeps the active filter. Search matches name/brand/size. The Filters dialog groups values by property (Brand, Rim, Size) plus Price (Included / Extra cost) with counts that follow the current search; applying a value shows exactly that many matching rows PLUS the chosen option when it does not match (pinned in its normal position, not moved to the top). Each applied value becomes a chip with 'Remove filter: <value>' and a 'Reset filters' chip; the Filters button shows the count. Both 'Reset filters' and the dialog's Reset clear filters and chips but leave the search text and its narrowed rows in place.

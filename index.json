@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-17T16:08:33.465Z",
-  "count": 2743,
+  "generated": "2026-12-17T16:15:13.145Z",
+  "count": 2750,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -328,6 +328,31 @@
       ],
       "scope": [
         "role=sales-rep",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-01027651",
+      "path": "entries/KB-01027651.md",
+      "subject": "Unsetting a parent Product section to None drops its dependent section's choice; re-choosing a parent shows the dependent section unselected and required, while switching parent A to B directly keeps the dependent choice",
+      "question": "When a parent configuration section is set back to None and a parent option is chosen again, does the dependent section keep its earlier choice?",
+      "questions": [
+        "Does a hidden dependent section's option linger in the price or the addItem payload after its parent is set to None?",
+        "What happens to a dependent section's selection when its parent option changes on the configurable product page?",
+        "Does changeCartConfiguredItem drop a dependent section when its parent is unset in edit mode?"
+      ],
+      "anchors": [
+        "/products-with-options/{id}/{id}",
+        "Mutation.addItem",
+        "Mutation.changeCartConfiguredItem",
+        "Mutation.createConfiguredLineItem"
+      ],
+      "scope": [
+        "role=guest",
         "surface=storefront-ui"
       ],
       "plane": "experiential",
@@ -1391,7 +1416,7 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
-      "disputed": 0,
+      "disputed": 1,
       "resolved": 1,
       "contested": 1
     },
@@ -2500,6 +2525,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-0A6D8B91",
+      "path": "entries/KB-0A6D8B91.md",
+      "subject": "Redesigned configurator: root required sections arrive with their first option selected, a dependent required section revealed later does not, and 'Before you add to cart' lists only unset required sections and gates Add to cart",
+      "question": "Which sections does 'Before you add to cart' list on a configurable PDP, and which required sections are preselected?",
+      "questions": [
+        "Is the first option of a required configuration section auto-selected on page load?",
+        "Is a dependent required section auto-selected when its parent is chosen?",
+        "When is Add to cart disabled on the redesigned configurable PDP?"
+      ],
+      "anchors": [
+        "/product/{id}",
+        "Query.productConfiguration",
+        "Mutation.createConfiguredLineItem"
+      ],
+      "scope": [
+        "product-type=configurable",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-0A8F736C",
       "path": "entries/KB-0A8F736C.md",
       "subject": "Mutation.changeCartCurrency keeps one default cart per currency: switching returns a different cart id, the source-currency cart stays behind, and line items are re-created with new ids on every switch",
@@ -3176,7 +3225,7 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
-      "disputed": 0,
+      "disputed": 1,
       "contested": 2
     },
     {
@@ -3330,7 +3379,7 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 1
     },
     {
       "id": "KB-0C936EC3",
@@ -9809,7 +9858,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -12147,6 +12196,23 @@
       "scope": [
         "module=sitebuilder",
         "surface=admin-designer"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-337413D6",
+      "path": "entries/KB-337413D6.md",
+      "subject": "On theme 2.65.0-pr-2780 the configurator tile groups lay out by option count and container width via --vc-variant-picker-group-columns (1 option full row, 2 halves, 3+ thirds on a ~1000px container) and 1rem gap",
+      "question": "How do the option tiles of a configurable product section lay out (columns and gap) on the PDP at desktop and 375px?",
+      "anchors": [
+        "/products-with-options/{id}/{id}"
+      ],
+      "scope": [
+        "feature=product-configuration",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -18375,7 +18441,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -23854,6 +23920,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-6123031B",
+      "path": "entries/KB-6123031B.md",
+      "subject": "Typing into an optional Text configuration section and then clearing it leaves an empty Text section in createConfiguredLineItem/addItem, and the cart line shows an empty component row for it",
+      "question": "Does an emptied custom-text field of a configurable product still go into addItem and onto the cart line?",
+      "questions": [
+        "Why does the cart Components list show a section name with no value?",
+        "Is an optional Text section that was typed in and cleared treated as unset?"
+      ],
+      "anchors": [
+        "Mutation.addItem",
+        "Mutation.createConfiguredLineItem",
+        "/cart"
+      ],
+      "scope": [
+        "section-type=text",
+        "surface=storefront-ui",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-614BDEDE",
       "path": "entries/KB-614BDEDE.md",
       "subject": "changeWishlist without scope silently drops a sharing message change",
@@ -25044,6 +25134,30 @@
         "currency=eur",
         "store=b2b-store",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-665AEFB6",
+      "path": "entries/KB-665AEFB6.md",
+      "subject": "A configuration section with 10+ options renders as a sortable table with search and Filters; the chosen option stays visible under any search or filter, and Reset filters clears filters and chips but not the search text",
+      "question": "How does the long option list of a configurable PDP section behave: search, filter counts, chips, Reset, sorting, chosen option?",
+      "questions": [
+        "Does Reset in the configurator options list clear the search box?",
+        "Do the filter counts in the configurator Filters dialog include the chosen option?",
+        "Is the selected option hidden when a filter excludes it?"
+      ],
+      "anchors": [
+        "/product/{id}",
+        "Query.productConfiguration"
+      ],
+      "scope": [
+        "product-type=configurable",
+        "surface=storefront-ui",
+        "viewport=desktop"
       ],
       "plane": "experiential",
       "status": "active",
@@ -39245,7 +39359,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -54416,6 +54530,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-E1026515",
+      "path": "entries/KB-E1026515.md",
+      "subject": "createConfiguredLineItem returns optionsPrice = sum of the chosen options' extended prices, and the redesigned PDP shows it as Options with Base price + Options = Total",
+      "question": "What does optionsPrice in the createConfiguredLineItem response hold, and how does the storefront PDP use it?",
+      "questions": [
+        "Does Mutation.createConfiguredLineItem return the options total separately from the line price?",
+        "Where does the Options amount in Price and delivery on a configurable PDP come from?",
+        "Is optionsPrice the unit or the extended price of an option with quantity 2?"
+      ],
+      "anchors": [
+        "Mutation.createConfiguredLineItem",
+        "/product/{id}"
+      ],
+      "scope": [
+        "product-type=configurable",
+        "surface=storefront-ui",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-E1030B1F",
       "path": "entries/KB-E1030B1F.md",
       "subject": "A page created and edited by an agent through Site Builder create_page and edit_page_draft on /admin/mcp shows in the Admin Shell Sites list as a Draft and its edit appears in the designer preview after a reload",
@@ -60342,6 +60480,23 @@
       "scope": [
         "feature=white-labeling",
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-F6BE3A77",
+      "path": "entries/KB-F6BE3A77.md",
+      "subject": "On theme 2.65.0-pr-2780 the applied-filter chip of the configurator Tyres list is white on #688198 at 12px bold, 4.05:1, an axe color-contrast violation in light and dark; the Apply button is 2.11:1",
+      "question": "Does the configurable PDP Tyres filter chip and Apply button pass colour contrast (WCAG 1.4.3) in light and dark?",
+      "anchors": [
+        "/products-with-options/{id}/{id}"
+      ],
+      "scope": [
+        "feature=product-configuration",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
