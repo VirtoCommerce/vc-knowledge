@@ -1,0 +1,2 @@
+{"at":"2026-12-17T08:14:49.543Z","kind":"session","session":"a47c2ca8","tools":77,"turns":1,"touchAt":[],"agents":4,"agentTools":181,"agentTouches":0,"firstAt":"2026-12-17T08:00:35.880Z","lastAt":"2026-12-17T08:14:49.360Z","who":"ivan-kalachikov"}
+{"at":"2026-12-17T08:14:50.112Z","kind":"flush","entries":0,"lines":23,"swept":["7f70b653.jsonl","b34dfa77.jsonl","c3b6bb19.jsonl","d1dee784.jsonl","ee225d3d.jsonl"],"retries":0,"ok":true,"convertedToConfirm":0,"who":"ivan-kalachikov"}
