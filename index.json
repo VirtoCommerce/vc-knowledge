@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-16T10:45:25.624Z",
-  "count": 2742,
+  "generated": "2026-12-17T15:50:19.244Z",
+  "count": 2743,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -18463,6 +18463,30 @@
       ],
       "scope": [
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-4BB1F06A",
+      "path": "entries/KB-4BB1F06A.md",
+      "subject": "Query.skyflowCards authenticates with Payments:Skyflow:IntegrationsAccount and fails with Skyflow 403 \"Insufficient permissions\" when that service account's role cannot query the vault table",
+      "question": "Why does Query.skyflowCards fail with \"Error trying to resolve field 'skyflowCards'\" after the Skyflow credentials were rotated?",
+      "questions": [
+        "Which Skyflow service account does the saved cards query use?",
+        "What does 'Failed to get bearer token' in SkyflowClient mean?",
+        "Why does initializeCartPayment fail for Skyflow while skyflowCards gets a token?",
+        "Skyflow 403 Query failed. Insufficient permissions on saved cards"
+      ],
+      "anchors": [
+        "Query.skyflowCards",
+        "Mutation.initializeCartPayment"
+      ],
+      "scope": [
+        "module=skyflow",
+        "surface=xapi"
       ],
       "plane": "experiential",
       "status": "active",
