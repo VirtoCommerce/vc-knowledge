@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-17T17:30:51.328Z",
-  "count": 2754,
+  "generated": "2026-12-18T08:33:46.506Z",
+  "count": 2756,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -9919,6 +9919,27 @@
       "anchors": [
         "/compare",
         "Query.compareList"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-29779548",
+      "path": "entries/KB-29779548.md",
+      "subject": "Storefront chips (vc-chip) have no pressed style: pressed looks exactly like hover, in light and dark mode",
+      "question": "Does a clickable chip on the storefront have a distinct pressed (active) state?",
+      "questions": [
+        "Is a pressed chip darker than its rest state in dark mode?",
+        "vc-chip :active style storefront",
+        "Why does a pressed filter chip look the same as a hovered one?"
+      ],
+      "anchors": [
+        "/cart"
       ],
       "scope": [
         "surface=storefront-ui"
@@ -49506,6 +49527,27 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-CD3F777F",
+      "path": "entries/KB-CD3F777F.md",
+      "subject": "Catalog category sidebar rows have a near-invisible hover background (about 1.05:1) and no active-row highlight",
+      "question": "Is the hovered row in the catalog category sidebar visibly distinct from the panel?",
+      "questions": [
+        "category-selector hover contrast dark mode",
+        "catalog sidebar subcategory hover colour",
+        "Does the catalog category sidebar highlight the current category?"
+      ],
+      "anchors": [
+        "/bolts"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
