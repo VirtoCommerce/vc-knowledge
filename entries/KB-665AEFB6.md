@@ -40,5 +40,13 @@ evidence:
     bodyHash: 42237fbb8a7d
     who: ivan-kalachikov
     note: "Read client-app/shared/catalog/utilities/configurationOptions.ts at the PR 2780 head: threshold 10 (CONFIGURATION_OPTIONS_LIST_THRESHOLD), search = all words over option name + visible property values, filter groups = properties with >1 distinct value plus a Price group (included/extra) only when both kinds exist, values OR-ed inside a group and groups AND-ed, counts follow the search and the other groups, sort localeCompare numeric with Included = 0 and missing values last, the selected product kept by filterOptions. Matches the entry."
+  - method: observation
+    deployment: vcst_aifactoryilya
+    conditions: theme=2.66.0-pr-2780-8da7f2bf; store=B2B-store; viewport=1920x1080 and 375x812
+    at: 2026-12-18T12:43:05.717Z
+    by: session:ca2dd75d
+    bodyHash: 42237fbb8a7d
+    who: ivan-kalachikov
+    note: "Re-walked on a 20-option fixture: Filters counts follow the current search (non-matching brands stay listed with count 0), Reset filters chip keeps the search text, sort keeps the filter, chosen row stays in its sorted position."
 ---
 20-option Product section (tyres): a table with Select, Image, Name, Brand, Rim, Size, Price columns; Name/Brand/Rim/Size/Price headers sort ascending then descending (aria-sort), natural numeric order for text, price numeric with 'Included' as 0, and sorting keeps the active filter. Search matches name/brand/size. The Filters dialog groups values by property (Brand, Rim, Size) plus Price (Included / Extra cost) with counts that follow the current search; applying a value shows exactly that many matching rows PLUS the chosen option when it does not match (pinned in its normal position, not moved to the top). Each applied value becomes a chip with 'Remove filter: <value>' and a 'Reset filters' chip; the Filters button shows the count. Both 'Reset filters' and the dialog's Reset clear filters and chips but leave the search text and its narrowed rows in place.
