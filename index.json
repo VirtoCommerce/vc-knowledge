@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-18T08:33:46.506Z",
-  "count": 2756,
+  "generated": "2026-12-18T08:45:26.779Z",
+  "count": 2757,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -62027,6 +62027,30 @@
       "scope": [
         "feature=white-labeling",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-FC2F10B4",
+      "path": "entries/KB-FC2F10B4.md",
+      "subject": "In dark mode the checked VcTabSwitch segment (Preferences menu Appearance switch, catalog Grid/List and Sort tabs) has the same fill as the surface behind it; only label and icon colour mark the selection",
+      "question": "How does the storefront show the selected option of the Preferences menu Appearance switch (Light/Dark/System) in dark mode?",
+      "questions": [
+        "Is the selected segment of a VcTabSwitch visible in dark mode?",
+        "What does the checked state of the tab switch look like on the catalog Sort tabs in dark mode?",
+        "Why does the selected Appearance option in the Preferences menu look the same as the others in dark mode?",
+        "What colour does the vc-tab-switch checked segment use and does it match the popover background?"
+      ],
+      "anchors": [
+        "/Dark/System"
+      ],
+      "scope": [
+        "component=vc-tab-switch",
+        "mode=dark",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
