@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-18T11:31:51.192Z",
-  "count": 2757,
+  "generated": "2026-12-18T11:34:04.854Z",
+  "count": 2758,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -39633,6 +39633,27 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-A28F1C64",
+      "path": "entries/KB-A28F1C64.md",
+      "subject": "Dark mode, Default/Mercury preset: VcTabSwitch hover text is accent-500 #1b789b, about 3.3-3.7:1, darker than its rest colour",
+      "question": "What contrast does the hovered option text of the storefront tab-switch control have in dark mode?",
+      "questions": [
+        "Does hovering the catalog Grid/List toggle in dark mode lower the text contrast?",
+        "What colour is the cart delivery Pickup/Shipping toggle text on hover in the dark theme?"
+      ],
+      "anchors": [
+        "/cart"
+      ],
+      "scope": [
+        "feature=dark-theme",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
