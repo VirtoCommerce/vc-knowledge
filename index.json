@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-18T12:23:00.156Z",
-  "count": 2760,
+  "generated": "2026-12-18T12:24:35.176Z",
+  "count": 2762,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -22476,6 +22476,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-59CFE5FB",
+      "path": "entries/KB-59CFE5FB.md",
+      "subject": "Query.productConfiguration returns each option product's category-scoped Product property values under options[].product.properties with propertyType PRODUCT",
+      "question": "Does Query.productConfiguration return option.product.properties for a configurable section's option products, and what binding must the values have?",
+      "questions": [
+        "How do I give configurable option products properties the storefront can read?",
+        "Which property type do option product properties have in productConfiguration?"
+      ],
+      "anchors": [
+        "Query.productConfiguration",
+        "POST /api/catalog/properties",
+        "POST /api/catalog/products"
+      ],
+      "scope": [
+        "principal=anonymous",
+        "product-type=configurable",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-59E4B5FC",
       "path": "entries/KB-59E4B5FC.md",
       "subject": "A configured product as an order line item: one line with configurationItems; on the 3.1000.x support line the stored order drops sectionId and storefront GraphQL exposes five fields, from XOrder 3.1005 the ids are exposed and from 3.1013 sectionId and sectionName cross",
@@ -27054,6 +27078,29 @@
       ],
       "scope": [
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-6E80E314",
+      "path": "entries/KB-6E80E314.md",
+      "subject": "The configurator's long-list filter groups and columns come from the option products' own visible Product-type properties; a property becomes a filter group only when it takes more than one value across the section's options",
+      "question": "Which option product properties does the storefront configurator use to build the filter groups and columns of a section with 10+ options?",
+      "questions": [
+        "Where do the Brand / Rim / Size filters of a configurable product option table come from?",
+        "Why does a property not appear as a filter in the configurator options list?",
+        "How many property columns does the configurator options table show?"
+      ],
+      "anchors": [
+        "Query.productConfiguration",
+        "/product/{id}"
+      ],
+      "scope": [
+        "product-type=configurable",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -39379,7 +39426,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
