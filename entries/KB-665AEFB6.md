@@ -25,5 +25,13 @@ evidence:
     at: 2026-12-17T16:14:01.401Z
     by: session:ca2dd75d
     who: ivan-kalachikov
+  - method: observation
+    deployment: vcst_aifactoryilya
+    conditions: theme=2.66.0-pr-2780-8da7-8da7f2bf; module:VirtoCommerce.XCart=3.1052.0-pr-162-792c; platform=3.1112.0; store=B2B-store; role=anonymous; viewport=1920x1080
+    at: 2026-12-18T11:31:32.401Z
+    by: session:ca2dd75d
+    bodyHash: 42237fbb8a7d
+    who: ivan-kalachikov
+    note: "Re-walked for the ticket documentation on the later theme build: 20-option section as a table, search narrows rows, filter counts per Brand/Rim/Size/Price, applied value becomes a chip while the chosen row stays listed in its own position, Price header sorts and keeps the filter. Same behaviour as recorded."
 ---
 20-option Product section (tyres): a table with Select, Image, Name, Brand, Rim, Size, Price columns; Name/Brand/Rim/Size/Price headers sort ascending then descending (aria-sort), natural numeric order for text, price numeric with 'Included' as 0, and sorting keeps the active filter. Search matches name/brand/size. The Filters dialog groups values by property (Brand, Rim, Size) plus Price (Included / Extra cost) with counts that follow the current search; applying a value shows exactly that many matching rows PLUS the chosen option when it does not match (pinned in its normal position, not moved to the top). Each applied value becomes a chip with 'Remove filter: <value>' and a 'Reset filters' chip; the Filters button shows the count. Both 'Reset filters' and the dialog's Reset clear filters and chips but leave the search text and its narrowed rows in place.
