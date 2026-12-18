@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-18T12:48:28.061Z",
-  "count": 2763,
+  "generated": "2026-12-18T13:30:30.519Z",
+  "count": 2764,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -1942,6 +1942,24 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-078698B7",
+      "path": "entries/KB-078698B7.md",
+      "subject": "First POST /graphql on every storefront page load answers 400 FIELDS_ON_CORRECT_TYPE: Query has no field themeSnapshot",
+      "question": "Why does every storefront page load issue a POST /graphql answered 400 on this stand?",
+      "anchors": [
+        "POST /graphql",
+        "Query.themeSnapshot"
+      ],
+      "scope": [
+        "layer=graphql-xapi",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
