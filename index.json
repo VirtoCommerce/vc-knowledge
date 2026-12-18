@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-18T11:34:04.854Z",
-  "count": 2758,
+  "generated": "2026-12-18T11:34:14.789Z",
+  "count": 2759,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -16086,6 +16086,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-40FFEEB3",
+      "path": "entries/KB-40FFEEB3.md",
+      "subject": "Dark mode, Default/Mercury preset on vc-frontend PR #2606: the VcEmptyView icon-on-plate icon is invisible on its plate (about 1.01:1)",
+      "question": "Is the icon of a VcEmptyView icon-on-plate empty state visible in dark mode on the Default/Mercury preset?",
+      "questions": [
+        "Why is the empty-state icon not visible in dark mode on the product page variations block?",
+        "What colour does the dark empty-view icon resolve to when additional-950 is black?",
+        "Does 'No variations match these filters' show its icon in the dark theme?"
+      ],
+      "anchors": [
+        "/catalog/catalog-product/{id}"
+      ],
+      "scope": [
+        "feature=dark-theme",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
