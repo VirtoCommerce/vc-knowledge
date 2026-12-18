@@ -58,5 +58,16 @@ evidence:
     contradicts: true
     contested: browser playwright-chrome vs chrome
     note: "Regression run, playwright-chrome lane, guest, 1440x900, home page, after clearing local/session storage: Dark pick set html.dark + vc-color-mode=dark and survived a reload; Light pick removed html.dark + vc-color-mode=light and survived a reload; System picked by click (no reload), emulating prefers-color-scheme dark added html.dark and emulating light afterwards removed it within 1 s, no reload. The stuck html.dark did not reproduce (1/1 on this lane), the third non-repro on this build."
+  - method: observation
+    deployment: vcst_dev
+    build: 8390ce3ebf33588e
+    conditions: theme=2.66.0-pr-2606-bda2-bda27b2e; browser=firefox; role=guest; viewport=1440x900; store=B2B-store
+    at: 2026-12-18T11:38:40.200Z
+    by: session:5d0cfb8c
+    bodyHash: 775b7feda124
+    who: ivan-kalachikov
+    contradicts: true
+    contested: theme 2.66.0-pr-2606-bda2-bda27b2e vs 2.64.0-pr-2701-be3f-be3fba7d; browser firefox vs chrome; virtocommerce.profileexperienceapimodule 3.1032.0 vs 3.1030.0; virtocommerce.xcart 3.1051.0 vs 3.1050.0-pr-152-7908; virtocommerce.xorder 3.1022.0-pr-63-02a2 vs 3.1020.0-pr-56-8568
+    note: "Regression run, Firefox lane, guest, 1440x900, home page, storage cleared. System picked by click (no reload): emulating prefers-color-scheme dark added html.dark, emulating light removed it within 0.8 s, and a second dark/light cycle did the same. Dark and Light picks each survived a reload (vc-color-mode dark/light, html.dark followed). The stuck html.dark did not reproduce on this newer build."
 ---
 Guest, Chrome at 1440x900 on the home page (GetPageContext permalink /), vc-color-mode=system. Emulating prefers-color-scheme dark adds the 'dark' class to html; emulating light afterwards leaves the 'dark' class in place until the page is reloaded (reproduced twice). Dark and Light picks persist across a reload (vc-color-mode dark/light, html.dark follows). No doc statement was checked, so this is recorded as a suspected defect, not asserted as expected behaviour.
