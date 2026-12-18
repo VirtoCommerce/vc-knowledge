@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated": "2026-12-18T11:41:09.138Z",
+  "generated": "2026-12-18T11:42:06.154Z",
   "count": 2759,
   "entries": [
     {
@@ -9947,7 +9947,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-29A75D95",
@@ -49591,7 +49592,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-CD451F5C",
