@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-18T12:24:35.176Z",
-  "count": 2762,
+  "generated": "2026-12-18T12:48:28.061Z",
+  "count": 2763,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -13445,6 +13445,24 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-38176C02",
+      "path": "entries/KB-38176C02.md",
+      "subject": "On a configurable PDP the sale option tile shows the sale price with the list price struck and a -N% badge, and Total shows the struck list total beside the actual sale total",
+      "question": "How does the configurable PDP show a discounted option tile and the Total when the base and the option are on sale?",
+      "anchors": [
+        "/product/{id}",
+        "Mutation.createConfiguredLineItem"
+      ],
+      "scope": [
+        "product-type=configurable",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {

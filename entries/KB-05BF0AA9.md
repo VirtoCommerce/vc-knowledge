@@ -21,5 +21,13 @@ evidence:
     at: 2026-12-17T17:20:39.267Z
     by: session:ca2dd75d
     who: ivan-kalachikov
+  - method: observation
+    deployment: vcst_aifactoryilya
+    conditions: theme=2.66.0-pr-2780-8da7f2bf; module:VirtoCommerce.XCart=3.1052.0-pr-162
+    at: 2026-12-18T12:43:06.006Z
+    by: session:ca2dd75d
+    bodyHash: 47eceba114c7
+    who: ivan-kalachikov
+    note: "Minimal command (storeId, userId, lineItemId, configurationSections: []) on a laptop line with two required sections: HTTP 200, errors[] empty, validationErrors [CONFIGURATION_SECTION_REQUIRED], both configurationItems kept in the response and in a follow-up cart query."
 ---
 Personal buyer, configured line of a configurable laptop with two required Product sections (RAM, Storage) in the default cart. (1) changeCartConfiguredItem with configurationSections [{sectionId: 00000000-0000-0000-0000-000000000000, type: Product, option: {productId: "any-id", quantity: 1}}]: HTTP 200, data.changeCartConfiguredItem null, errors[0].extensions.code INVALID_OPERATION, details = System.InvalidOperationException "Product with id any-id not found" thrown from XCart CreateConfiguredLineItemHandler (unhandled, stack trace in the response). (2) Same sectionId 0000… with a real option productId of the laptop: HTTP 200, no errors, validationErrors [CONFIGURATION_SECTION_REQUIRED "Required sections are missing", CONFIGURATION_SECTION_NOT_FOUND "Configuration section with ID … not found"]. (3) configurationSections []: HTTP 200, no errors, validationErrors [CONFIGURATION_SECTION_REQUIRED]. In all three the line keeps both original configurationItems (follow-up cart query and the storefront /cart Components list agree). So the section check reports through validationErrors, while an unknown option product escapes as an unhandled exception — unlike addItem, which reports an unknown product as CART_PRODUCT_UNAVAILABLE. Note: the old selection `errors { code description }` on CartType no longer exists (400 FIELDS_ON_CORRECT_TYPE), and ConfigurationSectionInput takes `option`, not `value`.
