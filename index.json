@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-18T11:42:06.154Z",
-  "count": 2759,
+  "generated": "2026-12-18T11:58:25.416Z",
+  "count": 2760,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -55034,6 +55034,23 @@
       ],
       "scope": [
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-E28C0B59",
+      "path": "entries/KB-E28C0B59.md",
+      "subject": "changeCartConfiguredItem takes ConfigurationSectionInput (sectionId, type, option, customText, fileUrls) and returns CartType, which has validationErrors but no errors field",
+      "question": "What is the input shape of changeCartConfiguredItem configurationSections, and where do configuration validation errors appear on CartType?",
+      "anchors": [
+        "Mutation.changeCartConfiguredItem"
+      ],
+      "scope": [
+        "product-type=configurable",
+        "surface=xapi"
       ],
       "plane": "experiential",
       "status": "active",
