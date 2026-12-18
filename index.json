@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-18T14:23:33.416Z",
-  "count": 2764,
+  "generated": "2026-12-18T14:30:33.923Z",
+  "count": 2765,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -62219,6 +62219,24 @@
         "Mutation.changeCartItemsQuantity"
       ],
       "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-FC8C8D8E",
+      "path": "entries/KB-FC8C8D8E.md",
+      "subject": "On a configurable PDP the Total price container has no aria-live/aria-atomic; a price change after an option click produces no live-region mutation",
+      "question": "Is the configurable product PDP price change announced to screen readers (aria-live) when an option tile is selected?",
+      "anchors": [
+        "/products-with-options/cfg-parents/agent-test-cfg-032",
+        "Query.productConfiguration"
+      ],
+      "scope": [
+        "product-type=configurable",
         "surface=storefront-ui"
       ],
       "plane": "experiential",
