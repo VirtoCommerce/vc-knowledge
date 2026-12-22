@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-22T20:00:24.892Z",
-  "count": 2775,
+  "generated": "2026-12-22T20:29:41.058Z",
+  "count": 2776,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -5191,6 +5191,26 @@
       "trust": 2,
       "disputed": 0,
       "resolved": 2
+    },
+    {
+      "id": "KB-14546AED",
+      "path": "entries/KB-14546AED.md",
+      "subject": "Reorder on the storefront Orders page lowers a line to the stock left and warns after adding; a product with zero stock is listed apart and not added",
+      "question": "What does Reorder on /account/orders do when a product has less stock than was ordered, or none?",
+      "questions": [
+        "Does reordering an order cap the quantity at available stock?",
+        "Can an out of stock product be reordered from the Items tab of the orders page?"
+      ],
+      "anchors": [
+        "/account/orders"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-1470C599",
