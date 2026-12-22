@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-22T19:59:58.634Z",
-  "count": 2772,
+  "generated": "2026-12-22T20:00:24.892Z",
+  "count": 2775,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -9555,6 +9555,23 @@
       "disputed": 0
     },
     {
+      "id": "KB-2737F077",
+      "path": "entries/KB-2737F077.md",
+      "subject": "On /account/orders order statuses are multi-select chips with counts above the list; Reset filters clears them all",
+      "question": "How do I filter /account/orders by status, and can several statuses be chosen at once?",
+      "anchors": [
+        "/account/orders"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-2765437F",
       "path": "entries/KB-2765437F.md",
       "subject": "On vc-frontend 2.62 the /account/missions 'Redeem your points' banner renders title and text only, with no link or button to the rewards catalogue",
@@ -11827,7 +11844,7 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
-      "disputed": 0,
+      "disputed": 1,
       "contested": 1
     },
     {
@@ -18976,6 +18993,22 @@
       "plane": "experiential",
       "status": "active",
       "trust": 4,
+      "disputed": 0
+    },
+    {
+      "id": "KB-4C5EA903",
+      "path": "entries/KB-4C5EA903.md",
+      "subject": "Reorder on a row of /account/orders opens a popup with the order's quantities at current prices and stock; lines can be unticked and quantities changed before adding",
+      "question": "What does the Reorder button in the /account/orders list do, and which prices does it use?",
+      "anchors": [
+        "/account/orders"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -37292,7 +37325,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -41079,6 +41112,22 @@
         "browser=firefox",
         "design=classic",
         "session=guest",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-A7FE28BA",
+      "path": "entries/KB-A7FE28BA.md",
+      "subject": "Order search on /account/orders finds orders by a product's name or SKU, puts the matching product first in the row and highlights a name match but not a SKU match",
+      "question": "Can /account/orders be searched by product name or SKU, and how is the match shown?",
+      "anchors": [
+        "/account/orders"
+      ],
+      "scope": [
         "surface=storefront-ui"
       ],
       "plane": "experiential",
