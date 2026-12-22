@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-22T10:07:31.919Z",
-  "count": 2768,
+  "generated": "2026-12-22T10:07:48.519Z",
+  "count": 2770,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -22008,6 +22008,23 @@
       "disputed": 1
     },
     {
+      "id": "KB-5727E01D",
+      "path": "entries/KB-5727E01D.md",
+      "subject": "In the Items view of /account/orders, Reorder adds the quantity of the last order in one addItemsCart request; several selected products also go in one request",
+      "question": "Which quantity does Reorder in the Items view of /account/orders add to the cart, and how many requests does a bulk reorder send?",
+      "anchors": [
+        "/account/orders",
+        "Mutation.addItemsCart"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-5748288B",
       "path": "entries/KB-5748288B.md",
       "subject": "Site Builder: the first Query.themeSnapshot read of a store with no theme publication creates publication 1 from the live theme files",
@@ -23098,6 +23115,23 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-5BF46744",
+      "path": "entries/KB-5BF46744.md",
+      "subject": "organizationPurchasedProducts and organizationOrders answer any member of the organization, also one without xapi:my_organization:order:view; only non-members and guests are refused",
+      "question": "Do organizationOrders and organizationPurchasedProducts check the xapi:my_organization:order:view permission or only organization membership?",
+      "anchors": [
+        "Query.organizationPurchasedProducts",
+        "Query.organizationOrders"
+      ],
+      "scope": [
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
