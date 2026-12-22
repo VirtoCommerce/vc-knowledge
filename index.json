@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-22T20:53:54.962Z",
-  "count": 2777,
+  "generated": "2026-12-22T21:08:06.976Z",
+  "count": 2778,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -46037,6 +46037,24 @@
       "trust": 1,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-BB6A5A00",
+      "path": "entries/KB-BB6A5A00.md",
+      "subject": "On a phone, tapping 'Check it out' in the Details sheet of a configurable product closes the sheet, scrolls to the unfilled required section and briefly highlights it",
+      "question": "What does 'Check it out' in the Details sheet of the bottom bar do on a configurable product page on a phone?",
+      "anchors": [
+        "/product/{id}"
+      ],
+      "scope": [
+        "product-type=configurable",
+        "surface=storefront-ui",
+        "viewport=mobile"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-BB6B9B7E",
