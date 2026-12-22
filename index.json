@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-22T10:02:26.931Z",
-  "count": 2766,
+  "generated": "2026-12-22T10:07:31.919Z",
+  "count": 2768,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -16262,6 +16262,24 @@
       "disputed": 0
     },
     {
+      "id": "KB-4153FD70",
+      "path": "entries/KB-4153FD70.md",
+      "subject": "Query.orders drops a keyword the search-phrase grammar cannot parse and returns all of the buyer's own orders",
+      "question": "What does Query.orders return when the filter keyword is a product name with an inch quote, a percent sign or square brackets?",
+      "anchors": [
+        "Query.orders",
+        "/account/orders"
+      ],
+      "scope": [
+        "module=xorder",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-4167A6EB",
       "path": "entries/KB-4167A6EB.md",
       "subject": "On vc-frontend-next 3.3.0 /sign-in opens in the email one-time-code view; password sign-in is behind 'Sign in with a password instead' and posts /connect/token",
@@ -23100,6 +23118,24 @@
       ],
       "scope": [
         "surface=rest",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-5C45B6AE",
+      "path": "entries/KB-5C45B6AE.md",
+      "subject": "Query.orders keyword matches line item product name and SKU, by word prefix, with the words allowed to be on different lines of one order",
+      "question": "Which order fields does the Query.orders keyword search match, and must all words be on one line?",
+      "anchors": [
+        "Query.orders",
+        "Query.organizationOrders"
+      ],
+      "scope": [
+        "module=xorder",
         "surface=xapi"
       ],
       "plane": "experiential",
