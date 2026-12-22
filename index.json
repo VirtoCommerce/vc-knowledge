@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-22T20:29:41.058Z",
-  "count": 2776,
+  "generated": "2026-12-22T20:53:54.962Z",
+  "count": 2777,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -34997,6 +34997,24 @@
       "scope": [
         "module=virtocommerce.taskmanagement",
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-8DC00F6A",
+      "path": "entries/KB-8DC00F6A.md",
+      "subject": "Clicking 'Check it out' in the price block of a configurable product page scrolls to the unfilled required section and briefly highlights the whole section",
+      "question": "What does 'Check it out' under 'Before you add to cart' do on a configurable product page?",
+      "anchors": [
+        "/product/{id}"
+      ],
+      "scope": [
+        "product-type=configurable",
+        "surface=storefront-ui",
+        "viewport=desktop"
       ],
       "plane": "experiential",
       "status": "active",
