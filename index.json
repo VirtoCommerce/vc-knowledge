@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-24T11:15:52.580Z",
-  "count": 2795,
+  "generated": "2026-12-24T11:16:19.651Z",
+  "count": 2798,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -7098,6 +7098,25 @@
       "disputed": 0
     },
     {
+      "id": "KB-1C09ADA7",
+      "path": "entries/KB-1C09ADA7.md",
+      "subject": "With Marketing 3.1014.0-pr-300 the Admin blade and Admin Shell block Create/Save when promotion Expiration < Start; equal or empty dates are valid",
+      "question": "Does the Admin promotion blade or Admin Shell stop saving a promotion whose expiration date is earlier than its start date?",
+      "anchors": [
+        "PUT /api/marketing/promotions",
+        "POST /api/marketing/promotions",
+        "/apps/admin-shell#/marketing/promotion/:id"
+      ],
+      "scope": [
+        "module=virtocommerce.marketing@3.1014.0-pr-300",
+        "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-1C1010B1",
       "path": "entries/KB-1C1010B1.md",
       "subject": "Site Builder page Visibility off hides a published page from anonymous visitors only; an Organization restriction serves it only to buyers of that organization",
@@ -12952,7 +12971,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 5,
+      "trust": 6,
       "disputed": 0
     },
     {
@@ -28853,6 +28872,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-7477E3ED",
+      "path": "entries/KB-7477E3ED.md",
+      "subject": "The Admin promotion blade saves a promotion whose expiration date is earlier than its start date, with no validation",
+      "question": "Admin SPA promotion detail blade: does saving a promotion with endDate earlier than startDate get validated (PUT /api/marketing/promotions)?",
+      "questions": [
+        "Can a promotion be created with an end date before its start date?",
+        "Does POST /api/marketing/promotions reject endDate < startDate?",
+        "Is there a date range check on the New promotion blade?"
+      ],
+      "anchors": [
+        "POST /api/marketing/promotions",
+        "GET /api/marketing/promotions/{id}"
+      ],
+      "scope": [
+        "surface=admin-ui",
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-747FEC71",
       "path": "entries/KB-747FEC71.md",
       "subject": "Admin Returns: a decided line keeps its Price editable and the Line items Save persists it",
@@ -38831,6 +38873,25 @@
       "scope": [
         "module=pages",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-9CC62D95",
+      "path": "entries/KB-9CC62D95.md",
+      "subject": "Admin promotion blade and Admin Shell block Create/Save when Expiration date is earlier than Start date (datetime comparison; equal and empty dates are valid)",
+      "question": "Does the Admin promotion editor reject an Expiration date earlier than the Start date, and how are equal dates and time of day treated?",
+      "anchors": [
+        "PUT /api/marketing/promotions",
+        "POST /api/marketing/promotions",
+        "/apps/admin-shell#/marketing/promotion/{id}"
+      ],
+      "scope": [
+        "entity=promotion",
+        "surface=admin-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -55062,7 +55123,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
