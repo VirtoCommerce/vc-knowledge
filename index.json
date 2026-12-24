@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-24T11:12:39.964Z",
-  "count": 2783,
+  "generated": "2026-12-24T11:13:43.880Z",
+  "count": 2788,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -1386,7 +1386,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -23645,7 +23645,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -25445,6 +25445,28 @@
         "role=sales-rep",
         "surface=storefront-ui",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-6647B822",
+      "path": "entries/KB-6647B822.md",
+      "subject": "On vcst_qa the notification journal redacts MfaSignInEmailNotification bodies, so the MFA sign-in code cannot be read from it",
+      "question": "POST /api/notifications/journal MfaSignInEmailNotification body REDACTED on vcst_qa: how to read the sign-in code?",
+      "questions": [
+        "Can a test read the MFA email code from the notification journal on vcst_qa?",
+        "Why does readLatestMfaCode throw EmailContentRedacted?",
+        "Where do MFA sign-in codes come from when the journal is redacted?"
+      ],
+      "anchors": [
+        "POST /api/notifications/journal"
+      ],
+      "scope": [
+        "notification=mfasigninemailnotification",
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",
@@ -28975,6 +28997,32 @@
       "contested": 2
     },
     {
+      "id": "KB-75657DBB",
+      "path": "entries/KB-75657DBB.md",
+      "subject": "In a store with MultiFactorAuthentication.StoreMode=AdminManaged, a customer whose own MFA mode is Required gets the email-code step on storefront password sign-in even with global MultiFactorAuthentication.Enabled=false; other users with mode Off and the admin are not challenged",
+      "question": "Does a per-user MFA mode Required challenge a storefront password sign-in when global MFA is off?",
+      "questions": [
+        "How do I make one test user sign in with MFA without turning MFA on for everybody?",
+        "Does PUT /api/mfa/modes/users/{userId} Required take effect in a StoreMode=Disabled store?",
+        "What does GET /api/mfa/modes/users/{userId}/status report for a Required user in an AdminManaged store?"
+      ],
+      "anchors": [
+        "PUT /api/mfa/modes/users/{id}",
+        "GET /api/mfa/modes/users/{id}/status",
+        "/sign-in",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "principal=customer",
+        "setting=multifactorauthentication.storemode=adminmanaged",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-7568B90C",
       "path": "entries/KB-7568B90C.md",
       "subject": "Barcode scanner blade freezes field order while editing and guards Save, Reset and closing with unsaved changes",
@@ -29630,6 +29678,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-782DA0DF",
+      "path": "entries/KB-782DA0DF.md",
+      "subject": "With Stores.EmailVerificationRequired=true and EmailVerificationEnabled=true, an unverified user's password sign-in is denied with user_is_locked_out, so the storefront shows the generic 'You have been blocked' page instead of its email_verification_is_required message",
+      "question": "What happens when a self-registered user who has not confirmed the email signs in with a password on a store with email verification enabled and required?",
+      "questions": [
+        "Which error does POST /connect/token return for an unverified-email user when the store requires email verification?",
+        "Does the storefront show 'Email verification required' to an unverified user on a store with EmailVerificationRequired=true?",
+        "Does EmailVerificationRequired=true alone (EmailVerificationEnabled=false) block sign-in of an unverified user?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "/sign-in",
+        "/sign-up"
+      ],
+      "scope": [
+        "principal=customer",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-782E9FA3",
       "path": "entries/KB-782E9FA3.md",
       "subject": "When GetOrders fails on /account/dashboard, My recent orders shows only \"Couldn't load orders\" with no retry control, while the stat cards, sidebar and header keep working and no toast appears",
@@ -30222,7 +30294,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -55435,6 +55507,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-E262A182",
+      "path": "entries/KB-E262A182.md",
+      "subject": "On vcptcore_qa1 (2026-12-14) the saved-card builds are gone: no savedPaymentMethods/cardPaymentMethods/addSavedPaymentMethod in the schema, /account/payment-methods is a 404 and the account menu has no Payment methods entry",
+      "question": "Can saved credit cards (savedPaymentMethods, /account/payment-methods) be tested on vcptcore_qa1 right now?",
+      "questions": [
+        "Which stand carries the VCST-7285 saved-card module builds?",
+        "Does vcptcore_qa1 have the Payment stored-credential PR build deployed?"
+      ],
+      "anchors": [
+        "/account/payment-methods",
+        "Query.savedPaymentMethods",
+        "Query.cardPaymentMethods"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-E28C0B59",
       "path": "entries/KB-E28C0B59.md",
       "subject": "changeCartConfiguredItem takes ConfigurationSectionInput (sectionId, type, option, customText, fileUrls) and returns CartType, which has validationErrors but no errors field",
@@ -61768,6 +61863,24 @@
       ],
       "scope": [
         "role=b2b-buyer",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-F94FFABC",
+      "path": "entries/KB-F94FFABC.md",
+      "subject": "On vcptcore_qa1 /account/saved-credit-cards shows 'You have not saved any credit cards yet' while Query.skyflowCards fails with \"Error trying to resolve field 'skyflowCards'\" — a resolver error and a genuinely empty list render the same",
+      "question": "What does /account/saved-credit-cards show on vcptcore_qa1 when the skyflowCards query fails?",
+      "anchors": [
+        "/account/saved-credit-cards",
+        "Query.skyflowCards"
+      ],
+      "scope": [
+        "payment=skyflow",
         "surface=storefront-ui"
       ],
       "plane": "experiential",
