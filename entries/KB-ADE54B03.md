@@ -49,5 +49,13 @@ evidence:
     bodyHash: b6a6c376a8fa
     who: Lenajava1
     note: "Next 3.4.0: Sales Statistics block with Current year pressed; tiles Sales $4K / Orders 8 / AOV $501 equal the sums of the page's own GetMonthlyOrderStatistics (8 orders, $4,011.36)."
+  - method: observation
+    deployment: vcst_qa
+    build: c6fc24ac381443b5
+    conditions: platform=3.1111.0; theme=2.64.0-alpha.2728; store=B2B-store; role=Organization buyer
+    at: 2026-12-10T07:43:33.543Z
+    by: session:8189840c
+    bodyHash: b6a6c376a8fa
+    note: "2026-12-10: the four stat cards, then Sales Statistics (Current year by default, four KPI tiles, Monthly sales chart), then My recent orders. The load issues GetOrderStatistics, GetMonthlyOrderStatistics and GetOrderStatisticsHistory."
 ---
 Signed in as an organization buyer on vcst, /account/dashboard shows the four stat cards (Orders placed · Week, · MTD, · YTD, Avg order value), then a full-width "SALES STATISTICS" card with an "All orders →" link, then My recent orders. The block has a period switch (6 months | 12 months | Current year | Q1–Q4; Current year by default), four KPI tiles (Sales, Orders, Average order value, "<Month> to date · day N of M" with a progress bar and a projected month end), and two charts — "Monthly sales · <period>" and "Average order value" — each with its own Last year switch, an "Upcoming" placeholder for future months and a "Cancelled orders excluded" note. Picking Q4 changed the tiles and limited the chart to Oct–Dec. The block calls GetMonthlyOrderStatistics per selected period. The Last year switches expose no pressed or checked state in the accessibility tree (two same-named buttons).

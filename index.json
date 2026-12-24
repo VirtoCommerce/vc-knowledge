@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-22T21:08:06.976Z",
-  "count": 2778,
+  "generated": "2026-12-24T11:11:55.549Z",
+  "count": 2780,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -23493,7 +23493,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -31869,7 +31869,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -32789,6 +32789,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-84D8002B",
+      "path": "entries/KB-84D8002B.md",
+      "subject": "On a full load of /account/dashboard, the Sales Statistics KPI tiles grow 18 px when GetMonthlyOrderStatistics returns and push both charts down, which puts page CLS above 0.1 at 1280x900",
+      "question": "Does /account/dashboard shift layout when the Sales Statistics chart and KPI tiles load, and is space reserved for them?",
+      "questions": [
+        "Why does the account dashboard fail the CLS 0.1 check?",
+        "Do the Sales Statistics KPI tiles have a skeleton while loading?",
+        "What moves section.reporting-chart on /account/dashboard?",
+        "Is the dashboard CLS above 0.1 without network throttling?"
+      ],
+      "anchors": [
+        "/account/dashboard",
+        "Query.orderStatistics"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "viewport=1280"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-84E540DD",
       "path": "entries/KB-84E540DD.md",
       "subject": "a promotion body ignores inline coupons; coupons are added through /coupons/add",
@@ -32943,6 +32967,27 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-860D7C5B",
+      "path": "entries/KB-860D7C5B.md",
+      "subject": "/company/info shows only the empty upload state in the Company logo block when the organization has no logo of its own",
+      "question": "/company/info Company logo block when the organization has no own logo (isOrganizationLogoUploaded false): is a store-logo preview or a delete button shown?",
+      "questions": [
+        "what does the company logo block on /company/info render for an org without its own logo",
+        "is the store logo previewed as fallback on the company info page when the org has no logo",
+        "is there a disabled delete logo button on /company/info for an org with no logo"
+      ],
+      "anchors": [
+        "/company/info"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -42827,7 +42872,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0
     },
     {
@@ -45154,7 +45199,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -56947,7 +56992,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
