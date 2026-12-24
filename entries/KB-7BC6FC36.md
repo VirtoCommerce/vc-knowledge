@@ -127,5 +127,13 @@ evidence:
     bodyHash: 7d17b2f3b058
     who: Lenajava1
     note: "Theme 2.64.0-alpha.2728, Chrome, personal account: USD->EUR on the USD-only PEPSI 201482 PDP shows Price €0.00, disabled stepper, In stock 906, no unavailability message; GetProduct EUR isAvailable=false, isBuyable=false. Still present."
+  - method: observation
+    deployment: vcst_qa
+    conditions: platform=3.1120.0; theme=2.66.0-alpha.2764
+    at: 2026-12-24T02:14:35.190Z
+    by: session:f6ace894
+    bodyHash: 7d17b2f3b058
+    defect: VCST-6605
+    note: EUR PDP of product without EUR price shows 0.00 placeholder, no unavailable message
 ---
 Signed-in buyer, store with USD+EUR. Product priced only in USD (xAPI EUR price.actual 0, isBuyable false). Header currency -> EUR: product page 'Price and delivery' reads 'Price: €0.00', quantity stepper and input disabled, in-stock badge still shown, no message that the product is unavailable in this currency. The cart (converted to EUR) shows that line at €0.00; catalog cards show '€0.00'. A product with an EUR price shows its EUR price-list value, not a conversion.

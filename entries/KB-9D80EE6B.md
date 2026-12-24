@@ -42,5 +42,13 @@ evidence:
     bodyHash: 614d3b7430a5
     who: Lenajava1
     note: "2026-12-09 Firefox: Remember me unchecked by default; checked, the session survived closing the tab and opening /account in a new tab of the same context; unchecked, a new browser context opened /account -> /sign-in?returnUrl=/account/dashboard. Clicking the checkbox input itself is intercepted by the indicator span; the label toggles it."
+  - method: observation
+    deployment: vcst_qa
+    build: 8dee15e018914613
+    conditions: platform=3.1120.0; theme=2.66.0-alpha.2764
+    at: 2026-12-24T00:33:49.236Z
+    by: session:f6ace894
+    bodyHash: 614d3b7430a5
+    note: Unchecked, the session survived closing the tab and opening /account in a new tab of the same context; a new browser context was signed out; token request identical (no remember param).
 ---
 The Remember me checkbox on the storefront /sign-in page is vestigial UI with no backend contract. With it on or off the token request is identical (scope offline_access always), the session is persisted the same way in local storage, and the same long-lived refresh token is issued. The feature was never implemented, per the product owner - treat it as a known gap or feature request, not a defect.

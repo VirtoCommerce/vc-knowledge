@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-24T11:19:51.830Z",
-  "count": 2835,
+  "generated": "2026-12-24T11:20:32.231Z",
+  "count": 2838,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -1915,7 +1915,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -2627,7 +2627,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -4355,7 +4355,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -7496,6 +7496,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-1D03048B",
+      "path": "entries/KB-1D03048B.md",
+      "subject": "On vc-frontend 2.66 category pages the sort control is a 'Sort by' radiogroup (Featured, Price up, Price down, Newest), not a combobox; choosing one writes ?sort=<code> and the choice survives infinite-scroll loading",
+      "question": "What control renders the sort options on a storefront category page, and how is the selected sort reflected in the URL?",
+      "questions": [
+        "Is the category sort a dropdown or radio buttons on theme 2.66?",
+        "Which URL parameter does the category sort set?",
+        "Does the category sort persist after scrolling loads more products?"
+      ],
+      "anchors": [
+        "/home-appliances",
+        "Query.products"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "theme=vc-frontend"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-1D490FB3",
       "path": "entries/KB-1D490FB3.md",
       "subject": "Place order from /cart as a personal user triggers UpdateMemberAddresses that returns 200 with a VALIDATION error while the order still completes",
@@ -8814,7 +8837,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -17555,7 +17578,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -18448,7 +18471,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0,
       "resolved": 1
     },
@@ -26780,6 +26803,24 @@
       "disputed": 0
     },
     {
+      "id": "KB-69D680C8",
+      "path": "entries/KB-69D680C8.md",
+      "subject": "Theme 2.66 desktop header shows no 'operator logged in as customer' banner during Login on behalf; the banner exists only in the mobile main menu",
+      "question": "Is there an impersonation banner in the desktop storefront header during a Login-on-behalf session?",
+      "anchors": [
+        "/account/impersonate/{id}",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-69D90CC1",
       "path": "entries/KB-69D90CC1.md",
       "subject": "GET /api/mfa/modes/users/{id}/status and /organizations/{id}/status return per-store requirement rows; unknown mode answers 400, unknown user 404, anonymous 401",
@@ -29521,7 +29562,7 @@
       "plane": "experiential",
       "status": "active",
       "trust": 7,
-      "disputed": 1,
+      "disputed": 2,
       "contested": 2
     },
     {
@@ -31205,7 +31246,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 13,
+      "trust": 14,
       "disputed": 0
     },
     {
@@ -32512,7 +32553,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -36539,7 +36580,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0
     },
     {
@@ -38993,7 +39034,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 8,
+      "trust": 9,
       "disputed": 0,
       "contested": 1
     },
@@ -39604,7 +39645,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -44994,7 +45035,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -48915,7 +48956,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -54991,7 +55032,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0
     },
     {
@@ -55430,7 +55471,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 5,
+      "trust": 6,
       "disputed": 0
     },
     {
@@ -58238,7 +58279,7 @@
       "status": "active",
       "trust": 2,
       "disputed": 0,
-      "contested": 1
+      "contested": 2
     },
     {
       "id": "KB-E9C7F5A3",
@@ -59764,7 +59805,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -61166,6 +61207,29 @@
       "scope": [
         "surface=storefront-ui",
         "viewport=mobile"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-F257A66C",
+      "path": "entries/KB-F257A66C.md",
+      "subject": "On theme 2.66.0-alpha.2764 the /search sort control is a 4-option radiogroup (Featured, Price ↑, Price ↓, Newest) although Query.products returns 7 sortings",
+      "question": "Which sort options does the storefront /search page render, and do they match the sortings the products query returns?",
+      "questions": [
+        "Is the storefront sort dropdown still built from the API sortings on theme 2.66?",
+        "Can a shopper sort search results alphabetically on /search?",
+        "What does the Sort by control on /search look like on vc-frontend 2.66?"
+      ],
+      "anchors": [
+        "/search",
+        "Query.products"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "viewport=desktop"
       ],
       "plane": "experiential",
       "status": "active",
