@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-24T11:13:43.880Z",
-  "count": 2788,
+  "generated": "2026-12-24T11:14:33.992Z",
+  "count": 2793,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -2630,6 +2630,27 @@
       "disputed": 0
     },
     {
+      "id": "KB-0AA1451C",
+      "path": "entries/KB-0AA1451C.md",
+      "subject": "A customer bound to another store gets user_cannot_login_in_store on a B2B-store password grant when no MFA applies, but two_factor_required first when the user's organization requires MFA",
+      "question": "Does an organization MFA requirement challenge a customer of another store who signs in through the B2B-store storefront, and what does the grant answer without it?",
+      "questions": [
+        "Can a customer bound to a run store sign in on the shared storefront?",
+        "Is the MFA challenge answered before user_cannot_login_in_store?"
+      ],
+      "anchors": [
+        "POST /connect/token"
+      ],
+      "scope": [
+        "module=virtocommerce.mfa",
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-0AB32990",
       "path": "entries/KB-0AB32990.md",
       "subject": "The Admin price-list item grid will not save a LIST price of 0 (Save stays disabled; 0.01 enables it), but it does save a SALE price of 0",
@@ -3838,6 +3859,24 @@
       "disputed": 0
     },
     {
+      "id": "KB-0E925128",
+      "path": "entries/KB-0E925128.md",
+      "subject": "On the storefront MFA code step a wrong code shows only the inline 'That code didn't work.' alert; no generic 'Something went wrong' alert appears while the mfa grant is in flight",
+      "question": "Does the storefront MFA code step flash a generic 'Something went wrong' alert while a wrong code is being checked?",
+      "anchors": [
+        "/sign-in",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "feature=mfa",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-0EABB292",
       "path": "entries/KB-0EABB292.md",
       "subject": "On /cart each line's 'In stock' chip renders an inline svg with id=\"icon\", so the page holds duplicate ids (one per cart line)",
@@ -4712,7 +4751,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0,
       "resolved": 2
     },
@@ -5089,7 +5128,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 5,
+      "trust": 6,
       "disputed": 0
     },
     {
@@ -14030,7 +14069,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -22275,7 +22314,7 @@
       "status": "active",
       "trust": 2,
       "disputed": 0,
-      "contested": 1
+      "contested": 2
     },
     {
       "id": "KB-588D169F",
@@ -25295,6 +25334,29 @@
       "scope": [
         "feature=configurable-products",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-65809E21",
+      "path": "entries/KB-65809E21.md",
+      "subject": "Storefront MFA code step on code_expired returns to the password form with the server's English description \"The code has expired. Request a new one.\" in every locale; a wrong code on an expired ticket also answers code_expired",
+      "question": "What does the storefront show when an expired MFA sign-in code is submitted, and is it localized?",
+      "questions": [
+        "Does the storefront translate the code_expired MFA error?",
+        "What happens on /sign-in after grant_type=mfa answers code_expired?",
+        "Is the age of an MFA code checked before its value?"
+      ],
+      "anchors": [
+        "/sign-in",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "feature=mfa",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -29652,7 +29714,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -33076,6 +33138,24 @@
         "/company/info"
       ],
       "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-861B6129",
+      "path": "entries/KB-861B6129.md",
+      "subject": "A locale prefix the storefront's store does not list renders the 404 page: /de/sign-in is 'Page not found' when the store bound to the storefront host has only en-US",
+      "question": "What does the storefront show for /de/sign-in when the store bound to the storefront host has no de-DE language?",
+      "anchors": [
+        "/de/sign-in",
+        "/sign-in"
+      ],
+      "scope": [
+        "feature=localization",
         "surface=storefront-ui"
       ],
       "plane": "experiential",
@@ -46402,6 +46482,30 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-BC5B6D57",
+      "path": "entries/KB-BC5B6D57.md",
+      "subject": "On the mfa grant a code submitted more than 5 min after it was sent answers code_expired (lockoutSecondsRemaining null) and costs no attempt; the third wrong code then answers code_attempts_exceeded with lockoutSecondsRemaining 598",
+      "question": "What does POST /connect/token grant_type=mfa answer for an expired sign-in code and for the wrong code that spends the last attempt?",
+      "questions": [
+        "Does an expired MFA code count toward the wrong code limit?",
+        "Which storefront message is shown for an expired MFA sign-in code?",
+        "Does code_attempts_exceeded carry lockoutSecondsRemaining on the last wrong code?"
+      ],
+      "anchors": [
+        "POST /connect/token",
+        "/sign-in"
+      ],
+      "scope": [
+        "module=virtocommerce.mfa",
+        "surface=rest-api",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -62773,7 +62877,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
