@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-24T11:17:59.945Z",
-  "count": 2824,
+  "generated": "2026-12-24T11:18:32.980Z",
+  "count": 2830,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -3048,7 +3048,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -36587,7 +36587,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -42443,6 +42443,28 @@
       "disputed": 4
     },
     {
+      "id": "KB-AA4A2223",
+      "path": "entries/KB-AA4A2223.md",
+      "subject": "Platform restore of SqlQueries data skips a query on a non-\"SqlQueries.\" connection with a named warning, imports a query on an unconfigured SqlQueries.* name with a warning, and imports the rest",
+      "question": "What happens on POST /api/platform/import (Backup and restore) when the SqlQueries module data holds queries with a legacy or unconfigured connectionStringName?",
+      "questions": [
+        "Does one invalid SQL query fail the whole SqlQueries import batch?",
+        "How does the restore result report SQL queries with a disallowed connection string?"
+      ],
+      "anchors": [
+        "POST /api/platform/import",
+        "POST /api/platform/pushnotifications"
+      ],
+      "scope": [
+        "module=virtocommerce.sqlqueries",
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-AA57B0E5",
       "path": "entries/KB-AA57B0E5.md",
       "subject": "the promotion combine policy setting is platform-wide, not per store",
@@ -42819,6 +42841,26 @@
       "scope": [
         "feature=sales-rep-hub-plugin",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-AB8A6786",
+      "path": "entries/KB-AB8A6786.md",
+      "subject": "GET /api/sql-queries/formats returns 403 for a signed-in back-office user with no roles and 200 [\"html\",\"xlsx\",\"csv\"] for an administrator",
+      "question": "Does GET /api/sql-queries/formats require the sql-queries:read permission?",
+      "questions": [
+        "Can any signed-in user list SQL Queries export formats?"
+      ],
+      "anchors": [
+        "GET /api/sql-queries/formats"
+      ],
+      "scope": [
+        "module=virtocommerce.sqlqueries",
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",
@@ -43862,6 +43904,28 @@
         "POST /api/order/customerOrders"
       ],
       "scope": [
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-AF180F54",
+      "path": "entries/KB-AF180F54.md",
+      "subject": "Running a saved SQL query whose stored connectionStringName lacks the \"SqlQueries.\" prefix returns HTTP 400 on execute-query and on every export format, before any DB login",
+      "question": "What does POST /api/sql-queries/execute-query/{id} or POST /api/sql-queries/execute/{id}/{format} return for a legacy saved query whose connectionStringName is \"VirtoCommerce\"?",
+      "questions": [
+        "Can a legacy SQL query saved on connection VirtoCommerce still be run or exported after the SqlQueries hardening?",
+        "Does SQL Queries report export validate the stored connection string name?"
+      ],
+      "anchors": [
+        "POST /api/sql-queries/execute-query/{id}",
+        "POST /api/sql-queries/execute/{id}/{id}"
+      ],
+      "scope": [
+        "module=virtocommerce.sqlqueries",
         "surface=rest-api"
       ],
       "plane": "experiential",
@@ -49481,7 +49545,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -53552,6 +53616,22 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D8BB08E8",
+      "path": "entries/KB-D8BB08E8.md",
+      "subject": "POST /api/sql-queries/execute-query/{id} with no body, a null body or a JSON array body returns 500 NullReferenceException from SqlQueriesController.ExecuteQueryById, before connection validation",
+      "question": "What does POST /api/sql-queries/execute-query/{id} return when the request body is missing?",
+      "anchors": [
+        "POST /api/sql-queries/execute-query/{id}"
+      ],
+      "scope": [
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -63723,6 +63803,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-FDF8902F",
+      "path": "entries/KB-FDF8902F.md",
+      "subject": "SqlQueries restore counts its skip/unconfigured-connection \"Warning.\" lines as import errors: the job ends \"Completed with errors\" and \"Imported 'VirtoCommerce.SqlQueries' with N error(s)\" even though valid queries are restored",
+      "question": "Does a SqlQueries-only platform restore report errors when the backup contains legacy or unconfigured-connection queries, and are the valid queries still restored?",
+      "questions": [
+        "Why does a SqlQueries restore finish with 'Completed with errors' and an Import error banner?",
+        "Are SqlQueries skipped-query warnings counted as restore errors?",
+        "Does a deleted SQL query come back with the same id after a SqlQueries backup restore?"
+      ],
+      "anchors": [
+        "POST /api/platform/import",
+        "POST /api/platform/export"
+      ],
+      "scope": [
+        "module=virtocommerce.sqlqueries",
+        "surface=admin-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-FE02F89F",
       "path": "entries/KB-FE02F89F.md",
       "subject": "The All filter on /company/tasks paginates at 15 rows per page (22 tasks -> page 1 of 2) and the filter selection is not reflected in the URL",
@@ -64038,6 +64141,32 @@
       "scope": [
         "module=x-cart",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-FFCF0DB4",
+      "path": "entries/KB-FFCF0DB4.md",
+      "subject": "On SqlQueries 3.1012.0-pr-40, save accepts any connectionStringName that starts with \"SqlQueries.\" (case-insensitive, even \"SqlQueries.\" alone) whether configured or not; the unconfigured name is refused only at run/export/preview with 400 \"Connection string '<name>' is not available.\"",
+      "question": "Does POST/PUT /api/sql-queries accept a SqlQueries.-prefixed connectionStringName that is not configured, and what happens when such a query is run?",
+      "questions": [
+        "Is the SqlQueries. prefix check case-sensitive?",
+        "What error does a saved SQL query with an unconfigured connection string give at run or export?",
+        "Can a saved SQL query keep a connection string name that database-information does not list?"
+      ],
+      "anchors": [
+        "POST /api/sql-queries",
+        "PUT /api/sql-queries",
+        "POST /api/sql-queries/execute/{id}/{id}",
+        "POST /api/sql-queries/execute-query/{id}",
+        "POST /api/sql-queries/execute-preview"
+      ],
+      "scope": [
+        "surface=admin-spa",
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",

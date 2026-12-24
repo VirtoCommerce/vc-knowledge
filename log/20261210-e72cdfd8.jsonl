@@ -1,1 +1,4 @@
-{"at":"2026-12-18T07:57:06.483Z","kind":"session","session":"e72cdfd8","tools":1044,"turns":4,"touchAt":[],"agents":52,"agentTools":2427,"agentTouches":0,"firstAt":"2026-12-10T07:21:19.103Z","lastAt":"2026-12-18T07:26:40.665Z"}
+{"at":"2026-12-21T06:52:28.734Z","kind":"session","session":"e72cdfd8","tools":1076,"turns":6,"touchAt":[],"agents":52,"agentTools":2427,"agentTouches":0,"firstAt":"2026-12-10T07:21:19.103Z","lastAt":"2026-12-21T06:22:03.013Z"}
+{"at":"2026-12-10T08:25:09.211Z","kind":"restart","why":"state-dropped","who":"kutasinaelena"}
+{"at":"2026-12-10T10:51:06.693Z","kind":"restart","why":"state-dropped","who":"kutasinaelena"}
+{"at":"2026-12-10T14:21:07.849Z","kind":"restart","why":"state-dropped","who":"kutasinaelena"}
