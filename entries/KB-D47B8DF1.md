@@ -83,5 +83,22 @@ evidence:
     bodyHash: 3338a39b7f67
     who: kutasinaelena
     note: "OOS half only, at xAPI level (no storefront): approveQuoteRequest on a Proposal-sent quote with a stock-0 tracked line placed an order with that line, no error, stock 0 -> -1. Expiry half not re-checked."
+  - method: observation
+    deployment: vcst_qa
+    build: c6fc24ac381443b5
+    conditions: theme=2.64.0-alpha.2728; platform=3.1111.0
+    at: 2026-12-10T06:12:04.095Z
+    by: session:94834e38
+    bodyHash: 3338a39b7f67
+    note: "Theme 2.64.0-alpha.2728: AGENT-TEST-QTE-EXPIRED-S2 detail shows Proposal sent, Quote data = Created + Status only, Approve/Decline enabled (display half)."
+  - method: observation
+    deployment: vcst_qa
+    build: c6fc24ac381443b5
+    conditions: platform=3.1111.0; theme=2.64.0-alpha.2728; module:VirtoCommerce.Quote=3.1012.0; module:VirtoCommerce.Xapi=3.1035.0
+    at: 2026-12-10T11:22:06.595Z
+    by: session:94834e38
+    bodyHash: 3338a39b7f67
+    defect: VCST-7280
+    note: "2026-12-10: approveQuoteRequest on a Proposal-sent quote 3 days past expirationDate returned an orderId and the quote became Ordered; storefront detail shows no expiration date, Approve enabled. ApproveQuoteCommandHandler 3.1012.0 still checks only the status."
 ---
 On vcst (theme 2.60.0-alpha.2579) quotes in Proposal sent with expirationDate in the past or future both show status 'Proposal sent' in /account/quotes and on the detail page; the 'Quote data' block lists only Created and Status, never the expiration date, and there is no 'Expired' status. Approve on a quote whose expiration date had passed placed a New order with no error. Approve on a quote whose line was a permanently out-of-stock product placed an order containing that line with no warning. vc-module-quote ApproveQuoteCommandHandler checks only Status == 'Proposal sent' before ConvertToCartWithTax + PlaceCustomerOrderFromCartAsync, with no expiration or inventory check.

@@ -50,5 +50,12 @@ evidence:
     note: "Theme 2.60.0-pr-2523-4263 / Return 3.1005.0-pr-28-fb4f, 2026-10-12: global-role and membership-role holders see My returns + a tab named after the organization (columns RMA, Date, Buyer name, Status, Qty); colleague returns (Requested and submitted-then-Cancelled) open with 'Requested by' and no Cancel; the holder's own return opened from the organization tab keeps Cancel return. A non-holder buyer at ?scope=organization gets the own list with only GetReturns sent. A two-organization contact holding the permission only in the viewer org: tab present there, absent after switching to the other org (own list, no Buyer name column, URL still ?scope=organization); a return the contact submitted on the other org's order was not found on the viewer org's tab by keyword."
     build: 0bb1aea0269f4c1b
     buildFrom: deploy-history
+  - method: observation
+    deployment: vcst_qa
+    build: c6fc24ac381443b5
+    at: 2026-12-10T10:57:01.097Z
+    by: session:94834e38
+    bodyHash: ffc813eb93ed
+    note: "2026-12-10 theme 2.64.0-alpha: after a membership-role revoke the tab survived a reload and opening it routed to /403; a fresh sign-in dropped it; after restore the old session still had no tab, a fresh sign-in showed it. Tab follows the switcher for a two-org contact."
 ---
 On theme 2.59.0-pr-2523, /account/returns shows "My returns" plus a tab named after the selected organization (?scope=organization) when the token carries xapi:my_organization:return:view; the tab adds a sortable Buyer name column and an organization search placeholder. A colleague's return opens read-only with a "Requested by" row and no Cancel or Edit. Without the permission there is no tab and ?scope=organization silently shows the own list (client-side, no request). The tab follows the organization switcher. After a revoke the tab stays, even across a reload, until a new access token, and opening it routes to /403. At 375 px the organization label truncates with an ellipsis (about 108 px) and the full name is in title and the accessible name.

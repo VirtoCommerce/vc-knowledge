@@ -39,5 +39,12 @@ evidence:
     bodyHash: 90eb0631b9ff
     who: kutasinaelena
     note: "Theme 2.64.0-pr-2482: Start 11/10/2026 + End 12/01/2026 picked via calendars, not applied; outside click on the Orders heading closed the popover with no chip; reopening showed both dates retained."
+  - method: observation
+    deployment: vcst_qa
+    build: c6fc24ac381443b5
+    at: 2026-12-10T08:25:06.636Z
+    by: session:94834e38
+    bodyHash: 90eb0631b9ff
+    note: "Firefox 1920, 2026-12-10: typed 01/01/2026-06/30/2026, outside click on Orders heading closed popover, no chip; reopen showed both dates retained."
 ---
 Desktop split layout: on a fresh load typed Start 01/01/2026 and End 06/30/2026 in the Filters popover without Apply, then clicked the page heading outside the popover. The popover closed, no filter chip appeared and the list stayed unfiltered (no GetOrders with a date filter). Reopening Filters showed both dates still filled and Reset/Apply enabled. The same retention happened after closing the popover with Escape. Only Apply, Reset, 'Reset filters' or a page reload clear the draft values. Separately, the applied filter itself is not restored after navigating away and pressing Back, nor after a reload (no URL params).

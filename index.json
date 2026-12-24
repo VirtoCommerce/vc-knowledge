@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-24T11:11:55.549Z",
-  "count": 2780,
+  "generated": "2026-12-24T11:12:39.964Z",
+  "count": 2783,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -1616,7 +1616,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -4501,7 +4501,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0
     },
     {
@@ -5700,7 +5700,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -6122,7 +6122,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 7,
+      "trust": 8,
       "disputed": 0,
       "contested": 1
     },
@@ -6696,6 +6696,27 @@
       "scope": [
         "feature=otp-sign-in",
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-1A7150E5",
+      "path": "entries/KB-1A7150E5.md",
+      "subject": "An OR clause in the /account/orders search returns the empty state with GetOrders totalCount 0 for a buyer with no orders, never other customers' orders",
+      "question": "Does an OR term in the storefront order search leak other customers' orders to a buyer with zero orders?",
+      "questions": [
+        "What does GetOrders return for filter 'OR status:\"Processing\"' as a buyer with no orders?",
+        "What does the bare OR search show on /account/orders?"
+      ],
+      "anchors": [
+        "/account/orders",
+        "Query.orders"
+      ],
+      "scope": [
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -9957,7 +9978,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -10540,7 +10561,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0
     },
     {
@@ -14380,7 +14401,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -17987,7 +18008,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -18441,7 +18462,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -23100,7 +23121,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0
     },
     {
@@ -30954,7 +30975,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -45868,6 +45889,23 @@
       "disputed": 0
     },
     {
+      "id": "KB-BA157488",
+      "path": "entries/KB-BA157488.md",
+      "subject": "Return wizard Submit is not blocked when only one of two lines carries an attachment (AttachmentsRequired on)",
+      "question": "Does the storefront return wizard /account/returns/{id}/edit block Submit return when one of two lines has no attachment and attachments are required?",
+      "anchors": [
+        "/account/returns/{id}/edit"
+      ],
+      "scope": [
+        "module=returns",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-BA24D21F",
       "path": "entries/KB-BA24D21F.md",
       "subject": "vc-frontend ui-kit build at fc383c4e3 compiles a fallback copy of the design palette into @layer theme (:root and html.dark)",
@@ -51727,7 +51765,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 5,
+      "trust": 6,
       "disputed": 0
     },
     {
@@ -60451,7 +60489,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 9,
+      "trust": 10,
       "disputed": 0
     },
     {
@@ -61473,6 +61511,30 @@
       "contested": 1
     },
     {
+      "id": "KB-F8502A89",
+      "path": "entries/KB-F8502A89.md",
+      "subject": "Reorder all on a Completed order with a discontinued line adds the available lines and lists the discontinued one under 'Not added' by SKU and name",
+      "question": "What happens on /account/orders/{id} Reorder all when one line's product is discontinued?",
+      "questions": [
+        "Does reorder tell the buyer which item could not be added?",
+        "Is a partial reorder silent on the storefront?"
+      ],
+      "concepts": [
+        "customer-order"
+      ],
+      "anchors": [
+        "/account/orders/{id}",
+        "/cart"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-F85ADC2B",
       "path": "entries/KB-F85ADC2B.md",
       "subject": "A rep's own cart or order change in a served organization makes every org-scoped sales-rep statistic fresh on every instance from the first read after the mutation returns, including cancel, clearCart and removeCart",
@@ -62005,7 +62067,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0,
       "resolved": 1
     },
@@ -62817,7 +62879,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {

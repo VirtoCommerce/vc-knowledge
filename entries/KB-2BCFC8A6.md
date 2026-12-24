@@ -65,5 +65,13 @@ evidence:
     bodyHash: 6c2eab92af70
     who: Lenajava1
     note: "REG-2026-11-04-1022: seven Proposal-sent quotes approved from /account/quotes/{id}; only Decline/Approve offered, single click with no dialog, redirect to /account/orders/{id} with a New order whose total equals the quote total; quote then Ordered with no Approve/Decline."
+  - method: observation
+    deployment: vcst_qa
+    build: c6fc24ac381443b5
+    conditions: theme=2.64.0-alpha.2728; platform=3.1111.0
+    at: 2026-12-10T06:12:07.040Z
+    by: session:94834e38
+    bodyHash: 6c2eab92af70
+    note: "Theme 2.64.0-alpha.2728: Proposal sent quote detail shows only Decline/Approve; quantity controls disabled; no revision/counter-offer/add-item."
 ---
 The storefront quote detail page shows Approve and Decline only when quote.status === 'Proposal sent' and renders the raw status code as its label (vc-frontend view-quote.vue, settings_data.json quote statuses). The approveQuoteRequest mutation (ApproveQuoteCommandHandler) accepts only 'Proposal sent', then converts the quote to a cart, places the customer order and sets the quote to 'Ordered' in the same call; declineQuoteRequest sets 'Declined'. There is no intermediate 'Accepted' status and no separate checkout step for a quote. On vcst the Quotes.Status allowed values are Processing, On hold, New, Declined, Proposal sent, Ordered; Quotes.DefaultStatus is Draft.

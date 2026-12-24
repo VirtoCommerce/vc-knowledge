@@ -20,5 +20,13 @@ evidence:
     at: 2026-10-28T10:54:22.189Z
     by: session:7e8ea7fb
     who: Lenajava1
+  - method: observation
+    deployment: vcst_qa
+    build: c6fc24ac381443b5
+    conditions: theme=2.64.0-alpha.2728; browser=firefox; browser-tz=UTC+3
+    at: 2026-12-10T10:15:50.259Z
+    by: session:94834e38
+    bodyHash: 69a44ba25370
+    note: "2026-12-10 UTC+3: Start-only 12/10/2026 -> createddate:[\"2026-12-09T21:00:00.000Z\" TO], chip 'Start: 12/10/2026' only; End-only 12/01/2026 -> createddate:[TO \"2026-12-01T20:59:59.999Z\"], chip 'End: 12/1/2026' only; Start=End 12/10/2026 -> both local-day bounds."
 ---
 On vcst_qa (theme 2.61.0-alpha.2605, browser UTC+2) applying only Start 10/13/2026 (End empty) on /account/orders fired GetOrders with filter createddate:["2026-10-12T22:00:00.000Z" TO] (open lower bound, nothing after TO). Start==End 10/13/2026 sent createddate:["2026-10-12T22:00:00.000Z" TO "2026-10-13T21:59:59.999Z"], i.e. local-day inclusive bounds converted to UTC. Chips shown: 'Start: 10/13/2026' only.
