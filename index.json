@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-24T11:20:32.231Z",
-  "count": 2838,
+  "generated": "2026-12-24T11:21:14.114Z",
+  "count": 2839,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -1544,7 +1544,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -4636,7 +4636,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 6,
+      "trust": 7,
       "disputed": 0
     },
     {
@@ -4693,7 +4693,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 5,
+      "trust": 6,
       "disputed": 0
     },
     {
@@ -5401,7 +5401,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -9255,7 +9255,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -13120,7 +13120,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 1
     },
     {
@@ -26278,7 +26278,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -28441,7 +28441,8 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
-      "disputed": 0
+      "disputed": 0,
+      "contested": 1
     },
     {
       "id": "KB-70BA352C",
@@ -30664,7 +30665,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 5,
+      "trust": 6,
       "disputed": 0,
       "resolved": 2
     },
@@ -31314,7 +31315,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -31638,7 +31639,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -34906,7 +34907,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -40742,7 +40743,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -42055,7 +42056,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -44089,6 +44090,23 @@
         "build=pagebuildermodule 3.1035.0-pr-171-61df",
         "search-provider=azure",
         "surface=page-builder-shell"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-AF38E405",
+      "path": "entries/KB-AF38E405.md",
+      "subject": "/account/orders reorder dialog labels an active out-of-stock product 'No longer available', the same as a discontinued one",
+      "question": "On /account/orders, how does the Reorder dialog label an order line whose product is active but out of stock, compared with a discontinued product?",
+      "anchors": [
+        "/account/orders"
+      ],
+      "scope": [
+        "feature=reorder",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -48823,7 +48841,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -59823,7 +59841,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -60442,7 +60460,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 6,
+      "trust": 7,
       "disputed": 0
     },
     {

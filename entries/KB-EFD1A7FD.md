@@ -80,5 +80,13 @@ evidence:
     by: session:f2cbfdc9
     bodyHash: 984e05b1ff27
     who: Lenajava1
+  - method: observation
+    deployment: vcst_qa
+    build: 8dee15e018914613
+    conditions: platform=3.1120.0; theme=2.66.0-alpha.2764
+    at: 2026-12-24T05:38:50.275Z
+    by: session:f6ace894
+    bodyHash: 984e05b1ff27
+    note: Adding TechFlow to a list already shared with another org sent SendCustomerCommunication organizationIds=[TechFlow only]. Removing a recipient sent ChangeWishlist removeSharedWithIds only, with no communication. The recipient alert is note + link (or the default text), with no org or rep name.
 ---
 On save of a Specific-customers share the storefront sends one Mutation.sendCustomerCommunication whose organizationIds are only the orgs added in that save (existing recipients are not re-notified); a save that only changes the message sends no communication. Title is the fixed string 'A new list from your sales representative'; message is the note (or a default 'Hi! I've just shared the list ... with your organization.') plus the /shared-list/<key> link. Neither title nor body names the organization. The reader's push (pushMessages.shortMessage / header bell) is note + link only.
