@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-24T11:18:32.980Z",
-  "count": 2830,
+  "generated": "2026-12-24T11:19:19.023Z",
+  "count": 2832,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -6916,6 +6916,27 @@
       ],
       "scope": [
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-1A7A89AB",
+      "path": "entries/KB-1A7A89AB.md",
+      "subject": "Invoice PDF endpoint renders the order's STORE-scoped InvoiceEmailNotification, falling back to the global one",
+      "question": "Which InvoiceEmailNotification template does GET api/order/customerOrders/invoice/{orderNumber} render into the PDF?",
+      "questions": [
+        "Does the invoice PDF use the store-specific or the global invoice template?",
+        "How do I customize the invoice PDF for one store only?",
+        "Why does the invoice PDF ignore my edit of the global InvoiceEmailNotification template?"
+      ],
+      "anchors": [
+        "GET /api/order/customerOrders/invoice/{id}"
+      ],
+      "scope": [
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",
@@ -28357,6 +28378,23 @@
       ],
       "scope": [
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-70BD9F6A",
+      "path": "entries/KB-70BD9F6A.md",
+      "subject": "A PropertiesUpdateBulkAction posted to /api/bulk/actions stores a DateTime product property as the same UTC instant that was sent, within about 2 s",
+      "question": "What value does POST /api/bulk/actions with PropertiesUpdateBulkAction store for a DateTime product property sent as a UTC ISO string, and when is it visible?",
+      "anchors": [
+        "POST /api/bulk/actions",
+        "GET /api/catalog/products/{id}"
+      ],
+      "scope": [
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",
