@@ -15,3 +15,4 @@
 {"at":"2026-12-24T11:19:51.830Z","kind":"flush","entries":5,"lines":100,"swept":["f6ace894.jsonl"],"retries":0,"ok":true,"convertedToConfirm":0,"who":"kutasinaelena"}
 {"at":"2026-12-24T11:20:32.231Z","kind":"flush","entries":3,"lines":100,"swept":["f6ace894.jsonl"],"retries":0,"ok":true,"convertedToConfirm":0,"who":"kutasinaelena"}
 {"at":"2026-12-24T11:21:14.114Z","kind":"flush","entries":1,"lines":100,"swept":["f6ace894.jsonl"],"retries":0,"ok":true,"convertedToConfirm":0,"who":"kutasinaelena"}
+{"at":"2026-12-24T11:21:53.435Z","kind":"flush","entries":0,"lines":26,"swept":["a3475770.jsonl","f6ace894.jsonl"],"retries":0,"ok":true,"convertedToConfirm":0,"who":"kutasinaelena"}

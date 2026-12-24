@@ -41,5 +41,13 @@ evidence:
     bodyHash: 3097d035bf0c
     who: kutasinaelena
     note: "Processing order detail: Print order only; New order: Print order + Pay now; Invoice column plain text. No invoice control on Orders PR build 3.1025.0-pr-516-4640."
+  - method: observation
+    deployment: vcst_qa
+    build: 8d1ef76060792825
+    conditions: platform=3.1120.0; theme=2.66.0-alpha.2764
+    at: 2026-12-24T08:20:24.343Z
+    by: session:f6ace894
+    bodyHash: 3097d035bf0c
+    note: "Completed/Processing/New order detail: Print order, Request return (when returnable), Reorder all, Pay now (New) only; no invoice/packing-slip control"
 ---
 Signed in as a personal B2B-store buyer on theme 2.59.0, Completed order detail pages (/account/orders/{id}) show only the actions 'Print order' and 'Reorder all' (plus 'Request return' when returnable); there is no 'Download invoice' or packing-slip control anywhere on the page. The /account/orders list has an 'Invoice' column whose cells hold the payment/invoice number (e.g. PI2610xx-00001) as plain text, not a link. Invoice PDF exists only in the Admin SPA order blade.
