@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-24T11:16:19.651Z",
-  "count": 2798,
+  "generated": "2026-12-24T11:16:47.955Z",
+  "count": 2806,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -1124,6 +1124,30 @@
       "supersededBy": [
         "KB-31802239"
       ],
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-0428EB37",
+      "path": "entries/KB-0428EB37.md",
+      "subject": "With platform PR #3175 (VCST-7036) a job-progress push notification reaches only its creator's connected admin sessions over /pushNotificationHub and only the creator's history; other back-office users, administrators included, receive only hub pings",
+      "question": "Which connected back-office clients receive a background job's progress notification over pushNotificationHub?",
+      "questions": [
+        "Does an admin see another user's job notifications in the bell?",
+        "Does a back-office user with no permissions get toasts for jobs the admin runs?",
+        "Whose history does POST /api/platform/pushnotifications return job rows for?"
+      ],
+      "anchors": [
+        "/pushNotificationHub",
+        "POST /api/platform/pushnotifications",
+        "POST /api/background-jobs/enqueue"
+      ],
+      "scope": [
+        "surface=admin-ui",
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
       "trust": 1,
       "disputed": 0
     },
@@ -2582,6 +2606,28 @@
       "scope": [
         "product-type=configurable",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-0A72737A",
+      "path": "entries/KB-0A72737A.md",
+      "subject": "An emoji-only keyword on security users/search and roles/search matches every record, the same as an empty keyword",
+      "question": "What do POST /api/platform/security/users/search and roles/search return for an emoji-only keyword?",
+      "questions": [
+        "Why does the Admin header global search list all users and roles when I type emoji?",
+        "Does the security search treat non-BMP characters as an empty keyword?"
+      ],
+      "anchors": [
+        "POST /api/platform/security/users/search",
+        "POST /api/platform/security/roles/search"
+      ],
+      "scope": [
+        "actor=back-office-admin",
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",
@@ -4075,6 +4121,30 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-100EAE48",
+      "path": "entries/KB-100EAE48.md",
+      "subject": "Admin push-notification history is per user, replaced by job notification id, capped at 100 with eager least-recently-saved eviction; markAllAsRead clears only the caller",
+      "question": "POST /api/platform/pushnotifications search and markAllAsRead: what does the admin notification history return and how does it behave?",
+      "questions": [
+        "How many push notifications does the platform keep per user?",
+        "Which notification is dropped when the history is full?",
+        "Does markAllAsRead affect other users?",
+        "Does a job's progress create one history row or many?"
+      ],
+      "anchors": [
+        "POST /api/platform/pushnotifications",
+        "POST /api/platform/pushnotifications/markAllAsRead",
+        "POST /api/background-jobs/enqueue"
+      ],
+      "scope": [
+        "surface=admin-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -11215,7 +11285,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -18232,6 +18302,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-49927EB2",
+      "path": "entries/KB-49927EB2.md",
+      "subject": "In the Admin Shell, opening and closing the notification bell while a job runs leaves that job's progress toast stuck: it never turns into the outcome toast",
+      "question": "Does a job-progress toast in /apps/admin-shell still complete into its outcome after the bell was opened and closed mid-job (POST /api/platform/pushnotifications/markAllAsRead)?",
+      "questions": [
+        "Why does a background job toast in the Admin Shell stay blue after the job failed?",
+        "Does markAllAsRead stop vc-shell progress toasts from updating?",
+        "Does the vc-shell notification store toast a message whose local entry was marked read?"
+      ],
+      "anchors": [
+        "/apps/admin-shell",
+        "POST /api/platform/pushnotifications/markAllAsRead",
+        "POST /api/background-jobs/enqueue"
+      ],
+      "scope": [
+        "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-4998B55A",
       "path": "entries/KB-4998B55A.md",
       "subject": "On /sign-up a duplicate email is rejected inline with 'This email is already registered with us' and the form offers no sign-in or reset-password link",
@@ -24666,6 +24759,28 @@
       "disputed": 0
     },
     {
+      "id": "KB-62C23101",
+      "path": "entries/KB-62C23101.md",
+      "subject": "With Redis configured, the back-office push-notification history survives POST /api/platform/modules/restart unchanged, per user",
+      "question": "POST /api/platform/modules/restart: what survives a platform restart (in-memory vs persisted state)?",
+      "questions": [
+        "Is the admin notification history kept after a platform restart?",
+        "Does POST /api/platform/pushnotifications return the same rows after a restart?",
+        "What does a platform restart drop: hub connections, cookie sessions, notification history?"
+      ],
+      "anchors": [
+        "POST /api/platform/modules/restart",
+        "POST /api/platform/pushnotifications"
+      ],
+      "scope": [
+        "surface=admin-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-62D97984",
       "path": "entries/KB-62D97984.md",
       "subject": "POST /api/punchout/cxml answers HTTP 200 with a cXML Status for every rejection, and checks the user mapping BEFORE the store checks",
@@ -26036,6 +26151,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-68911DCA",
+      "path": "entries/KB-68911DCA.md",
+      "subject": "Back-office push notifications for a background job reach only the creator's own hub connections and history; another user, admin included, receives neither Send nor SendSystemEvents",
+      "question": "who receives back-office push notifications (/api/platform/pushnotifications, SignalR pushNotificationHub) for a background job started by the system or a recurring job with no creator user",
+      "questions": [
+        "does an administrator see other users' job notifications in the bell after the push notification audience change",
+        "which hub method (Send or SendSystemEvents) does a job progress notification arrive on and to whom",
+        "do recurring jobs like IndexChangesJob produce a back-office notification for admins"
+      ],
+      "anchors": [
+        "/pushNotificationHub",
+        "POST /api/platform/pushnotifications",
+        "POST /api/background-jobs/enqueue",
+        "POST /api/platform/pushnotifications/markAllAsRead"
+      ],
+      "scope": [
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-6891B496",
       "path": "entries/KB-6891B496.md",
       "subject": "Catalog CSV import silently drops rows that fail type conversion (e.g. empty StartDate) and still reports 'Import finished successfully' with 0 processed and no errors",
@@ -26135,6 +26274,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-68C0F5F0",
+      "path": "entries/KB-68C0F5F0.md",
+      "subject": "A failed background job's JobProgressPushNotification shows no error text in the AngularJS System events detail blade on BackgroundJobs PR #10 builds: description is \"Failed\", the error is only in the new error field, which the catch-all template does not read",
+      "question": "Does the AngularJS System events detail blade show the error of a failed background job (JobProgressPushNotification)?",
+      "questions": [
+        "Why does a failed job in System events show only Failed with no error message?",
+        "Where is the error of a failed background job shown in the AngularJS admin?",
+        "What does the stored JobProgressPushNotification look like after a job fails on all attempts?"
+      ],
+      "anchors": [
+        "POST /api/platform/pushnotifications",
+        "POST /api/background-jobs/enqueue"
+      ],
+      "scope": [
+        "notifytype=jobprogresspushnotification",
+        "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -40232,7 +40394,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -45183,7 +45345,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -56864,6 +57026,31 @@
       "scope": [
         "module=mcp",
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-E79FEA93",
+      "path": "entries/KB-E79FEA93.md",
+      "subject": "The AngularJS admin header bell never loads the stored notification history: after a reload it is empty until a live SignalR push arrives",
+      "question": "POST /api/platform/pushnotifications and /pushNotificationHub: does the AngularJS admin bell load stored notification history on page load?",
+      "questions": [
+        "Why is the old admin bell empty after F5 although the history API has unread rows?",
+        "Which admin UI shows past push notifications after a reload?",
+        "Does the AngularJS bell badge count the stored unread notifications?"
+      ],
+      "concepts": [
+        "notification"
+      ],
+      "anchors": [
+        "POST /api/platform/pushnotifications",
+        "/pushNotificationHub"
+      ],
+      "scope": [
+        "surface=admin-ui"
       ],
       "plane": "experiential",
       "status": "active",
