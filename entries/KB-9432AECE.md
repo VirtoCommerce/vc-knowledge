@@ -34,5 +34,13 @@ evidence:
     defect: VCST-6768
     who: kutasinaelena
     note: "REG-2026-12-01-2112 CART-130 on vcptcore_qa1: line at 234, ArrowRight x4, three Backspaces -> field empty and focused; within the 2 s wait (still focused, before any blur) ChangeFullCartItemsQuantity quantity 2 was sent and the field showed 2 (line $48.00); blur kept 2; reload persisted 2. Only request in the window: quantity 2."
+  - method: observation
+    deployment: vcst_qa
+    build: 8d1ef76060792825
+    at: 2026-12-23T23:02:14.222Z
+    by: session:f6ace894
+    bodyHash: b58139b02c0d
+    defect: VCST-6768
+    note: "REG-2026-12-23-2133-W2 CART-130/131 on vcst_qa theme 2.66.0-alpha.2764: partial quantity 2 committed mid-edit (same as entry)."
 ---
 Signed-in personal customer, B2B-store, theme 2.63.0-pr-2674. Line at 234: ArrowRight to the end, three Backspaces back to back -> field empty and focused, nothing sent for 2 s and totals unchanged; clicking outside sets the field to 2 and sends ChangeFullCartItemsQuantity quantity 2, which persists after reload. Line at 1: double-click select, then typing 2, 3, 4 about 1.5 s apart with focus kept sends ChangeFullCartItemsQuantity 2, 23 and 234 before any blur; final 234 persists. Double-click select + one Backspace + blur reverts to 234 and sends nothing.

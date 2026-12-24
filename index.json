@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-24T11:19:19.023Z",
-  "count": 2832,
+  "generated": "2026-12-24T11:19:51.830Z",
+  "count": 2835,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -3925,6 +3925,23 @@
       "disputed": 0
     },
     {
+      "id": "KB-0E75148C",
+      "path": "entries/KB-0E75148C.md",
+      "subject": "A coupon of a non-public (isPublic=false) promotion applies when its code is typed in the cart Custom code field",
+      "question": "Can a non-public promotion's coupon be applied by typing its code in the cart?",
+      "anchors": [
+        "Mutation.addCoupon",
+        "/cart"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-0E81D759",
       "path": "entries/KB-0E81D759.md",
       "subject": "New Admin (vc-shell) blade toolbars keep the first-rendered title and click handler: Paste stays 'Paste (0)' after Cut although it becomes enabled",
@@ -6349,7 +6366,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -6769,7 +6786,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0,
       "contested": 1
     },
@@ -9530,7 +9547,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -10223,7 +10240,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -11664,6 +11681,29 @@
       "trust": 1,
       "disputed": 0,
       "contested": 1
+    },
+    {
+      "id": "KB-2F0EBB8A",
+      "path": "entries/KB-2F0EBB8A.md",
+      "subject": "The storefront theme queries Query.themeSnapshot on every page load whenever its site_builder_enabled setting is true (the default since vc-frontend#2698); the field exists only with the VirtoCommerce.SiteBuilder module, so a stand without it answers 400 FIELDS_ON_CORRECT_TYPE on every page",
+      "question": "Why does every storefront page load issue a themeSnapshot GraphQL query that answers 400?",
+      "questions": [
+        "Which module provides Query.themeSnapshot?",
+        "Can Site Builder be installed next to Page Builder?",
+        "Why is there a console 400 on every storefront page after the theme update?"
+      ],
+      "anchors": [
+        "POST /graphql",
+        "Query.themeSnapshot"
+      ],
+      "scope": [
+        "layer=graphql-xapi",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-2F255FCE",
@@ -25763,7 +25803,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -26572,7 +26612,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 12,
+      "trust": 13,
       "disputed": 0
     },
     {
@@ -36988,7 +37028,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 5,
+      "trust": 6,
       "disputed": 0,
       "contested": 1
     },
@@ -37270,7 +37310,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -39213,7 +39253,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 8,
+      "trust": 9,
       "disputed": 0
     },
     {
@@ -40787,7 +40827,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0
     },
     {
@@ -44624,7 +44664,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -46472,7 +46512,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0,
       "contested": 1
     },
@@ -52503,6 +52543,23 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D367D1C2",
+      "path": "entries/KB-D367D1C2.md",
+      "subject": "/cart 'Same as shipping address' checkbox is labelled by a wrapping label, not for/id",
+      "question": "How is the 'Same as shipping address' billing checkbox on /cart labelled and named?",
+      "anchors": [
+        "/cart"
+      ],
+      "scope": [
+        "store=b2b-store",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -59491,7 +59548,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -59781,7 +59838,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -60607,7 +60664,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {

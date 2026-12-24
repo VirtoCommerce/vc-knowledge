@@ -46,5 +46,12 @@ evidence:
     splitFrom: KB-F027283D
     build: b1bfa84cd32eb826
     buildFrom: deploy-history
+  - method: observation
+    deployment: vcst_qa
+    build: 8d1ef76060792825
+    at: 2026-12-23T22:14:39.678Z
+    by: session:f6ace894
+    bodyHash: 3e88b6676ac4
+    note: Cart /cart Discount breakdown row for QA10OFF reads the promotion description 'QA Coupon English Description' -$2.00, not the code; theme 2.66.0-alpha.2764
 ---
 No. The label on a cart's or an order's discount row is the promotion's DESCRIPTION field verbatim -- free text an operator types once -- and nothing derives it from the reward or checks it against one. Editing the reward rewrites the money and leaves the sentence alone, in the same row: after taking one promotion from 10 percent to 20 percent and changing nothing else, the cart's expanded Discount breakdown read 'KB-LAB run12 (disposable): 10% off the cart subtotal.' beside -63.80, which is 20 percent of the 319.00 subtotal. The two came from one live read, so this is not a stale page -- it is two fields of one record that are allowed to disagree. The description is also OPTIONAL: a promotion saved with a null description renders a discount row with an EMPTY label and only an amount, so the shopper is shown money off and no reason at all (seen on a pre-existing promotion giving a flat 50.00). Since the storefront can reach the promotion's NAME nowhere -- DiscountType carries description and promotionId but no name -- the description is the ONLY human-readable thing a shopper is ever shown about a promotion, on the cart and, snapshotted, on the order forever. The shopper reads it verbatim: on an order page the Discount line expands to an internal note written by whoever created the promotion, and the same string is in the order REST payload as discounts[0].description. Treat it as a published price claim: change a reward and you must change the sentence in the same save, and never leave it empty.

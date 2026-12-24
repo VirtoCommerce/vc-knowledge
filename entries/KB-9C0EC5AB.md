@@ -87,5 +87,12 @@ evidence:
     by: session:06dbb1a3
     bodyHash: d2299d649f0c
     note: "REG-2026-12-17-1139 CART-049/051/093 on vcptcore_qa1 theme 2.65.0-alpha.2732: USD cart AGENT-TEST-PO-D-001 x3 ($93) + Fixed Rate (Ground) +$10 + coupon SUPER -> EUR: line EUR27.40 x3 = EUR82.20, delivery 'Select a delivery method' and shipping address prompt, shipping EUR0.00, coupon not carried (card back to Apply), total EUR82.20."
+  - method: observation
+    deployment: vcst_qa
+    build: 8d1ef76060792825
+    at: 2026-12-23T23:01:48.156Z
+    by: session:f6ace894
+    bodyHash: d2299d649f0c
+    note: "USD->EUR on /cart: delivery method reset, shipping EUR 0 then EUR 150 (same numeric as USD fixed rate); theme 2.66.0-alpha.2764, Platform 3.1120.0"
 ---
 Signed-in personal user, B2B-store, consolidated cart+checkout page. USD cart with QA-MULTICUR-001 x2 and 'Fixed Rate (Ground)' selected (shipping +$150). Switching the header currency to EUR showed the same line re-priced from the EUR pricelist (EUR22.49 x2) but Delivery method reset to 'Select a delivery method' and Shipping cost EUR0.00. After selecting Ground in EUR, switching back to USD still showed Ground; choosing 'Fixed Rate (Air)' in USD and switching to EUR again showed the EUR cart's earlier Ground (EUR150), not Air. So line items (and their removal — an emptied USD cart also empties the EUR view) follow the switch, while the shipment stays per-currency cart; an applied coupon was also not carried (EUR cart showed no coupon). Fixed-rate shipping is the same numeric amount in both currencies (150 / EUR150).

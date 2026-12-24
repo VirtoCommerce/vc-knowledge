@@ -54,5 +54,12 @@ evidence:
     by: session:6eb5c164
     bodyHash: 2478ed6ca62c
     note: "Same on the shared CouponItem card in the Sales Rep hub: the xAPI item carried a couponCode ending in lowercase hex (AGENT-TEST-P5-...-af60094b); the card showed it uppercase and the clipboard after a real click held the uppercase value (...-AF60094B). Seen on the customer profile widget (compact card) and the all-coupons page."
+  - method: observation
+    deployment: vcst_qa
+    build: 8d1ef76060792825
+    at: 2026-12-23T22:14:44.383Z
+    by: session:f6ace894
+    bodyHash: 2478ed6ca62c
+    note: "Still true on theme 2.66.0-alpha.2764 / platform 3.1120.0: agenttestlc062 shown as AGENTTESTLC062 and pasted clipboard value AGENTTESTLC062"
 ---
 The coupon card on /account/coupons forces the code to uppercase in JavaScript, both in the display and in the copied clipboard value - a presentation-only issue, since the uppercased code still applies.
