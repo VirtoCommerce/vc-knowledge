@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-24T11:16:47.955Z",
-  "count": 2806,
+  "generated": "2026-12-24T11:17:25.528Z",
+  "count": 2814,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -6287,6 +6287,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-180CAA14",
+      "path": "entries/KB-180CAA14.md",
+      "subject": "On the Hangfire engine, cancelling a RUNNING background job does not stop its handler: the job runs to the end and is reported Succeeded",
+      "question": "POST /api/platform/jobs/{id}/cancel on a RUNNING Hangfire job: does the job end Canceled or does the handler run to the end?",
+      "questions": [
+        "Does Cancel stop a running background job on Hangfire?",
+        "Why does a cancelled running job end Succeeded in the Admin Shell?",
+        "Hangfire Processing to Deleted but handler keeps running after cancel"
+      ],
+      "anchors": [
+        "POST /api/platform/jobs/{id}/cancel",
+        "GET /api/platform/jobs/{id}"
+      ],
+      "scope": [
+        "engine=hangfire",
+        "surface=admin-shell",
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-18212780",
       "path": "entries/KB-18212780.md",
       "subject": "A cart line set to Subscribe & Save shows a subscription terms consent on /cart that gates Place order; the stored-card payment runs after the order on /checkout/payment with card saving forced, and the subscription is PendingActivation until the payment succeeds",
@@ -9584,6 +9608,30 @@
       "disputed": 0
     },
     {
+      "id": "KB-26A81671",
+      "path": "entries/KB-26A81671.md",
+      "subject": "Admin Shell has no page listing all notifications: the Home \"Alerts and notifications\" widget shows at most 3 and the header bell up to 10, with no \"view all\" or load-more",
+      "question": "Is there a page in Admin Shell to see the full notification history?",
+      "questions": [
+        "Can I open all notifications from the Admin Shell Alerts and notifications widget?",
+        "How many notifications does the Admin Shell bell load?"
+      ],
+      "concepts": [
+        "notification"
+      ],
+      "anchors": [
+        "/apps/admin-shell#/",
+        "POST /api/platform/pushnotifications"
+      ],
+      "scope": [
+        "surface=admin-shell"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-26B8BE64",
       "path": "entries/KB-26B8BE64.md",
       "subject": "A mission past its EndDate stays on loyaltyMissionProgress as InProgress with daysRemaining 0 until the expiry sweep, for a user with a progress row",
@@ -11056,7 +11104,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -21585,7 +21633,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -36344,6 +36392,23 @@
       "disputed": 0
     },
     {
+      "id": "KB-91551485",
+      "path": "entries/KB-91551485.md",
+      "subject": "A change-log entry is read with POST /api/platform/changelog/search; GET /api/platform/changelog returns 404",
+      "question": "How do I get an existing change-log entry id from the platform REST API (GET /api/platform/changelog 404)?",
+      "anchors": [
+        "POST /api/platform/changelog/search",
+        "GET /api/platform/changelog"
+      ],
+      "scope": [
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-915F0E99",
       "path": "entries/KB-915F0E99.md",
       "subject": "POST /api/sql-queries rejects a connectionStringName that is omitted or not listed by database-information with HTTP 400",
@@ -41990,6 +42055,25 @@
       "disputed": 0
     },
     {
+      "id": "KB-A964C664",
+      "path": "entries/KB-A964C664.md",
+      "subject": "Background-jobs permissions: enqueue needs background-jobs:execute, job status and cancel need background_jobs:manage, registered list needs background-jobs:read",
+      "question": "Which permission does POST /api/background-jobs/enqueue, GET /api/platform/jobs/{id} and POST /api/platform/jobs/{id}/cancel require?",
+      "anchors": [
+        "POST /api/background-jobs/enqueue",
+        "POST /api/platform/jobs/{id}/cancel",
+        "GET /api/background-jobs/registered"
+      ],
+      "scope": [
+        "role=operator without manage",
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-A9694809",
       "path": "entries/KB-A9694809.md",
       "subject": "A free-gift line stays a separate line from a paid line of the same product when a guest cart merges into the account cart",
@@ -44998,6 +45082,32 @@
       "disputed": 0
     },
     {
+      "id": "KB-B4E39BD3",
+      "path": "entries/KB-B4E39BD3.md",
+      "subject": "Admin Shell does not resync push notifications after a SignalR automatic reconnect: a job's final Failed sent during the gap never reaches the open job page, which stays Running until a reload",
+      "question": "Why does the Admin Shell background job page stay Running after the job has already failed?",
+      "questions": [
+        "Does the Admin Shell reload missed push notifications after the pushNotificationHub reconnects?",
+        "Is a push sent while the SignalR connection is reconnecting lost in Admin Shell?"
+      ],
+      "concepts": [
+        "notification",
+        "background-job"
+      ],
+      "anchors": [
+        "/pushNotificationHub",
+        "POST /api/platform/pushnotifications"
+      ],
+      "scope": [
+        "module=background-jobs",
+        "surface=admin-shell"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-B50FF5FA",
       "path": "entries/KB-B50FF5FA.md",
       "subject": "The storefront sends GetMenu(name = the CatalogMenuLinkListName setting, e.g. catalog-menu) only when white-labeling mainMenuLinks in GetPageContext are empty; non-empty mainMenuLinks replace that call",
@@ -45365,6 +45475,28 @@
       "scope": [
         "module=site-builder",
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-B6D0097E",
+      "path": "entries/KB-B6D0097E.md",
+      "subject": "Admin Shell: clicking a background-job notification in the bell opens the job page only when some blade is open; on the Dashboard it throws \"[BladeStack] Cannot open blade: no parent blade found\"",
+      "question": "Does clicking a background-job notification in the Admin Shell bell open the job page when only the Dashboard is shown?",
+      "questions": [
+        "Why does a bell notification click open nothing on the Admin Shell dashboard?",
+        "Where does the 'no parent blade found' BladeStack error come from in Admin Shell?",
+        "Can a notification template open a child blade when no blade is open in vc-shell?"
+      ],
+      "anchors": [
+        "/apps/admin-shell#/"
+      ],
+      "scope": [
+        "module=background-jobs",
+        "surface=admin-shell"
       ],
       "plane": "experiential",
       "status": "active",
@@ -46673,6 +46805,33 @@
       "scope": [
         "module=virtocommerce.quote",
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-BC305054",
+      "path": "entries/KB-BC305054.md",
+      "subject": "Admin Shell bell after reload loads 10 notifications sorted isNew desc, created desc; a running background job is stored isNew:false, so with ≥10 older unread rows it is not loaded and then reappears as the last row",
+      "question": "Why is a running background job missing from the Admin Shell bell after a page reload?",
+      "questions": [
+        "What request does the Admin Shell bell send after a reload, and how is it sorted?",
+        "Is a background-job progress notification stored as unread while the job runs?",
+        "Why does a running job show at the bottom of the Admin Shell notification list?"
+      ],
+      "concepts": [
+        "notification",
+        "background-job"
+      ],
+      "anchors": [
+        "POST /api/platform/pushnotifications",
+        "/apps/admin-shell#/"
+      ],
+      "scope": [
+        "module=background-jobs",
+        "surface=admin-shell"
       ],
       "plane": "experiential",
       "status": "active",
@@ -52692,6 +52851,30 @@
         "store=b2b-store",
         "surface=storefront-ui",
         "viewport=375"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D6791D19",
+      "path": "entries/KB-D6791D19.md",
+      "subject": "A background job's notification goes only to the user who started it; another back-office user's bell and history stay empty",
+      "question": "Does another back-office user see the notification of a background job I started?",
+      "questions": [
+        "Is the back-office push notification history private per user?",
+        "Who receives the job progress notification of a background job run from Settings > Background jobs?",
+        "Does closing the Admin Shell bell mark notifications as read, and do they stay in the history?"
+      ],
+      "anchors": [
+        "POST /api/platform/pushnotifications",
+        "POST /api/platform/pushnotifications/markAllAsRead",
+        "/apps/admin-shell"
+      ],
+      "scope": [
+        "role=back-office-manager",
+        "surface=admin-shell"
       ],
       "plane": "experiential",
       "status": "active",

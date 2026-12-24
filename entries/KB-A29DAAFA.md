@@ -32,5 +32,13 @@ evidence:
     by: session:d0b5f8d6
     bodyHash: 330edc78b4b0
     note: "2026-12-14 on backgroundjobs 3.1056.0-pr-10: 83 rows, 83 distinct (handlerType,payloadType) pairs and names; 10 LogEntityChangesJobHandler rows named by full type, triggerable=false; short-name enqueue 404 (also with forged {id} payload); full-name enqueue 400 internal."
+  - method: observation
+    deployment: vcptcore_qa1
+    build: 22a5a28e6db6e7aa
+    conditions: module:VirtoCommerce.BackgroundJobs=3.1056.0-pr-10-280e; platform=3.1114.0
+    at: 2026-12-15T16:58:53.004Z
+    by: session:d0b5f8d6
+    bodyHash: 330edc78b4b0
+    note: 2026-12-15, 83 rows, 10 LogEntityChangesJobHandler rows by full type; short name 404; full type name 400 internal, also with forged {id} payload.
 ---
 On BackgroundJobs 3.1053.0-pr-7-3bcd (Hangfire engine), GET /api/background-jobs/registered returned 65 rows where 3.1052.0 returned 57: the single LogEntityChangesJobHandler row became 9 rows, one per installed module (Catalog, CatalogPersonalization, Content, Customer, DynamicAssociations, Inventory, Marketing, Pricing, Store), each with name equal to its full handler type name and triggerable=false; unique names kept their short name and flags. POST /api/background-jobs/enqueue with {name:'LogEntityChangesJobHandler'} returned 404 'No registered background job named ...'; with a full type name it returned 400 'is internal and cannot be triggered on demand' (lower-cased full name resolved the same way). The Hangfire dashboard shows the handler name (e.g. IndexChangesJobHandler) and 'Recurring: <id>' as job names. GET /api/background-jobs/recurring returned lastRunUtc=null for every item while /hangfire/recurring showed recent last executions.
