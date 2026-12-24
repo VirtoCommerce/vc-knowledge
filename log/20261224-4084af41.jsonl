@@ -1,0 +1,2 @@
+{"at":"2026-12-24T08:10:55.158Z","kind":"session","session":"4084af41","tools":29,"turns":2,"touchAt":[],"agents":0,"agentTools":0,"agentTouches":0,"firstAt":"2026-12-24T08:05:27.033Z","lastAt":"2026-12-24T08:10:54.467Z","who":"Dan-BV"}
+{"at":"2026-12-24T08:10:55.171Z","kind":"flush","entries":0,"lines":5,"swept":["7c7cf040.jsonl","a1504aa2.jsonl"],"retries":0,"ok":true,"convertedToConfirm":0,"who":"Dan-BV"}
