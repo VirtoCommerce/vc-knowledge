@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-24T11:17:25.528Z",
-  "count": 2814,
+  "generated": "2026-12-24T11:17:59.945Z",
+  "count": 2824,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -982,6 +982,24 @@
       "scope": [
         "module=sitebuilder",
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-03CD0490",
+      "path": "entries/KB-03CD0490.md",
+      "subject": "The platform push-notification history of one admin is reported as 100 entries / 15 new by REST, 100 rows by the classic System events blade, an empty list by the classic bell, and a badge of 10 by the Admin Shell bell",
+      "question": "Do the REST search, classic admin bell, classic System events blade and Admin Shell bell badge report the same push notifications for one user?",
+      "anchors": [
+        "POST /api/platform/pushnotifications",
+        "/apps/admin-shell#/"
+      ],
+      "scope": [
+        "surface=admin-ui",
+        "surface=platform-rest"
       ],
       "plane": "experiential",
       "status": "active",
@@ -3573,6 +3591,32 @@
       "disputed": 0
     },
     {
+      "id": "KB-0CF23E26",
+      "path": "entries/KB-0CF23E26.md",
+      "subject": "Admin Shell bell badge never rises live for an index build (IndexProgressPushNotification); job notifications raise it live on every page",
+      "question": "Does the Admin Shell header bell badge update live when an index build or a background job sends a push notification?",
+      "questions": [
+        "Why does My notifications show a new index notification but the bell badge does not change?",
+        "Which push notification types does the vc-shell notification store ignore over SignalR?",
+        "When does an index-build notification appear in the Admin Shell bell?",
+        "Does opening My notifications mark notifications as read?"
+      ],
+      "anchors": [
+        "/apps/admin-shell#/my-notifications",
+        "POST /api/search/indexes/index",
+        "POST /api/background-jobs/enqueue",
+        "POST /api/platform/pushnotifications"
+      ],
+      "scope": [
+        "layer=signalr-push-notifications",
+        "surface=admin-shell"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-0D49339D",
       "path": "entries/KB-0D49339D.md",
       "subject": "Admin New store form accepts a hyphen in Code but blocks a space (Create stays disabled)",
@@ -4291,6 +4335,28 @@
       ],
       "scope": [
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-10CC9B4C",
+      "path": "entries/KB-10CC9B4C.md",
+      "subject": "Admin Shell #/my-notifications never shows a new IndexProgressPushNotification live: the SignalR frame arrives, but the vc-shell notification store drops that type, and the page reloads only when store.realtime grows",
+      "question": "Does an index-build notification appear live on Admin Shell #/my-notifications without Refresh?",
+      "questions": [
+        "Why do job notifications appear live on My notifications but index notifications do not?",
+        "Is IndexProgressPushNotification pushed over SignalR pushNotificationHub?",
+        "Which notification types does the vc-shell notification store ignore?"
+      ],
+      "anchors": [
+        "/pushNotificationHub",
+        "POST /api/search/indexes/index"
+      ],
+      "scope": [
+        "surface=admin-shell"
       ],
       "plane": "experiential",
       "status": "active",
@@ -7295,6 +7361,31 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-1CA4459F",
+      "path": "entries/KB-1CA4459F.md",
+      "subject": "Admin Shell bell badge counts unread only among the latest 10 (never above 10), the Home Alerts widget shows the first 3 of that list, and closing the bell calls markAllAsRead for the whole history",
+      "question": "How are the Admin Shell bell badge, the Home Alerts and Notifications widget and the REST newCount related, and what does closing the bell do?",
+      "questions": [
+        "Why does the Admin Shell bell badge say 10 when REST newCount is higher?",
+        "Does closing the Admin Shell notifications bell mark notifications read?",
+        "Does Dismiss in the Admin Shell Alerts widget persist?"
+      ],
+      "anchors": [
+        "POST /api/platform/pushnotifications",
+        "POST /api/platform/pushnotifications/markAllAsRead",
+        "POST /api/admin-shell/notifications/{id}/read",
+        "/apps/admin-shell#/my-notifications"
+      ],
+      "scope": [
+        "role=back-office-administrator",
+        "surface=admin-shell"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -19327,6 +19418,24 @@
       "disputed": 0
     },
     {
+      "id": "KB-4C954970",
+      "path": "entries/KB-4C954970.md",
+      "subject": "An IndexProgressPushNotification row on Admin Shell #/my-notifications (and in the bell) opens nothing when clicked, and does not say which index: documentType is null even for a single-type build",
+      "question": "What happens when you click an indexation notification on the Admin Shell My notifications page or bell, and can you tell which index it was?",
+      "anchors": [
+        "/apps/admin-shell#/my-notifications",
+        "POST /api/search/indexes/index",
+        "POST /api/admin-shell/notifications/{id}/read"
+      ],
+      "scope": [
+        "surface=admin-shell"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-4CCC2DD6",
       "path": "entries/KB-4CCC2DD6.md",
       "subject": "what Cancel document on an order actually cancels",
@@ -23769,6 +23878,33 @@
       ],
       "scope": [
         "surface=admin-shell"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-5E3325BA",
+      "path": "entries/KB-5E3325BA.md",
+      "subject": "Admin Shell notifications are per user: push-notification search, mark-one-read and mark-all-read touch only the caller's own notifications",
+      "question": "Can one back-office user see or mark read another user's push notifications through POST /api/admin-shell/notifications/{id}/read or POST /api/platform/pushnotifications?",
+      "questions": [
+        "Does POST /api/admin-shell/notifications/{id}/read return 404 for another user's notification id?",
+        "Does markAllAsRead affect other users' notifications?",
+        "What does POST /api/admin-shell/notifications/{id}/read return without a token?",
+        "Does the My notifications page show only the signed-in user's notifications?"
+      ],
+      "anchors": [
+        "POST /api/admin-shell/notifications/{id}/read",
+        "POST /api/platform/pushnotifications",
+        "POST /api/platform/pushnotifications/markAllAsRead",
+        "/apps/admin-shell#/my-notifications"
+      ],
+      "scope": [
+        "role=administrator",
+        "surface=admin-shell",
+        "surface=rest-api"
       ],
       "plane": "experiential",
       "status": "active",
@@ -29537,6 +29673,28 @@
       "plane": "experiential",
       "status": "active",
       "trust": 4,
+      "disputed": 0
+    },
+    {
+      "id": "KB-763A7C8C",
+      "path": "entries/KB-763A7C8C.md",
+      "subject": "Admin Shell dashboard \"Alerts and notifications\" Dismiss only marks the notification read in the browser; it sends no request, so the push notification stays isNew=true and reappears after reload",
+      "question": "Does Dismiss on the Admin Shell dashboard Alerts and notifications widget save the notification as read on the server?",
+      "questions": [
+        "Why does a dismissed dashboard alert come back after reload in the Admin Shell?",
+        "Does the Admin Shell dashboard alert Dismiss call POST /api/admin-shell/notifications/{id}/read?"
+      ],
+      "anchors": [
+        "/apps/admin-shell#/",
+        "POST /api/admin-shell/notifications/{id}/read",
+        "POST /api/platform/pushnotifications"
+      ],
+      "scope": [
+        "surface=admin-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -39583,6 +39741,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-9E32229E",
+      "path": "entries/KB-9E32229E.md",
+      "subject": "A direct load or reload of Admin Shell #/my-notifications renders JobProgressPushNotification rows without the BackgroundJobs template (no relative time, row click opens nothing); Refresh or entering via the dashboard widget's View all renders them templated",
+      "question": "Does a direct load of Admin Shell #/my-notifications render JobProgressPushNotification rows with their module template and open the job screen on click?",
+      "questions": [
+        "Why does clicking a job row on My notifications do nothing after a page reload?",
+        "Why do notification rows on #/my-notifications lose the relative time on direct load?",
+        "When are remote-module notification templates available to the Admin Shell notifications page?"
+      ],
+      "anchors": [
+        "/apps/admin-shell#/my-notifications",
+        "POST /api/platform/pushnotifications"
+      ],
+      "scope": [
+        "entry=direct-load",
+        "surface=admin-shell"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-9E453D17",
       "path": "entries/KB-9E453D17.md",
       "subject": "GET /api/catalog/products/prices/search returns 500 NullReference when keyword is set and sort is omitted; with sort it returns 200",
@@ -40181,6 +40362,28 @@
       "scope": [
         "surface=admin-ui",
         "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-A1A399EB",
+      "path": "entries/KB-A1A399EB.md",
+      "subject": "Admin Shell #/my-notifications shows Status \"Succeeded\" for a failed or canceled JobProgressPushNotification",
+      "question": "What status pill does the Admin Shell My notifications screen show for a failed or canceled background job notification?",
+      "questions": [
+        "Why does a failed job show Succeeded on #/my-notifications",
+        "How does admin-shell map JobProgressPushNotification outcome to a status",
+        "Does the notifications status column read outcome or errorCount"
+      ],
+      "anchors": [
+        "/my-notifications",
+        "POST /api/platform/pushnotifications"
+      ],
+      "scope": [
+        "surface=admin-shell"
       ],
       "plane": "experiential",
       "status": "active",
@@ -42694,7 +42897,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -58634,6 +58837,28 @@
       "scope": [
         "module=virtocommerce.xcart",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-EC10026C",
+      "path": "entries/KB-EC10026C.md",
+      "subject": "Admin Shell Ctrl+K: typing notif or notifications preselects Configuration > Store > Notifications (email templates, #/notifications); the operator history page is the second result, My notifications (#/my-notifications), and is absent from the Configuration menu",
+      "question": "Where does Ctrl+K 'notifications' lead in the Admin Shell, and how is the operator notification history page named and reached?",
+      "questions": [
+        "Is My notifications in the Admin Shell menu?",
+        "What search keywords find the Admin Shell My notifications page?"
+      ],
+      "anchors": [
+        "/apps/admin-shell#/my-notifications",
+        "/apps/admin-shell#/notifications"
+      ],
+      "scope": [
+        "locale=en",
+        "surface=admin-shell"
       ],
       "plane": "experiential",
       "status": "active",

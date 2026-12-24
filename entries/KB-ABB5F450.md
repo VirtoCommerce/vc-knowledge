@@ -26,5 +26,11 @@ evidence:
     who: kutasinaelena
     build: b336aebf0395d5ec
     buildFrom: deploy-history
+  - method: observation
+    deployment: vcptcore_qa1
+    at: 2026-12-15T07:11:14.088Z
+    by: session:cd3bfa71
+    bodyHash: 5ae77a419b6e
+    note: "English UI too: keyword 'invitation' (POST /api/notifications keyword=invitation) returns the 2 RegistrationInvitation* types shown as 'Signup invite notification ...', while 'Customer invitation email notification' / 'Organization invitation email notification ...' rows are not returned - match is on the type key, not the display name."
 ---
 With the Admin UI in German, Notifications > Notification list search 'Rück' returns 0 rows while 'Return' returns the 5 return notifications, whose display names read 'Rückgabe genehmigt', 'Rückgabe storniert', 'Rückgabe teilweise genehmigt', 'Rückgabe registriert', 'Rückgabe abgelehnt'. The keyword is matched against the type/English name, not the localized display name.
