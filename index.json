@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-24T11:15:11.342Z",
-  "count": 2793,
+  "generated": "2026-12-24T11:15:52.580Z",
+  "count": 2795,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -17873,7 +17873,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -30278,7 +30278,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -38748,7 +38748,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 7,
+      "trust": 8,
       "disputed": 0
     },
     {
@@ -46306,7 +46306,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -50216,6 +50216,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-CD70A482",
+      "path": "entries/KB-CD70A482.md",
+      "subject": "Store setting Stores.EnablePriceRoundingForTotalsCalculation shows in Admin as 'Price rounding for totals calculation' under the store Settings widget, group 'Store > General'; the rounding method itself is per currency, not per store",
+      "question": "Where in the Admin is a store's price rounding for totals configured, and where is the rounding method set?",
+      "questions": [
+        "Where is Stores.EnablePriceRoundingForTotalsCalculation in the Admin SPA?",
+        "Does the store detail blade have a rounding method selector?",
+        "Where do I change rounding type / midpoint rounding for a store's prices?"
+      ],
+      "anchors": [
+        "GET /api/stores/{id}",
+        "GET /api/currencies"
+      ],
+      "scope": [
+        "module=store",
+        "surface=admin-spa"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -58377,6 +58400,29 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-EC824C7B",
+      "path": "entries/KB-EC824C7B.md",
+      "subject": "GET /api/carts/{cartId}/availshippingrates returns FixedRate options with rate 10 and rateWithTax 0; POST /api/carts/availshippingrates with a minimal itemless cart body returns 500 NullReference",
+      "question": "What does the Cart REST available-shipping-rates endpoint return, and how does it react to a minimal cart body?",
+      "questions": [
+        "Is there a POST /api/cart/evaluate/shippingmethods endpoint?",
+        "Why is rateWithTax 0 on cart shipping rates?",
+        "Why does POST /api/carts/availshippingrates return 500 Object reference not set?"
+      ],
+      "anchors": [
+        "GET /api/carts/{id}/availshippingrates",
+        "POST /api/carts/availshippingrates"
+      ],
+      "scope": [
+        "module=cart",
+        "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
