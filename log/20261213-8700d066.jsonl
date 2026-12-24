@@ -1,0 +1,8 @@
+{"at":"2026-12-13T01:45:03.590Z","kind":"flush","ok":false,"attempts":1,"reason":"unreachable","code":"unreachable","who":"kutasinaelena"}
+{"at":"2026-12-13T14:31:38.622Z","kind":"flush","ok":false,"attempts":1,"reason":"unreachable","code":"unreachable","who":"kutasinaelena"}
+{"at":"2026-12-13T14:32:07.838Z","kind":"flush","ok":false,"attempts":1,"reason":"denied","code":"bad-credentials","who":"kutasinaelena"}
+{"at":"2026-12-13T14:50:27.857Z","kind":"restart","why":"state-dropped","who":"kutasinaelena"}
+{"at":"2026-12-13T16:45:57.987Z","kind":"restart","why":"state-dropped","who":"kutasinaelena"}
+{"at":"2026-12-13T16:46:36.851Z","kind":"ask","q":"GET /api/carts/{cartId}/itemscount and GET /api/order/dashboardStatistics: which permissions/limits apply, what status for a storefront customer token","verdict":"ambiguous","p":0.1,"f":{"idfCoverage":0.23,"sentenceStrength":0.17,"sentenceMargin":0.06,"margin":0.03},"shown":["KB-8357EF95","KB-F8D5202F","KB-7DA9B0B7"],"state":"ambiguous","ms":5274,"rank":"verdict-1","via":"mcp","call":"toolu_01Udar3AdCfyoGR8wyDhcvmL","topic":"security hotfix behaviour verification","deployment":"vcptcore_regression","who":"kutasinaelena"}
+{"at":"2026-12-13T16:46:53.252Z","kind":"show","id":"KB-7DA9B0B7","state":"answer","after":"2026-12-13T16:46:36.851Z","via":"mcp","call":"toolu_01RB1ij2tBbAso7QEnPrHZRf","topic":"security hotfix behaviour verification","who":"kutasinaelena"}
+{"at":"2026-12-13T16:52:28.284Z","kind":"none","after":"2026-12-13T16:46:36.851Z","via":"mcp","call":"toolu_01NxePfLCFRNvknf5TTQr4qV","topic":"security hotfix behaviour verification","who":"kutasinaelena"}
