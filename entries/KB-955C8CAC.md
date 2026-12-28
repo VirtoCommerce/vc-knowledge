@@ -48,5 +48,13 @@ evidence:
     defect: none
     who: Lenajava1
     note: "Intended: feature story VCST-2557 (PR vc-frontend#1544) — developer decision 2025-01-31 to hide Remove buttons and keep rows with the Notify / 'You'll be notified' toggle so users can renew a subscription. client-app/modules/back-in-stock/pages/subscriptions.vue renders inactive rows with BackInStockNotifyButton; useBackInStockSubscriptions.ts sorts by isActive deliberately; xAPI isActive filter is optional. VCST-6612 is being closed as works-as-designed."
+  - method: observation
+    deployment: vcptcore_aifactoryilyaorders
+    conditions: theme=vc-frontend-next-3.6.0-pr-62-39bb-39bb7b46; module:VirtoCommerce.BackInStock=3.1007.0
+    at: 2026-12-28T10:48:35.861Z
+    by: session:16049610
+    bodyHash: c1a6f87da2a5
+    who: ivan-kalachikov
+    note: "Organization member account: after unsubscribing the row stays with a Stock alert button, also after reload."
 ---
 Subscribed to QA-OOS-001 from its PDP (Stock alert -> 'You'll be notified'), opened /account/back-in-stock (row with name, image, price and the 'You'll be notified' button), clicked that button: it flips to 'Stock alert' and the PDP shows the unsubscribed state, but the row remains in the list immediately and after a full reload. A list with zero subscriptions shows 'Your list is empty'.

@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-28T10:48:32.971Z",
-  "count": 2840,
+  "generated": "2026-12-28T10:50:40.343Z",
+  "count": 2844,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -6535,6 +6535,25 @@
       "disputed": 0
     },
     {
+      "id": "KB-1875AD69",
+      "path": "entries/KB-1875AD69.md",
+      "subject": "Browser Back changes the page but leaves the open header account menu (desktop) or main menu (below 1024px) open over it",
+      "question": "Does the header account menu or mobile main menu stay open when the buyer presses browser Back on the storefront?",
+      "anchors": [
+        "/account/saved-for-later",
+        "/account/lists",
+        "/account/orders"
+      ],
+      "scope": [
+        "feature=header-menus",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-1898248D",
       "path": "entries/KB-1898248D.md",
       "subject": "the Lists page disables Create list once the user owns the per-user list limit",
@@ -10464,7 +10483,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -14698,6 +14717,23 @@
       "disputed": 0
     },
     {
+      "id": "KB-3B4E4F65",
+      "path": "entries/KB-3B4E4F65.md",
+      "subject": "Between 768px and about 960px the action buttons of a list details page run off the right edge and the page scrolls sideways",
+      "question": "Do the action buttons on /account/lists/:id fit on a tablet-width screen?",
+      "anchors": [
+        "/account/lists/{id}"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "viewport=tablet"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-3B64A70B",
       "path": "entries/KB-3B64A70B.md",
       "subject": "salesRepActivities reports isAnalyticsAvailable false for three reps on a store that has GA tracking enabled and a Data-API property id, and the storefront shows (–) on every GA tab with an incomplete-data notice",
@@ -17950,7 +17986,7 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 1
     },
     {
       "id": "KB-47B010B6",
@@ -25736,6 +25772,23 @@
       "scope": [
         "feature=configurable-products",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-657F64AC",
+      "path": "entries/KB-657F64AC.md",
+      "subject": "A category URL with facets and sort parameters opens with both applied, even when the store returns no facets for the filter panel",
+      "question": "Does opening a storefront category URL with facets and sort query parameters apply the filter and the sort?",
+      "anchors": [
+        "Query.products"
+      ],
+      "scope": [
+        "feature=catalog-filters",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -37666,7 +37719,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -48261,6 +48314,23 @@
       "disputed": 0
     },
     {
+      "id": "KB-C084970A",
+      "path": "entries/KB-C084970A.md",
+      "subject": "A guest opening the link of a list shared with anyone sees it read-only: products, prices and subtotal, no add to cart",
+      "question": "What can a guest see on /shared-list/:key when a list is shared with anyone who has the link, and can the guest add products to cart?",
+      "anchors": [
+        "/shared-list"
+      ],
+      "scope": [
+        "role=guest",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-C0877474",
       "path": "entries/KB-C0877474.md",
       "subject": "The storefront reads its design (classic or soft) only from the bundled settings_data.json, before any request; white-labeling and store settings carry a preset name but no design",
@@ -57068,7 +57138,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
