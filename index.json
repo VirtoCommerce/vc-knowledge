@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-28T11:06:37.148Z",
-  "count": 2844,
+  "generated": "2026-12-28T11:08:16.512Z",
+  "count": 2847,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -1965,7 +1965,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -11319,6 +11319,23 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-2DA8B68C",
+      "path": "entries/KB-2DA8B68C.md",
+      "subject": "Search phrases with brackets, quotes, a trailing colon, a backslash or OR return products or an empty result on the storefront, never an error",
+      "question": "Does SearchProducts on /search fail when the typed phrase holds search syntax characters such as brackets, quotes, a colon or OR?",
+      "anchors": [
+        "/search",
+        "Query.products"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -32865,7 +32882,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -37950,6 +37967,23 @@
       ],
       "scope": [
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-965E03DF",
+      "path": "entries/KB-965E03DF.md",
+      "subject": "When the configured catalog menu link list does not exist, the phone main menu has no categories, while the desktop All products menu still lists them",
+      "question": "What does the storefront phone menu show when GetMenu for the catalog menu link list returns null?",
+      "anchors": [
+        "Query.menu"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "viewport=mobile"
       ],
       "plane": "experiential",
       "status": "active",
@@ -47317,6 +47351,23 @@
       "disputed": 0
     },
     {
+      "id": "KB-BC324C27",
+      "path": "entries/KB-BC324C27.md",
+      "subject": "The order page in German or French shows the shipping amount in English format because GetFullOrder returns the shipment price formatted that way",
+      "question": "Is the shipping amount on /account/orders/{id} formatted for the de-DE or fr-FR culture?",
+      "anchors": [
+        "/account/orders/{id}",
+        "Query.order"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-BC55C4F0",
       "path": "entries/KB-BC55C4F0.md",
       "subject": "barcode-search endpoints are gated by catalog:BrowseFilters:Read (GET) and :Update (PUT)",
@@ -56674,7 +56725,7 @@
       "plane": "experiential",
       "status": "active",
       "trust": 1,
-      "disputed": 0
+      "disputed": 1
     },
     {
       "id": "KB-E35490D3",
