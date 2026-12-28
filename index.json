@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-28T11:38:55.989Z",
-  "count": 2861,
+  "generated": "2026-12-28T11:41:38.379Z",
+  "count": 2865,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -4923,6 +4923,23 @@
       "trust": 4,
       "disputed": 0,
       "resolved": 2
+    },
+    {
+      "id": "KB-12FF0EC9",
+      "path": "entries/KB-12FF0EC9.md",
+      "subject": "The orders page scrolls sideways by 4px at 375px width because of the status filter chips",
+      "question": "/account/orders page at 375px phone width: is there horizontal sideways scroll from the orders filter chips?",
+      "anchors": [
+        "/account/orders"
+      ],
+      "scope": [
+        "surface=storefront-ui",
+        "viewport=mobile"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-1312CCE7",
@@ -21469,6 +21486,23 @@
       "disputed": 0
     },
     {
+      "id": "KB-5254A56D",
+      "path": "entries/KB-5254A56D.md",
+      "subject": "With only a main white-label logo, the storefront shows that same logo in dark mode instead of the theme's inverted logo",
+      "question": "GetPageContext whiteLabelingSettings: which logo does the storefront header show in dark mode when only logoUrl is set and there is no secondary logo?",
+      "anchors": [
+        "Query.pageContext"
+      ],
+      "scope": [
+        "feature=white-labeling",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-527B0F06",
       "path": "entries/KB-527B0F06.md",
       "subject": "A VcStatWidget card keeps its figure's width only in a flex row (the Row story); in a grid (Colors, DeltaColors) a long figure overflows the card. Figures sit on one line with or without the optional parts, and a valueSuffix wraps onto its own line under a long figure",
@@ -22188,6 +22222,22 @@
       "scope": [
         "surface=storefront-ui",
         "viewport=375"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-55425619",
+      "path": "entries/KB-55425619.md",
+      "subject": "Column headings of the back-in-stock list stand one column off: the notify button column has no heading",
+      "question": "On /account/back-in-stock, do the list headings line up with the columns under them?",
+      "anchors": [
+        "/account/back-in-stock"
+      ],
+      "scope": [
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -62169,6 +62219,22 @@
       "scope": [
         "surface=storefront-ui",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-F4A4A6B4",
+      "path": "entries/KB-F4A4A6B4.md",
+      "subject": "The storefront orders list cannot be sorted by status; only number, date and total are sortable",
+      "question": "/account/orders page: can the orders table be sorted by clicking the Status column header?",
+      "anchors": [
+        "/account/orders"
+      ],
+      "scope": [
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
