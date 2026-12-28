@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-28T11:48:48.129Z",
-  "count": 2868,
+  "generated": "2026-12-28T11:53:17.651Z",
+  "count": 2869,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -34422,6 +34422,28 @@
       ],
       "scope": [
         "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-88255AAD",
+      "path": "entries/KB-88255AAD.md",
+      "subject": "In the storefront phone menu header the language button shrinks below its content when the company name is long, so its chevron lies under the Close button and a tap on it closes the menu",
+      "question": "What happens to the language button in the storefront mobile menu header when the company name is long?",
+      "questions": [
+        "Why does tapping the language chevron in the mobile menu close the menu?",
+        "Does the language selector overlap the Close button in the phone menu header?"
+      ],
+      "anchors": [
+        "Query.me"
+      ],
+      "scope": [
+        "design=soft",
+        "surface=storefront-ui",
+        "viewport=mobile"
       ],
       "plane": "experiential",
       "status": "active",
