@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-28T11:53:17.651Z",
-  "count": 2869,
+  "generated": "2026-12-28T11:54:42.133Z",
+  "count": 2867,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -23751,7 +23751,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -26173,22 +26173,6 @@
         "product-type=configurable",
         "surface=storefront-ui",
         "viewport=desktop"
-      ],
-      "plane": "experiential",
-      "status": "active",
-      "trust": 1,
-      "disputed": 0
-    },
-    {
-      "id": "KB-66777A57",
-      "path": "entries/KB-66777A57.md",
-      "subject": "xapi:my_organization:order:view is registered by the Profile Experience API module, and the xOrder module does not read it",
-      "question": "Which module declares xapi:my_organization:order:view, and does VirtoCommerce.XOrder.Data.Authorization.CanAccessOrderAuthorizationHandler check it?",
-      "anchors": [
-        "VirtoCommerce.XOrder.Data.Authorization.CanAccessOrderAuthorizationHandler"
-      ],
-      "scope": [
-        "surface=xapi"
       ],
       "plane": "experiential",
       "status": "active",
@@ -28776,25 +28760,6 @@
       "plane": "experiential",
       "status": "active",
       "trust": 8,
-      "disputed": 0
-    },
-    {
-      "id": "KB-710B33B3",
-      "path": "entries/KB-710B33B3.md",
-      "subject": "Query.order returns an order of another organization the user belongs to while a different organization is active, and /account/orders/{id} shows it",
-      "question": "Can a user of two organizations open an order of organization A by link while organization B is active?",
-      "anchors": [
-        "Query.order",
-        "/account/orders/{id}"
-      ],
-      "scope": [
-        "account=multi-organization",
-        "surface=storefront-ui",
-        "surface=xapi"
-      ],
-      "plane": "experiential",
-      "status": "active",
-      "trust": 1,
       "disputed": 0
     },
     {
