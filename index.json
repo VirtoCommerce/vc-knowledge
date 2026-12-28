@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-28T11:08:16.512Z",
-  "count": 2847,
+  "generated": "2026-12-28T11:15:55.817Z",
+  "count": 2852,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -4636,7 +4636,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 7,
+      "trust": 8,
       "disputed": 0
     },
     {
@@ -9214,6 +9214,25 @@
       "disputed": 0
     },
     {
+      "id": "KB-23C747C1",
+      "path": "entries/KB-23C747C1.md",
+      "subject": "After an organization switch the storefront cart is the cart of the chosen organization, and switching back restores the earlier one",
+      "question": "What happens to the cart when a user of two organizations switches the organization?",
+      "anchors": [
+        "/cart",
+        "Query.cart",
+        "Mutation.createOrderFromCart"
+      ],
+      "scope": [
+        "account=multi-organization",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-23CBD97B",
       "path": "entries/KB-23CBD97B.md",
       "subject": "After an in-session language switch, the sales-rep orders filter drawer shows the raw i18n key sales_rep.customer_orders.filters.custom_date as the selected Created date value",
@@ -12567,6 +12586,22 @@
       "anchors": [
         "Query.subscriptionOffers",
         "/juniper-pantry-office-snack-box-24-packs"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-32B0C133",
+      "path": "entries/KB-32B0C133.md",
+      "subject": "Frontend.SupportPhoneNumber shows a Call us tel: link in the top strip on desktop and a call icon on the phone; when it is empty neither is rendered",
+      "question": "Where does the storefront show the store's support phone number?",
+      "anchors": [
+        "Query.pageContext"
       ],
       "scope": [
         "surface=storefront-ui"
@@ -19476,7 +19511,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -20027,7 +20062,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 3,
+      "trust": 4,
       "disputed": 0
     },
     {
@@ -22540,7 +22575,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -23650,7 +23685,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -28554,6 +28589,23 @@
       "disputed": 0
     },
     {
+      "id": "KB-70CEC859",
+      "path": "entries/KB-70CEC859.md",
+      "subject": "Reorder all on the order page leaves out a line whose ordered quantity is above stock without saying so, and its result window can list a product that was not added as added",
+      "question": "What does Reorder all on /account/orders/{id} do with a line ordered in a larger quantity than is in stock, or with a configurable product?",
+      "anchors": [
+        "/account/orders/{id}",
+        "Mutation.addItemsCart"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-70ED663D",
       "path": "entries/KB-70ED663D.md",
       "subject": "The AngularJS admin's shared .note text (#999 on #f9f9f9) has a contrast of about 2.7:1, below WCAG AA 4.5:1; the API key blade's \"The key is generated when you save.\" note inherits it",
@@ -28619,6 +28671,25 @@
       "plane": "experiential",
       "status": "active",
       "trust": 8,
+      "disputed": 0
+    },
+    {
+      "id": "KB-710B33B3",
+      "path": "entries/KB-710B33B3.md",
+      "subject": "Query.order returns an order of another organization the user belongs to while a different organization is active, and /account/orders/{id} shows it",
+      "question": "Can a user of two organizations open an order of organization A by link while organization B is active?",
+      "anchors": [
+        "Query.order",
+        "/account/orders/{id}"
+      ],
+      "scope": [
+        "account=multi-organization",
+        "surface=storefront-ui",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
@@ -38605,6 +38676,24 @@
       "disputed": 0
     },
     {
+      "id": "KB-984C2094",
+      "path": "entries/KB-984C2094.md",
+      "subject": "Add cart items to quote creates a Draft quote with the cart lines and opens its edit page; the cart is then empty",
+      "question": "What happens to the cart when a buyer creates a quote request from it?",
+      "anchors": [
+        "/cart",
+        "Mutation.createQuoteFromCart",
+        "/account/quotes/{id}/edit"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-985D3EED",
       "path": "entries/KB-985D3EED.md",
       "subject": "The storefront MFA widgets register only when the platform lists VirtoCommerce.MFA with a version that has the mfa xAPI schema (3.1000.2+ on the 3.1000 line, 3.1002.0+); the organization widget also needs xapi:my_organization:mfa:manage, which no stock organization role carries",
@@ -41989,7 +42078,7 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
-      "disputed": 0
+      "disputed": 1
     },
     {
       "id": "KB-A7BA1E6F",
@@ -55269,7 +55358,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -55588,7 +55677,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -63090,7 +63179,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
