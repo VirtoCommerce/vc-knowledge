@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-28T11:30:24.132Z",
-  "count": 2855,
+  "generated": "2026-12-28T11:37:55.354Z",
+  "count": 2861,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -2627,7 +2627,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 2,
+      "trust": 3,
       "disputed": 0
     },
     {
@@ -4015,6 +4015,22 @@
       "scope": [
         "module=order",
         "surface=notifications"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-0EFB63B9",
+      "path": "entries/KB-0EFB63B9.md",
+      "subject": "/cart Recently browsed shows a 0.00 price for products that have no price in the selected currency",
+      "question": "What does the /cart Recently browsed carousel show for a product with no price in the selected currency?",
+      "anchors": [
+        "/cart"
+      ],
+      "scope": [
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -42758,6 +42774,23 @@
       "disputed": 0
     },
     {
+      "id": "KB-AA33749E",
+      "path": "entries/KB-AA33749E.md",
+      "subject": "Header search box with empty input shows Hints only after the visitor has searched before",
+      "question": "What does the storefront header search dropdown show on focus with an empty input, and when does the Hints block appear?",
+      "anchors": [
+        "/search",
+        "Query.products"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-AA3C8721",
       "path": "entries/KB-AA3C8721.md",
       "subject": "Customer-scope wishlist share grants the target organization's member no read access",
@@ -42959,6 +42992,22 @@
       ],
       "scope": [
         "surface=background-jobs"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-AA99BF21",
+      "path": "entries/KB-AA99BF21.md",
+      "subject": "The /cart Select address popup offers no 'Add New' to an organization member without the organization-edit permission",
+      "question": "Why is there no Add New button in the Select address popup on /cart for a company buyer?",
+      "anchors": [
+        "/cart"
+      ],
+      "scope": [
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -50709,6 +50758,22 @@
       "disputed": 0
     },
     {
+      "id": "KB-CB93C9D5",
+      "path": "entries/KB-CB93C9D5.md",
+      "subject": "Switching storefront currency lists only products priced in it on /catalog and shows that price list's value",
+      "question": "What happens to the /catalog list and PDP price after switching the header currency to one where few products have a price?",
+      "anchors": [
+        "Query.products"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-CBA98E35",
       "path": "entries/KB-CBA98E35.md",
       "subject": "On ProfileExperienceApi 3.1022.0 (no PR #149), a member id of the wrong type in contact(id)/organization(id) answers NULL_REFERENCE, and an Employee user's me.contact is an object whose Contact fields fail",
@@ -53296,6 +53361,23 @@
         "feature=white-labeling",
         "surface=storefront-ui",
         "viewport=mobile"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-D571D576",
+      "path": "entries/KB-D571D576.md",
+      "subject": "On vc-frontend 3.6.0 the keyword no-results page says 'No products match your search or filters', not 'There are no results found'",
+      "question": "What text and controls does /search?q= show when a keyword returns no products?",
+      "anchors": [
+        "/search",
+        "Query.products"
+      ],
+      "scope": [
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -58094,6 +58176,23 @@
       ],
       "trust": 1,
       "disputed": 3
+    },
+    {
+      "id": "KB-E84F6883",
+      "path": "entries/KB-E84F6883.md",
+      "subject": "Submitting a quote request shows no 'submitted' message: the page goes to /account/quotes and the quote is Processing",
+      "question": "What confirmation does the storefront show after Submit on a draft quote request?",
+      "anchors": [
+        "/account/quotes/{id}/edit",
+        "Mutation.submitQuoteRequest"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
     },
     {
       "id": "KB-E8678F6A",
