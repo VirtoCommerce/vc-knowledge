@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-28T11:28:20.478Z",
-  "count": 2852,
+  "generated": "2026-12-28T11:30:24.132Z",
+  "count": 2855,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -10301,7 +10301,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 4,
+      "trust": 5,
       "disputed": 0
     },
     {
@@ -40983,6 +40983,25 @@
       "disputed": 0
     },
     {
+      "id": "KB-A2C1596A",
+      "path": "entries/KB-A2C1596A.md",
+      "subject": "Checkout on /cart accepts a last name with digits and places the order, but saving that address to the account fails with a toast on the order-completed page",
+      "question": "What happens when a signed-in personal buyer places an order from /cart with a last name containing digits in the shipping address?",
+      "anchors": [
+        "/cart",
+        "/checkout/completed",
+        "Mutation.updateMemberAddresses"
+      ],
+      "scope": [
+        "account=personal",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-A3004A3B",
       "path": "entries/KB-A3004A3B.md",
       "subject": "xAPI coupon validation and application are case-insensitive, so coupon codes that differ only by case collide",
@@ -59644,6 +59663,28 @@
       "disputed": 0
     },
     {
+      "id": "KB-ECFA647E",
+      "path": "entries/KB-ECFA647E.md",
+      "subject": "With the PickupLocation index disabled, cartPickupLocations and productPickupLocations return 0 without an error, while store-level pickupLocations lists the active location",
+      "question": "Why do Query.cartPickupLocations and Query.productPickupLocations return nothing for an active pickup location whose fulfillment center stocks the product?",
+      "concepts": [
+        "pickup"
+      ],
+      "anchors": [
+        "Query.cartPickupLocations",
+        "Query.productPickupLocations",
+        "GET /api/shipping/pickup-locations/indexedSearchEnabled"
+      ],
+      "scope": [
+        "feature=bopis",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-ED01C2A4",
       "path": "entries/KB-ED01C2A4.md",
       "subject": "A storefront token without organization_id takes the contact's current (last-used) organization; organization_id picks the membership, organizationId is ignored",
@@ -62213,7 +62254,7 @@
       ],
       "plane": "experiential",
       "status": "active",
-      "trust": 1,
+      "trust": 2,
       "disputed": 0
     },
     {
@@ -63937,6 +63978,23 @@
       "scope": [
         "component=vc-tab-switch",
         "mode=dark",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-FC644804",
+      "path": "entries/KB-FC644804.md",
+      "subject": "When XPickup.Enabled is turned off, a cart already on pickup keeps its pickup point on /cart and offers no switch back to Shipping",
+      "question": "What does /cart show for a cart already on Pickup after XPickup.Enabled is switched off?",
+      "anchors": [
+        "/cart"
+      ],
+      "scope": [
+        "feature=bopis",
         "surface=storefront-ui"
       ],
       "plane": "experiential",

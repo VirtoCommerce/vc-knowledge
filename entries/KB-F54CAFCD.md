@@ -26,5 +26,13 @@ evidence:
     conditions: theme=2.64.0-alpha.2728; role=personal account; browser=firefox
     at: 2026-12-09T23:27:46.942Z
     by: session:94834e38
+  - method: observation
+    deployment: vcptcore_aifactoryilyaorders
+    conditions: platform=3.1120.0; theme=3.6.0-pr-62-39bb; account=personal
+    at: 2026-12-28T11:28:35.439Z
+    by: session:16049610
+    bodyHash: 8b402ba56a2d
+    who: ivan-kalachikov
+    note: Same with digits in the last name.
 ---
 Personal account with no saved addresses, cart shipping address (= billing, Same as shipping) with firstName 'AGENT-TEST-W2', Manual payment, Fixed Rate (Ground). Clicking Place order fired AddOrUpdateCartPayment (200), then UpdateMemberAddresses (200 with errors[]: code VALIDATION, FluentValidation 'Addresses[0].FirstName: First Name contains invalid characters'), then CreateOrderFromCart (200, no errors, order status New) and the browser landed on /checkout/completed 'Order completed'. A toast 'Some of the addresses are not valid' was shown and the console logged ApolloError from order-summary / add-or-update-address-modal. The cart address editor itself accepted the same first name, so the cart and the member address book validate names differently; the address is not saved to the profile.
