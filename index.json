@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-24T11:21:53.435Z",
-  "count": 2839,
+  "generated": "2026-12-28T10:48:32.971Z",
+  "count": 2840,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -30395,6 +30395,27 @@
       "plane": "experiential",
       "status": "active",
       "trust": 4,
+      "disputed": 0
+    },
+    {
+      "id": "KB-78717106",
+      "path": "entries/KB-78717106.md",
+      "subject": "On /account/orders the status chips stay clickable while the orders load; the last chip combination decides the rows",
+      "question": "Are the order status filter chips on /account/orders disabled while the orders are loading?",
+      "questions": [
+        "What happens when a buyer quickly clicks two order status chips?",
+        "Is the orders status chip filter kept after browser Back or reload?"
+      ],
+      "anchors": [
+        "/account/orders"
+      ],
+      "scope": [
+        "role=b2b buyer",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
