@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-28T11:59:32.498Z",
-  "count": 2867,
+  "generated": "2026-12-28T12:12:43.102Z",
+  "count": 2868,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -56803,6 +56803,25 @@
       "scope": [
         "module=productsubscription",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-E1DF7DBA",
+      "path": "entries/KB-E1DF7DBA.md",
+      "subject": "Removing every line from /cart keeps the cart's shipment and its method; Clear cart removes the shipment and payment",
+      "question": "Does an emptied cart on /cart keep its shipment method for the next product, and does Clear cart reset it?",
+      "anchors": [
+        "/cart",
+        "Mutation.clearCart",
+        "Query.cart"
+      ],
+      "scope": [
+        "feature=cart",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
