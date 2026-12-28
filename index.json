@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-28T11:41:38.379Z",
-  "count": 2865,
+  "generated": "2026-12-28T11:47:16.256Z",
+  "count": 2868,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -25587,6 +25587,29 @@
       "disputed": 0
     },
     {
+      "id": "KB-649314E1",
+      "path": "entries/KB-649314E1.md",
+      "subject": "In the soft design the catalog category block names the current category only when it has subcategories; on a leaf category it shows only the link to the parent",
+      "question": "What does the category block in the left column of a storefront category page show for the current category, on a top-level, a middle and a leaf category?",
+      "questions": [
+        "Is the current category highlighted in the catalog sidebar on a leaf category page?",
+        "Why does the category sidebar show only the parent link on /alcoholic-drinks/beer?",
+        "Is the category block shown on a phone?"
+      ],
+      "anchors": [
+        "/alcoholic-drinks/beer",
+        "/bolts/carriage-bolts"
+      ],
+      "scope": [
+        "design=soft",
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
       "id": "KB-649D673C",
       "path": "entries/KB-649D673C.md",
       "subject": "push message text is rendered as sanitized markdown/HTML",
@@ -26150,6 +26173,22 @@
         "product-type=configurable",
         "surface=storefront-ui",
         "viewport=desktop"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-66777A57",
+      "path": "entries/KB-66777A57.md",
+      "subject": "xapi:my_organization:order:view is registered by the Profile Experience API module, and the xOrder module does not read it",
+      "question": "Which module declares xapi:my_organization:order:view, and does VirtoCommerce.XOrder.Data.Authorization.CanAccessOrderAuthorizationHandler check it?",
+      "anchors": [
+        "VirtoCommerce.XOrder.Data.Authorization.CanAccessOrderAuthorizationHandler"
+      ],
+      "scope": [
+        "surface=xapi"
       ],
       "plane": "experiential",
       "status": "active",
@@ -39596,6 +39635,23 @@
       ],
       "scope": [
         "surface=xapi-graphql"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-9C6877F7",
+      "path": "entries/KB-9C6877F7.md",
+      "subject": "A guest's empty /cart shows the empty view with a cart drawing, a hint about the catalog and saved lists, and the Continue shopping and Add with bulk order buttons",
+      "question": "What does the empty cart page /cart show to a guest on the storefront?",
+      "anchors": [
+        "/cart"
+      ],
+      "scope": [
+        "design=soft",
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
