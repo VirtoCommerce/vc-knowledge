@@ -39,5 +39,13 @@ evidence:
     bodyHash: 579b48ea317e
     defect: suspected
     note: "Last name 'W4L3' accepted by the /cart New address dialog; Place order: console ApolloError 'Last Name' contains invalid characters, toast 'Some of the addresses are not valid', order still created and the page went to /checkout/completed; header Ship to still 'Add new address'."
+  - method: observation
+    deployment: vcptcore_aifactoryilyaorders
+    at: 2026-12-28T11:57:54.131Z
+    by: session:16049610
+    bodyHash: 579b48ea317e
+    defect: suspected
+    who: ivan-kalachikov
+    note: Same defect as KB-A2C1596A and KB-F54CAFCD. On this theme a toast "Some of the addresses are not valid" IS shown (since the field-level error handling of VCST-5690); the order is still created and the address is not saved.
 ---
 As a new personal storefront customer with an empty address book, the /cart 'select a shipping address' dialog accepted Last name 'Subs007' (no inline error) and Create set it as the cart shipment address (addOrUpdateCartShipment succeeded). On Place order the storefront called updateMemberAddresses, which returned HTTP 200 with errors[0] message "'Last Name' contains invalid characters.", extensions code VALIDATION, field addresses[0].lastName, errorCode InvalidCharacters, data null. No message was shown to the buyer, the order was still created and paid, the console logged an unhandled ApolloError, and currentCustomerAddresses stayed empty afterwards.
