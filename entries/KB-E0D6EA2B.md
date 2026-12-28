@@ -43,5 +43,13 @@ evidence:
     bodyHash: 4a1a65e8dd93
     who: kutasinaelena
     note: On /account/addresses Add new address with First name 'AGENT-TEST-W3' -> Create keeps the dialog open with inline 'Contains invalid characters' under First name; 'Agent-Test' is accepted. The cart New address dialog accepts the same digit-containing name (cart address, not a member address).
+  - method: observation
+    deployment: vcptcore_aifactoryilyaorders
+    conditions: platform=3.1120.0; theme=3.6.0-pr-62-39bb
+    at: 2026-12-28T11:28:20.367Z
+    by: session:16049610
+    bodyHash: 4a1a65e8dd93
+    who: ivan-kalachikov
+    note: "Only the /account/addresses dialog was re-checked: Last name with digits keeps the dialog open, shows \"Contains invalid characters\" under Last name, no toast, nothing saved."
 ---
 As a personal storefront user on theme 2.61.0-pr-2597 with ProfileExperienceApi 3.1022.0-pr-150: on /account/profile, Last name "Runner2" + Update shows "Contains invalid characters" under the Last name input, no toast, nothing saved (3/3); two invalid names flag both inputs; editing a flagged input clears only its own error and Update stays disabled while a server error is shown. On /account/addresses, Add new address with First name "Jane2" keeps the dialog open, flags First name, creates nothing (request sends only the new address, error field addresses[0].firstName); "<b>x</b>" in Address shows "HTML tags are not allowed". The header Ship to → Add new dialog sends the existing address plus the new one, gets the error at addresses[1].firstName, and shows only the toast "Some of the addresses are not valid" with no inline field error. Messages are translated text, no console errors.
