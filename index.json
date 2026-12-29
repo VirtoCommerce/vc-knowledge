@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-29T11:22:46.052Z",
-  "count": 2872,
+  "generated": "2026-12-29T11:22:58.040Z",
+  "count": 2873,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -57051,6 +57051,23 @@
       "plane": "experiential",
       "status": "active",
       "trust": 4,
+      "disputed": 0
+    },
+    {
+      "id": "KB-E2DC5DD1",
+      "path": "entries/KB-E2DC5DD1.md",
+      "subject": "On the vc-frontend storefront, an anonymous tab reloads itself after a password sign-in in another tab of the same browser",
+      "question": "Does an already open anonymous storefront tab reload by itself when the user signs in on /sign-in in another tab?",
+      "anchors": [
+        "/sign-in",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
