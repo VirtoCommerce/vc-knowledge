@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-29T11:01:59.879Z",
-  "count": 2868,
+  "generated": "2026-12-29T11:04:31.946Z",
+  "count": 2869,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -30005,6 +30005,24 @@
       "plane": "experiential",
       "status": "active",
       "trust": 4,
+      "disputed": 0
+    },
+    {
+      "id": "KB-7634E1BE",
+      "path": "entries/KB-7634E1BE.md",
+      "subject": "The MFA storefront plugin widget on /account/security shows refusal codes in the page language (en-US and de-DE), never the generic error, and switching language reloads the page",
+      "question": "Does the MFA plugin's code form on /account/security translate refusal codes such as mfa_locked_by_administrator or resend_too_soon?",
+      "anchors": [
+        "/account/security",
+        "Mutation.updateMfaUserMode",
+        "Mutation.requestMfaChangeCode"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
