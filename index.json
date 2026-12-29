@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-29T11:11:28.293Z",
-  "count": 2870,
+  "generated": "2026-12-29T11:16:29.326Z",
+  "count": 2872,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -14832,6 +14832,22 @@
         "role=sales-rep",
         "surface=storefront-ui",
         "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-3B67EAC6",
+      "path": "entries/KB-3B67EAC6.md",
+      "subject": "Storefront plugin files under /modules/$(ModuleId)/plugins/vc-frontend/ are byte-identical on storefront and platform hosts, sent with cache-control no-cache, and a missing asset returns 404 with an empty body",
+      "question": "How are Module Federation plugin files under /modules/$(ModuleId)/plugins/vc-frontend/ served through the storefront host?",
+      "anchors": [
+        "GET /modules/$(VirtoCommerce.MFA)/plugins/vc-frontend/mf-manifest.json"
+      ],
+      "scope": [
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
@@ -31609,6 +31625,25 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-7C4912A7",
+      "path": "entries/KB-7C4912A7.md",
+      "subject": "A password sign-in on the storefront loads the MFA plugin without a manual reload, because sign-in ends in a full document load of /",
+      "question": "After a password sign-in from /sign-in, are the MFA widgets on Company info and Security shown without a page reload when MFA comes from a storefront plugin?",
+      "anchors": [
+        "/sign-in",
+        "Query.mfaSettings",
+        "/company/info",
+        "/account/security"
+      ],
+      "scope": [
+        "surface=storefront-ui"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
