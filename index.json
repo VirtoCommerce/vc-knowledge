@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-29T12:03:10.707Z",
-  "count": 2874,
+  "generated": "2026-12-29T12:25:54.082Z",
+  "count": 2875,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -408,6 +408,23 @@
       "plane": "experiential",
       "status": "active",
       "trust": 3,
+      "disputed": 0
+    },
+    {
+      "id": "KB-01260B8F",
+      "path": "entries/KB-01260B8F.md",
+      "subject": "On vcst the INGRESSCOOKIE suffix is the same on responses while two platform instances serve requests, so it does not identify an instance",
+      "question": "Can the INGRESSCOOKIE value tell which vcst platform instance answered a request?",
+      "anchors": [
+        "GET /health",
+        "POST /connect/token"
+      ],
+      "scope": [
+        "surface=rest"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
