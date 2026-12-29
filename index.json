@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-29T11:06:14.309Z",
-  "count": 2869,
+  "generated": "2026-12-29T11:11:28.293Z",
+  "count": 2870,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -30119,6 +30119,23 @@
       "scope": [
         "feature=configurable-products",
         "surface=rest-api"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
+      "disputed": 0
+    },
+    {
+      "id": "KB-76ED68D1",
+      "path": "entries/KB-76ED68D1.md",
+      "subject": "The /account/security MFA code form sends one updateMfaUserMode per code: the sixth digit submits, and Confirm and Cancel are disabled while the request is in flight",
+      "question": "Can the MFA change code be submitted twice from the storefront code form (sixth digit, Enter and Confirm together) on /account/security?",
+      "anchors": [
+        "/account/security",
+        "Mutation.updateMfaUserMode"
+      ],
+      "scope": [
+        "surface=storefront-ui"
       ],
       "plane": "experiential",
       "status": "active",
