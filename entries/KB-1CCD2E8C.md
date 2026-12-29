@@ -28,5 +28,14 @@ evidence:
     by: session:7f21950d
     who: Lenajava1
     note: "distinct: KB-26E71681 is the Passkeys card (Add passkey, Delete); this is the Two-factor authentication widget's code step (Turn on/off, Cancel, change code) and adds what is and is not announced."
+  - method: observation
+    deployment: vcst_qa
+    build: 0f19f23c81357bbc
+    conditions: theme=2.67.0-pr-2848-b3a8-b3a8c955; module:VirtoCommerce.MFA=3.1014.0-pr-23-874b
+    at: 2026-12-29T11:00:54.652Z
+    by: session:4f6c70a8
+    bodyHash: a91d5c0acbdb
+    who: vas11yev1work
+    note: "Same on the MFA storefront-plugin build: body after Cancel and after an accepted code (Enter/typed, keyboard). Change-mutation answers were simulated in the browser."
 ---
 Live 2026-11-04, Chrome, keyboard only, CustomerChoice store, customer with a confirmed email. Tab to Turn on, Enter: the button unmounts, the inline code step opens with focus in the "Code" field; its subtitle "To turn on two-factor authentication, enter the code we sent to a•••d@example.com." is a plain paragraph, the polite sr-only region and the role=alert slot of the step are empty, and the global "Notifications" region gets nothing, so the send is not announced. Cancel (Enter): the step unmounts, a new Turn on button renders, activeElement is the document body and the next Tab lands on the footer's first link. A correct code (Turn on twice, Turn off once): same, focus on body; the outcome "Two-factor authentication is on." / "...is off." appears as a toast inside the page-level region "Notifications" (notifications host, aria-live polite in source), which exists before the toast is inserted. Wrong code: role=alert "That code didn't work.", field aria-invalid, focus kept. Resend puts its message in the step's polite region.
