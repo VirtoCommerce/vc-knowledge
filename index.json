@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "generated": "2026-12-29T11:22:58.040Z",
-  "count": 2873,
+  "generated": "2026-12-29T12:03:10.707Z",
+  "count": 2874,
   "entries": [
     {
       "id": "KB-000A4C85",
@@ -62953,6 +62953,25 @@
       "plane": "experiential",
       "status": "active",
       "trust": 2,
+      "disputed": 0
+    },
+    {
+      "id": "KB-F714D1A6",
+      "path": "entries/KB-F714D1A6.md",
+      "subject": "Query.mfaSettings answers isRequired false, requiredBy None for an account with Identity TwoFactorEnabled=true whose MFA mode is Off, while its password sign-in asks for a code",
+      "question": "Does Query.mfaSettings reflect the per-user Identity TwoFactorEnabled flag in isRequired and requiredBy?",
+      "anchors": [
+        "Query.mfaSettings",
+        "POST /connect/token",
+        "GET /api/mfa/modes/users/{id}/status"
+      ],
+      "scope": [
+        "feature=mfa-store-modes",
+        "surface=xapi"
+      ],
+      "plane": "experiential",
+      "status": "active",
+      "trust": 1,
       "disputed": 0
     },
     {
